@@ -1,0 +1,5447 @@
+[
+ {
+  "page": "Taylor Swift",
+  "s": 0.0,
+  "lam_train": 2.75286922548479e-05,
+  "lam_test": 2.5278461612037102e-05,
+  "drift": 0.9182587163248002,
+  "costs": {
+   "Shared pool, no charge": 179.48282932490534,
+   "Equal per-client quotas": 96.4126120401206,
+   "Charge of Theorem 9": 96.4126120401206,
+   "Optimum from the fitted rate": 96.4126120401206,
+   "Oracle tuned on the held-out trace": 96.53548683277893
+  },
+  "oracle_rate": 1.9572664832328417
+ },
+ {
+  "page": "Taylor Swift",
+  "s": 0.4901,
+  "lam_train": 2.75286922548479e-05,
+  "lam_test": 2.5278461612037102e-05,
+  "drift": 0.9182587163248002,
+  "costs": {
+   "Shared pool, no charge": 20.41851810555794,
+   "Equal per-client quotas": 21.59938050539778,
+   "Charge of Theorem 9": 20.41836410485399,
+   "Optimum from the fitted rate": 20.41836410485399,
+   "Oracle tuned on the held-out trace": 20.049396666899558
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Taylor Swift",
+  "s": 1.0,
+  "lam_train": 2.75286922548479e-05,
+  "lam_test": 2.5278461612037102e-05,
+  "drift": 0.9182587163248002,
+  "costs": {
+   "Shared pool, no charge": 13.103650593840902,
+   "Equal per-client quotas": 13.103650593840902,
+   "Charge of Theorem 9": 11.434910719852738,
+   "Optimum from the fitted rate": 11.43491071985274,
+   "Oracle tuned on the held-out trace": 11.478207990284579
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Cristiano Ronaldo",
+  "s": 0.0,
+  "lam_train": 1.962704218981051e-05,
+  "lam_test": 1.569876844811545e-05,
+  "drift": 0.7998540124535706,
+  "costs": {
+   "Shared pool, no charge": 167.10539101559866,
+   "Equal per-client quotas": 84.66586536883548,
+   "Charge of Theorem 9": 84.66586536883547,
+   "Optimum from the fitted rate": 84.66586536883548,
+   "Oracle tuned on the held-out trace": 84.32940868025446
+  },
+  "oracle_rate": 1.9572664832328417
+ },
+ {
+  "page": "Cristiano Ronaldo",
+  "s": 0.4901,
+  "lam_train": 1.962704218981051e-05,
+  "lam_test": 1.569876844811545e-05,
+  "drift": 0.7998540124535706,
+  "costs": {
+   "Shared pool, no charge": 18.04285612865321,
+   "Equal per-client quotas": 19.6565576116049,
+   "Charge of Theorem 9": 18.04270212794926,
+   "Optimum from the fitted rate": 18.04270212794926,
+   "Oracle tuned on the held-out trace": 17.920752700200072
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Cristiano Ronaldo",
+  "s": 1.0,
+  "lam_train": 1.962704218981051e-05,
+  "lam_test": 1.569876844811545e-05,
+  "drift": 0.7998540124535706,
+  "costs": {
+   "Shared pool, no charge": 11.787770617408205,
+   "Equal per-client quotas": 11.787770617408205,
+   "Charge of Theorem 9": 10.415765563036386,
+   "Optimum from the fitted rate": 10.41576556303639,
+   "Oracle tuned on the held-out trace": 10.378589392291081
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Elon Musk",
+  "s": 0.0,
+  "lam_train": 9.800157234154303e-05,
+  "lam_test": 2.5296464306347018e-05,
+  "drift": 0.2581230453955054,
+  "costs": {
+   "Shared pool, no charge": 116.99649920307725,
+   "Equal per-client quotas": 31.47684779652867,
+   "Charge of Theorem 9": 31.47684779652867,
+   "Optimum from the fitted rate": 31.47684779652867,
+   "Oracle tuned on the held-out trace": 31.02120777564397
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Elon Musk",
+  "s": 0.4901,
+  "lam_train": 9.800157234154303e-05,
+  "lam_test": 2.5296464306347018e-05,
+  "drift": 0.2581230453955054,
+  "costs": {
+   "Shared pool, no charge": 7.400696766537828,
+   "Equal per-client quotas": 6.860308312227407,
+   "Charge of Theorem 9": 7.400542765833879,
+   "Optimum from the fitted rate": 7.400542765833879,
+   "Oracle tuned on the held-out trace": 6.902325662003573
+  },
+  "oracle_rate": 0.45141706966010964
+ },
+ {
+  "page": "Elon Musk",
+  "s": 1.0,
+  "lam_train": 9.800157234154303e-05,
+  "lam_test": 2.5296464306347018e-05,
+  "drift": 0.2581230453955054,
+  "costs": {
+   "Shared pool, no charge": 4.399621277690209,
+   "Equal per-client quotas": 4.399621277690209,
+   "Charge of Theorem 9": 4.515006796151015,
+   "Optimum from the fitted rate": 4.515006796151016,
+   "Oracle tuned on the held-out trace": 4.192452158521476
+  },
+  "oracle_rate": 0.35350805463634855
+ },
+ {
+  "page": "Lionel Messi",
+  "s": 0.0,
+  "lam_train": 4.602556570442059e-05,
+  "lam_test": 2.3998733904632924e-05,
+  "drift": 0.5214218127975759,
+  "costs": {
+   "Shared pool, no charge": 141.4935977388335,
+   "Equal per-client quotas": 58.08364708313129,
+   "Charge of Theorem 9": 58.08364708313129,
+   "Optimum from the fitted rate": 58.08364708313129,
+   "Oracle tuned on the held-out trace": 56.967312046550994
+  },
+  "oracle_rate": 1.9572664832328417
+ },
+ {
+  "page": "Lionel Messi",
+  "s": 0.4901,
+  "lam_train": 4.602556570442059e-05,
+  "lam_test": 2.3998733904632924e-05,
+  "drift": 0.5214218127975759,
+  "costs": {
+   "Shared pool, no charge": 12.699035751941983,
+   "Equal per-client quotas": 12.89430181288047,
+   "Charge of Theorem 9": 12.698881751238032,
+   "Optimum from the fitted rate": 12.698881751238032,
+   "Oracle tuned on the held-out trace": 12.724202266388493
+  },
+  "oracle_rate": 0.45141706966010964
+ },
+ {
+  "page": "Lionel Messi",
+  "s": 1.0,
+  "lam_train": 4.602556570442059e-05,
+  "lam_test": 2.3998733904632924e-05,
+  "drift": 0.5214218127975759,
+  "costs": {
+   "Shared pool, no charge": 8.27468403275216,
+   "Equal per-client quotas": 8.27468403275216,
+   "Charge of Theorem 9": 7.584387457037129,
+   "Optimum from the fitted rate": 7.584387457037131,
+   "Oracle tuned on the held-out trace": 7.536065065112841
+  },
+  "oracle_rate": 0.35350805463634855
+ },
+ {
+  "page": "Narendra Modi",
+  "s": 0.0,
+  "lam_train": 1.5634308546412605e-05,
+  "lam_test": 1.0780230688519738e-05,
+  "drift": 0.6895239822418199,
+  "costs": {
+   "Shared pool, no charge": 157.0010658515117,
+   "Equal per-client quotas": 73.92100570675763,
+   "Charge of Theorem 9": 73.92100570675761,
+   "Optimum from the fitted rate": 73.92100570675763,
+   "Oracle tuned on the held-out trace": 72.79950810894978
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Narendra Modi",
+  "s": 0.4901,
+  "lam_train": 1.5634308546412605e-05,
+  "lam_test": 1.0780230688519738e-05,
+  "drift": 0.6895239822418199,
+  "costs": {
+   "Shared pool, no charge": 15.586457545315843,
+   "Equal per-client quotas": 16.16182644738113,
+   "Charge of Theorem 9": 15.586303544611889,
+   "Optimum from the fitted rate": 15.586303544611889,
+   "Oracle tuned on the held-out trace": 15.09803530951614
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Narendra Modi",
+  "s": 1.0,
+  "lam_train": 1.5634308546412605e-05,
+  "lam_test": 1.0780230688519738e-05,
+  "drift": 0.6895239822418199,
+  "costs": {
+   "Shared pool, no charge": 9.625203687152673,
+   "Equal per-client quotas": 9.625203687152673,
+   "Charge of Theorem 9": 8.524288893120646,
+   "Optimum from the fitted rate": 8.524288893120648,
+   "Oracle tuned on the held-out trace": 8.535722241923688
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Barack Obama",
+  "s": 0.0,
+  "lam_train": 1.3977939956394705e-05,
+  "lam_test": 1.171095862976673e-05,
+  "drift": 0.8378172081365349,
+  "costs": {
+   "Shared pool, no charge": 171.09901260404362,
+   "Equal per-client quotas": 88.17044166086039,
+   "Charge of Theorem 9": 88.17044166086038,
+   "Optimum from the fitted rate": 88.17044166086039,
+   "Oracle tuned on the held-out trace": 88.10096371202185
+  },
+  "oracle_rate": 2.4993588938555114
+ },
+ {
+  "page": "Barack Obama",
+  "s": 0.4901,
+  "lam_train": 1.3977939956394705e-05,
+  "lam_test": 1.171095862976673e-05,
+  "drift": 0.8378172081365349,
+  "costs": {
+   "Shared pool, no charge": 19.136850957780755,
+   "Equal per-client quotas": 19.91228620991945,
+   "Charge of Theorem 9": 19.136696957076804,
+   "Optimum from the fitted rate": 19.136696957076804,
+   "Oracle tuned on the held-out trace": 19.079959471214835
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Barack Obama",
+  "s": 1.0,
+  "lam_train": 1.3977939956394705e-05,
+  "lam_test": 1.171095862976673e-05,
+  "drift": 0.8378172081365349,
+  "costs": {
+   "Shared pool, no charge": 12.097516227207123,
+   "Equal per-client quotas": 12.097516227207123,
+   "Charge of Theorem 9": 10.810093510757623,
+   "Optimum from the fitted rate": 10.810093510757625,
+   "Oracle tuned on the held-out trace": 10.757585524661119
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Virat Kohli",
+  "s": 0.0,
+  "lam_train": 2.9099832086104043e-05,
+  "lam_test": 2.2128858179714238e-05,
+  "drift": 0.7604462498009178,
+  "costs": {
+   "Shared pool, no charge": 162.8936576403084,
+   "Equal per-client quotas": 80.63737807310896,
+   "Charge of Theorem 9": 80.63737807310895,
+   "Optimum from the fitted rate": 80.63737807310896,
+   "Oracle tuned on the held-out trace": 80.33873770903539
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Virat Kohli",
+  "s": 0.4901,
+  "lam_train": 2.9099832086104043e-05,
+  "lam_test": 2.2128858179714238e-05,
+  "drift": 0.7604462498009178,
+  "costs": {
+   "Shared pool, no charge": 17.005709915096357,
+   "Equal per-client quotas": 18.129217120430194,
+   "Charge of Theorem 9": 17.005555914392406,
+   "Optimum from the fitted rate": 17.005555914392406,
+   "Oracle tuned on the held-out trace": 16.502073309330715
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Virat Kohli",
+  "s": 1.0,
+  "lam_train": 2.9099832086104043e-05,
+  "lam_test": 2.2128858179714238e-05,
+  "drift": 0.7604462498009178,
+  "costs": {
+   "Shared pool, no charge": 11.470306595290914,
+   "Equal per-client quotas": 11.470306595290914,
+   "Charge of Theorem 9": 10.405104307785898,
+   "Optimum from the fitted rate": 10.4051043077859,
+   "Oracle tuned on the held-out trace": 10.361436304080941
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Shah Rukh Khan",
+  "s": 0.0,
+  "lam_train": 7.2665377087773024e-06,
+  "lam_test": 7.447053629140442e-06,
+  "drift": 1.0248420812769048,
+  "costs": {
+   "Shared pool, no charge": 188.08365656506248,
+   "Equal per-client quotas": 108.08135038812577,
+   "Charge of Theorem 9": 108.08135038812577,
+   "Optimum from the fitted rate": 108.08135038812577,
+   "Oracle tuned on the held-out trace": 105.69703546203625
+  },
+  "oracle_rate": 3.1915914025037284
+ },
+ {
+  "page": "Shah Rukh Khan",
+  "s": 0.4901,
+  "lam_train": 7.2665377087773024e-06,
+  "lam_test": 7.447053629140442e-06,
+  "drift": 1.0248420812769048,
+  "costs": {
+   "Shared pool, no charge": 22.96909078809593,
+   "Equal per-client quotas": 24.378891453863478,
+   "Charge of Theorem 9": 22.968936787391982,
+   "Optimum from the fitted rate": 22.968936787391982,
+   "Oracle tuned on the held-out trace": 22.864342734243653
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Shah Rukh Khan",
+  "s": 1.0,
+  "lam_train": 7.2665377087773024e-06,
+  "lam_test": 7.447053629140442e-06,
+  "drift": 1.0248420812769048,
+  "costs": {
+   "Shared pool, no charge": 14.919318859247005,
+   "Equal per-client quotas": 14.919318859247005,
+   "Charge of Theorem 9": 12.93222078633391,
+   "Optimum from the fitted rate": 12.93222078633391,
+   "Oracle tuned on the held-out trace": 12.882397752030721
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Albert Einstein",
+  "s": 0.0,
+  "lam_train": 1.3326530355248214e-05,
+  "lam_test": 1.0033406019451049e-05,
+  "drift": 0.752889593314116,
+  "costs": {
+   "Shared pool, no charge": 164.69362495350185,
+   "Equal per-client quotas": 80.27218900549599,
+   "Charge of Theorem 9": 80.27218900549597,
+   "Optimum from the fitted rate": 80.27218900549599,
+   "Oracle tuned on the held-out trace": 80.08152783174346
+  },
+  "oracle_rate": 1.9572664832328417
+ },
+ {
+  "page": "Albert Einstein",
+  "s": 0.4901,
+  "lam_train": 1.3326530355248214e-05,
+  "lam_test": 1.0033406019451049e-05,
+  "drift": 0.752889593314116,
+  "costs": {
+   "Shared pool, no charge": 17.778027397386783,
+   "Equal per-client quotas": 18.68990409631496,
+   "Charge of Theorem 9": 17.777873396682832,
+   "Optimum from the fitted rate": 17.777873396682832,
+   "Oracle tuned on the held-out trace": 17.81802566886303
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Albert Einstein",
+  "s": 1.0,
+  "lam_train": 1.3326530355248214e-05,
+  "lam_test": 1.0033406019451049e-05,
+  "drift": 0.752889593314116,
+  "costs": {
+   "Shared pool, no charge": 11.2547296659297,
+   "Equal per-client quotas": 11.2547296659297,
+   "Charge of Theorem 9": 10.398695680078209,
+   "Optimum from the fitted rate": 10.39869568007821,
+   "Oracle tuned on the held-out trace": 10.324762639607
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Beyonc\u00e9",
+  "s": 0.0,
+  "lam_train": 0.00019850905590762156,
+  "lam_test": 2.9054802767622654e-05,
+  "drift": 0.1463651249298351,
+  "costs": {
+   "Shared pool, no charge": 105.07137822467973,
+   "Equal per-client quotas": 20.173798213400808,
+   "Charge of Theorem 9": 20.173798213400808,
+   "Optimum from the fitted rate": 20.173798213400808,
+   "Oracle tuned on the held-out trace": 18.44022743103081
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Beyonc\u00e9",
+  "s": 0.4901,
+  "lam_train": 0.00019850905590762156,
+  "lam_test": 2.9054802767622654e-05,
+  "drift": 0.1463651249298351,
+  "costs": {
+   "Shared pool, no charge": 4.900061972206935,
+   "Equal per-client quotas": 4.29586257516812,
+   "Charge of Theorem 9": 4.8999079715029845,
+   "Optimum from the fitted rate": 4.8999079715029845,
+   "Oracle tuned on the held-out trace": 4.217432768428698
+  },
+  "oracle_rate": 0.45141706966010964
+ },
+ {
+  "page": "Beyonc\u00e9",
+  "s": 1.0,
+  "lam_train": 0.00019850905590762156,
+  "lam_test": 2.9054802767622654e-05,
+  "drift": 0.1463651249298351,
+  "costs": {
+   "Shared pool, no charge": 2.659768133926965,
+   "Equal per-client quotas": 2.659768133926965,
+   "Charge of Theorem 9": 3.104704324078638,
+   "Optimum from the fitted rate": 3.1047043240786394,
+   "Oracle tuned on the held-out trace": 2.6153381599100194
+  },
+  "oracle_rate": 0.35350805463634855
+ },
+ {
+  "page": "United States",
+  "s": 0.0,
+  "lam_train": 7.386393715635524e-05,
+  "lam_test": 3.151605174979864e-05,
+  "drift": 0.42667711691410976,
+  "costs": {
+   "Shared pool, no charge": 133.36898013037026,
+   "Equal per-client quotas": 48.284758565727905,
+   "Charge of Theorem 9": 48.284758565727905,
+   "Optimum from the fitted rate": 48.284758565727905,
+   "Oracle tuned on the held-out trace": 48.58957115299548
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "United States",
+  "s": 0.4901,
+  "lam_train": 7.386393715635524e-05,
+  "lam_test": 3.151605174979864e-05,
+  "drift": 0.42667711691410976,
+  "costs": {
+   "Shared pool, no charge": 10.586709303282088,
+   "Equal per-client quotas": 10.617588823265647,
+   "Charge of Theorem 9": 10.586555302578137,
+   "Optimum from the fitted rate": 10.586555302578137,
+   "Oracle tuned on the held-out trace": 10.441522921365854
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "United States",
+  "s": 1.0,
+  "lam_train": 7.386393715635524e-05,
+  "lam_test": 3.151605174979864e-05,
+  "drift": 0.42667711691410976,
+  "costs": {
+   "Shared pool, no charge": 6.634211522069244,
+   "Equal per-client quotas": 6.634211522069244,
+   "Charge of Theorem 9": 6.241137579918848,
+   "Optimum from the fitted rate": 6.241137579918849,
+   "Oracle tuned on the held-out trace": 5.977832345255396
+  },
+  "oracle_rate": 0.45141706966010964
+ },
+ {
+  "page": "India",
+  "s": 0.0,
+  "lam_train": 1.9211607918890167e-05,
+  "lam_test": 4.1229133322759856e-05,
+  "drift": 2.146053234941389,
+  "costs": {
+   "Shared pool, no charge": 275.92398907414037,
+   "Equal per-client quotas": 194.96363926515573,
+   "Charge of Theorem 9": 194.96363926515573,
+   "Optimum from the fitted rate": 194.96363926515573,
+   "Oracle tuned on the held-out trace": 191.26055299516796
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "India",
+  "s": 0.4901,
+  "lam_train": 1.9211607918890167e-05,
+  "lam_test": 4.1229133322759856e-05,
+  "drift": 2.146053234941389,
+  "costs": {
+   "Shared pool, no charge": 45.50689600875207,
+   "Equal per-client quotas": 48.03069003184808,
+   "Charge of Theorem 9": 45.506742008048114,
+   "Optimum from the fitted rate": 45.506742008048114,
+   "Oracle tuned on the held-out trace": 42.630274854687684
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "India",
+  "s": 1.0,
+  "lam_train": 1.9211607918890167e-05,
+  "lam_test": 4.1229133322759856e-05,
+  "drift": 2.146053234941389,
+  "costs": {
+   "Shared pool, no charge": 31.482768412367477,
+   "Equal per-client quotas": 31.482768412367477,
+   "Charge of Theorem 9": 26.745163753518458,
+   "Optimum from the fitted rate": 26.745163753518458,
+   "Oracle tuned on the held-out trace": 24.532536376605616
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "China",
+  "s": 0.0,
+  "lam_train": 1.496684641264917e-05,
+  "lam_test": 3.799212783335611e-05,
+  "drift": 2.5384190353718883,
+  "costs": {
+   "Shared pool, no charge": 341.87502465046464,
+   "Equal per-client quotas": 271.41031602552334,
+   "Charge of Theorem 9": 271.41031602552334,
+   "Optimum from the fitted rate": 271.41031602552334,
+   "Oracle tuned on the held-out trace": 266.7506266233506
+  },
+  "oracle_rate": 5.2043274473851655
+ },
+ {
+  "page": "China",
+  "s": 0.4901,
+  "lam_train": 1.496684641264917e-05,
+  "lam_test": 3.799212783335611e-05,
+  "drift": 2.5384190353718883,
+  "costs": {
+   "Shared pool, no charge": 53.75828504706575,
+   "Equal per-client quotas": 58.73590397172459,
+   "Charge of Theorem 9": 53.7581310463618,
+   "Optimum from the fitted rate": 53.7581310463618,
+   "Oracle tuned on the held-out trace": 52.81653545824677
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "China",
+  "s": 1.0,
+  "lam_train": 1.496684641264917e-05,
+  "lam_test": 3.799212783335611e-05,
+  "drift": 2.5384190353718883,
+  "costs": {
+   "Shared pool, no charge": 38.4710668396874,
+   "Equal per-client quotas": 38.4710668396874,
+   "Charge of Theorem 9": 31.591602971072223,
+   "Optimum from the fitted rate": 31.591602971072223,
+   "Oracle tuned on the held-out trace": 31.517850749915777
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "United Kingdom",
+  "s": 0.0,
+  "lam_train": 2.4073202778177724e-05,
+  "lam_test": 1.8899570877581237e-05,
+  "drift": 0.7850875121075968,
+  "costs": {
+   "Shared pool, no charge": 167.62186453525376,
+   "Equal per-client quotas": 82.9561736189079,
+   "Charge of Theorem 9": 82.95617361890788,
+   "Optimum from the fitted rate": 82.9561736189079,
+   "Oracle tuned on the held-out trace": 82.42612931087682
+  },
+  "oracle_rate": 1.9572664832328417
+ },
+ {
+  "page": "United Kingdom",
+  "s": 0.4901,
+  "lam_train": 2.4073202778177724e-05,
+  "lam_test": 1.8899570877581237e-05,
+  "drift": 0.7850875121075968,
+  "costs": {
+   "Shared pool, no charge": 18.23859881086524,
+   "Equal per-client quotas": 18.785467885099205,
+   "Charge of Theorem 9": 18.238444810161294,
+   "Optimum from the fitted rate": 18.238444810161294,
+   "Oracle tuned on the held-out trace": 18.021263513256745
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "United Kingdom",
+  "s": 1.0,
+  "lam_train": 2.4073202778177724e-05,
+  "lam_test": 1.8899570877581237e-05,
+  "drift": 0.7850875121075968,
+  "costs": {
+   "Shared pool, no charge": 11.706738208565985,
+   "Equal per-client quotas": 11.706738208565985,
+   "Charge of Theorem 9": 10.36080122902797,
+   "Optimum from the fitted rate": 10.360801229027972,
+   "Oracle tuned on the held-out trace": 10.332440234315968
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Germany",
+  "s": 0.0,
+  "lam_train": 1.6243230788034246e-05,
+  "lam_test": 1.7212170427640767e-05,
+  "drift": 1.0596519037530576,
+  "costs": {
+   "Shared pool, no charge": 193.91065818096476,
+   "Equal per-client quotas": 110.09907448817584,
+   "Charge of Theorem 9": 110.09907448817582,
+   "Optimum from the fitted rate": 110.09907448817584,
+   "Oracle tuned on the held-out trace": 109.25620827124244
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "Germany",
+  "s": 0.4901,
+  "lam_train": 1.6243230788034246e-05,
+  "lam_test": 1.7212170427640767e-05,
+  "drift": 1.0596519037530576,
+  "costs": {
+   "Shared pool, no charge": 23.053668194620485,
+   "Equal per-client quotas": 24.73404280735777,
+   "Charge of Theorem 9": 23.053514193916538,
+   "Optimum from the fitted rate": 23.053514193916538,
+   "Oracle tuned on the held-out trace": 22.503809993016123
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Germany",
+  "s": 1.0,
+  "lam_train": 1.6243230788034246e-05,
+  "lam_test": 1.7212170427640767e-05,
+  "drift": 1.0596519037530576,
+  "costs": {
+   "Shared pool, no charge": 15.09796200549736,
+   "Equal per-client quotas": 15.09796200549736,
+   "Charge of Theorem 9": 12.86301751370163,
+   "Optimum from the fitted rate": 12.863017513701635,
+   "Oracle tuned on the held-out trace": 12.870377409390045
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Japan",
+  "s": 0.0,
+  "lam_train": 1.291635812538417e-05,
+  "lam_test": 1.1044182700631011e-05,
+  "drift": 0.855053924134093,
+  "costs": {
+   "Shared pool, no charge": 171.080168915375,
+   "Equal per-client quotas": 90.35366170034207,
+   "Charge of Theorem 9": 90.35366170034207,
+   "Optimum from the fitted rate": 90.35366170034207,
+   "Oracle tuned on the held-out trace": 89.67224147548045
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "Japan",
+  "s": 0.4901,
+  "lam_train": 1.291635812538417e-05,
+  "lam_test": 1.1044182700631011e-05,
+  "drift": 0.855053924134093,
+  "costs": {
+   "Shared pool, no charge": 18.72717369870075,
+   "Equal per-client quotas": 20.129910440902773,
+   "Charge of Theorem 9": 18.7270196979968,
+   "Optimum from the fitted rate": 18.7270196979968,
+   "Oracle tuned on the held-out trace": 18.73959777658629
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Japan",
+  "s": 1.0,
+  "lam_train": 1.291635812538417e-05,
+  "lam_test": 1.1044182700631011e-05,
+  "drift": 0.855053924134093,
+  "costs": {
+   "Shared pool, no charge": 11.934645757168056,
+   "Equal per-client quotas": 11.934645757168056,
+   "Charge of Theorem 9": 10.724860115506715,
+   "Optimum from the fitted rate": 10.724860115506717,
+   "Oracle tuned on the held-out trace": 10.645445364272971
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Brazil",
+  "s": 0.0,
+  "lam_train": 1.9149950746863415e-05,
+  "lam_test": 1.040524372622131e-05,
+  "drift": 0.543356161264571,
+  "costs": {
+   "Shared pool, no charge": 143.7129314033139,
+   "Equal per-client quotas": 60.53468190701522,
+   "Charge of Theorem 9": 60.53468190701522,
+   "Optimum from the fitted rate": 60.53468190701522,
+   "Oracle tuned on the held-out trace": 58.57823136067731
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "Brazil",
+  "s": 0.4901,
+  "lam_train": 1.9149950746863415e-05,
+  "lam_test": 1.040524372622131e-05,
+  "drift": 0.543356161264571,
+  "costs": {
+   "Shared pool, no charge": 12.759351757684854,
+   "Equal per-client quotas": 13.178158258100666,
+   "Charge of Theorem 9": 12.759197756980903,
+   "Optimum from the fitted rate": 12.759197756980903,
+   "Oracle tuned on the held-out trace": 12.455446486014504
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Brazil",
+  "s": 1.0,
+  "lam_train": 1.9149950746863415e-05,
+  "lam_test": 1.040524372622131e-05,
+  "drift": 0.543356161264571,
+  "costs": {
+   "Shared pool, no charge": 7.765702884809637,
+   "Equal per-client quotas": 7.765702884809637,
+   "Charge of Theorem 9": 7.4129670327305845,
+   "Optimum from the fitted rate": 7.4129670327305845,
+   "Oracle tuned on the held-out trace": 7.1456724251499155
+  },
+  "oracle_rate": 0.35350805463634855
+ },
+ {
+  "page": "Canada",
+  "s": 0.0,
+  "lam_train": 2.4965168092675903e-05,
+  "lam_test": 1.1807148768821676e-05,
+  "drift": 0.47294489366108333,
+  "costs": {
+   "Shared pool, no charge": 136.94078529008303,
+   "Equal per-client quotas": 52.90150545813188,
+   "Charge of Theorem 9": 52.90150545813188,
+   "Optimum from the fitted rate": 52.90150545813188,
+   "Oracle tuned on the held-out trace": 52.330707427102645
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Canada",
+  "s": 0.4901,
+  "lam_train": 2.4965168092675903e-05,
+  "lam_test": 1.1807148768821676e-05,
+  "drift": 0.47294489366108333,
+  "costs": {
+   "Shared pool, no charge": 11.925205305564203,
+   "Equal per-client quotas": 11.850942423919918,
+   "Charge of Theorem 9": 11.925051304860252,
+   "Optimum from the fitted rate": 11.925051304860252,
+   "Oracle tuned on the held-out trace": 11.539719758579551
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Canada",
+  "s": 1.0,
+  "lam_train": 2.4965168092675903e-05,
+  "lam_test": 1.1807148768821676e-05,
+  "drift": 0.47294489366108333,
+  "costs": {
+   "Shared pool, no charge": 7.436181172192136,
+   "Equal per-client quotas": 7.436181172192136,
+   "Charge of Theorem 9": 7.081037502128344,
+   "Optimum from the fitted rate": 7.081037502128346,
+   "Oracle tuned on the held-out trace": 6.813999903018618
+  },
+  "oracle_rate": 0.45141706966010964
+ },
+ {
+  "page": "Australia",
+  "s": 0.0,
+  "lam_train": 2.5154873697605786e-05,
+  "lam_test": 1.4056167403747791e-05,
+  "drift": 0.5587850518639512,
+  "costs": {
+   "Shared pool, no charge": 145.12854442664104,
+   "Equal per-client quotas": 61.14518897575073,
+   "Charge of Theorem 9": 61.14518897575073,
+   "Optimum from the fitted rate": 61.14518897575073,
+   "Oracle tuned on the held-out trace": 59.923660108417636
+  },
+  "oracle_rate": 1.9572664832328417
+ },
+ {
+  "page": "Australia",
+  "s": 0.4901,
+  "lam_train": 2.5154873697605786e-05,
+  "lam_test": 1.4056167403747791e-05,
+  "drift": 0.5587850518639512,
+  "costs": {
+   "Shared pool, no charge": 13.290902330616959,
+   "Equal per-client quotas": 13.667169610898199,
+   "Charge of Theorem 9": 13.29074832991301,
+   "Optimum from the fitted rate": 13.29074832991301,
+   "Oracle tuned on the held-out trace": 12.99016027977603
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Australia",
+  "s": 1.0,
+  "lam_train": 2.5154873697605786e-05,
+  "lam_test": 1.4056167403747791e-05,
+  "drift": 0.5587850518639512,
+  "costs": {
+   "Shared pool, no charge": 8.61223315569769,
+   "Equal per-client quotas": 8.61223315569769,
+   "Charge of Theorem 9": 7.785024870269619,
+   "Optimum from the fitted rate": 7.785024870269619,
+   "Oracle tuned on the held-out trace": 7.644437927580685
+  },
+  "oracle_rate": 0.45141706966010964
+ },
+ {
+  "page": "Russia",
+  "s": 0.0,
+  "lam_train": 1.7400082767961273e-05,
+  "lam_test": 1.5208137288163511e-05,
+  "drift": 0.8740267210777993,
+  "costs": {
+   "Shared pool, no charge": 173.05198306361976,
+   "Equal per-client quotas": 92.4507995539662,
+   "Charge of Theorem 9": 92.45079955396619,
+   "Optimum from the fitted rate": 92.4507995539662,
+   "Oracle tuned on the held-out trace": 92.28063157309184
+  },
+  "oracle_rate": 1.9572664832328417
+ },
+ {
+  "page": "Russia",
+  "s": 0.4901,
+  "lam_train": 1.7400082767961273e-05,
+  "lam_test": 1.5208137288163511e-05,
+  "drift": 0.8740267210777993,
+  "costs": {
+   "Shared pool, no charge": 19.733551464180408,
+   "Equal per-client quotas": 20.642683588368325,
+   "Charge of Theorem 9": 19.733397463476454,
+   "Optimum from the fitted rate": 19.733397463476454,
+   "Oracle tuned on the held-out trace": 19.321967180337463
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Russia",
+  "s": 1.0,
+  "lam_train": 1.7400082767961273e-05,
+  "lam_test": 1.5208137288163511e-05,
+  "drift": 0.8740267210777993,
+  "costs": {
+   "Shared pool, no charge": 12.398843873905806,
+   "Equal per-client quotas": 12.398843873905806,
+   "Charge of Theorem 9": 11.140444348493787,
+   "Optimum from the fitted rate": 11.140444348493789,
+   "Oracle tuned on the held-out trace": 11.013633888265105
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Artificial intelligence",
+  "s": 0.0,
+  "lam_train": 2.85942532706645e-05,
+  "lam_test": 1.3451670692113906e-05,
+  "drift": 0.4704326622830289,
+  "costs": {
+   "Shared pool, no charge": 136.2335519689686,
+   "Equal per-client quotas": 53.90806773462956,
+   "Charge of Theorem 9": 53.90806773462956,
+   "Optimum from the fitted rate": 53.90806773462956,
+   "Oracle tuned on the held-out trace": 52.51989087743567
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Artificial intelligence",
+  "s": 0.4901,
+  "lam_train": 2.85942532706645e-05,
+  "lam_test": 1.3451670692113906e-05,
+  "drift": 0.4704326622830289,
+  "costs": {
+   "Shared pool, no charge": 11.234003022301252,
+   "Equal per-client quotas": 11.639092462003184,
+   "Charge of Theorem 9": 11.2338490215973,
+   "Optimum from the fitted rate": 11.2338490215973,
+   "Oracle tuned on the held-out trace": 11.00251861788162
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Artificial intelligence",
+  "s": 1.0,
+  "lam_train": 2.85942532706645e-05,
+  "lam_test": 1.3451670692113906e-05,
+  "drift": 0.4704326622830289,
+  "costs": {
+   "Shared pool, no charge": 7.06889885134751,
+   "Equal per-client quotas": 7.06889885134751,
+   "Charge of Theorem 9": 6.5225387524627925,
+   "Optimum from the fitted rate": 6.522538752462793,
+   "Oracle tuned on the held-out trace": 6.3795402088300905
+  },
+  "oracle_rate": 0.45141706966010964
+ },
+ {
+  "page": "ChatGPT",
+  "s": 0.0,
+  "lam_train": 2.0960741789531617e-05,
+  "lam_test": 2.782785460723142e-05,
+  "drift": 1.3276178336937212,
+  "costs": {
+   "Shared pool, no charge": 222.67042621183018,
+   "Equal per-client quotas": 141.45030263578266,
+   "Charge of Theorem 9": 141.45030263578266,
+   "Optimum from the fitted rate": 141.45030263578266,
+   "Oracle tuned on the held-out trace": 139.7269201227102
+  },
+  "oracle_rate": 2.4993588938555114
+ },
+ {
+  "page": "ChatGPT",
+  "s": 0.4901,
+  "lam_train": 2.0960741789531617e-05,
+  "lam_test": 2.782785460723142e-05,
+  "drift": 1.3276178336937212,
+  "costs": {
+   "Shared pool, no charge": 29.671227272695642,
+   "Equal per-client quotas": 32.59349030711976,
+   "Charge of Theorem 9": 29.671073271991688,
+   "Optimum from the fitted rate": 29.671073271991688,
+   "Oracle tuned on the held-out trace": 29.52623542866816
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "ChatGPT",
+  "s": 1.0,
+  "lam_train": 2.0960741789531617e-05,
+  "lam_test": 2.782785460723142e-05,
+  "drift": 1.3276178336937212,
+  "costs": {
+   "Shared pool, no charge": 18.87025134154829,
+   "Equal per-client quotas": 18.87025134154829,
+   "Charge of Theorem 9": 16.700131034414646,
+   "Optimum from the fitted rate": 16.700131034414646,
+   "Oracle tuned on the held-out trace": 16.69764263183662
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Google",
+  "s": 0.0,
+  "lam_train": 8.41740869761488e-06,
+  "lam_test": 7.956087810839434e-06,
+  "drift": 0.9451944293846437,
+  "costs": {
+   "Shared pool, no charge": 180.49819422959294,
+   "Equal per-client quotas": 98.63193403164503,
+   "Charge of Theorem 9": 98.63193403164503,
+   "Optimum from the fitted rate": 98.63193403164503,
+   "Oracle tuned on the held-out trace": 98.27606525422054
+  },
+  "oracle_rate": 1.9572664832328417
+ },
+ {
+  "page": "Google",
+  "s": 0.4901,
+  "lam_train": 8.41740869761488e-06,
+  "lam_test": 7.956087810839434e-06,
+  "drift": 0.9451944293846437,
+  "costs": {
+   "Shared pool, no charge": 21.013028929564054,
+   "Equal per-client quotas": 22.471504855661138,
+   "Charge of Theorem 9": 21.0128749288601,
+   "Optimum from the fitted rate": 21.0128749288601,
+   "Oracle tuned on the held-out trace": 20.71234204758711
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Google",
+  "s": 1.0,
+  "lam_train": 8.41740869761488e-06,
+  "lam_test": 7.956087810839434e-06,
+  "drift": 0.9451944293846437,
+  "costs": {
+   "Shared pool, no charge": 13.957466667602674,
+   "Equal per-client quotas": 13.957466667602674,
+   "Charge of Theorem 9": 11.994021551170164,
+   "Optimum from the fitted rate": 11.994021551170166,
+   "Oracle tuned on the held-out trace": 11.837646602450173
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Apple Inc.",
+  "s": 0.0,
+  "lam_train": 1.0310938902949541e-05,
+  "lam_test": 1.64291192538292e-05,
+  "drift": 1.5933679181368727,
+  "costs": {
+   "Shared pool, no charge": 251.91383244059077,
+   "Equal per-client quotas": 165.9695101297084,
+   "Charge of Theorem 9": 165.9695101297084,
+   "Optimum from the fitted rate": 165.9695101297084,
+   "Oracle tuned on the held-out trace": 163.33022485529958
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Apple Inc.",
+  "s": 0.4901,
+  "lam_train": 1.0310938902949541e-05,
+  "lam_test": 1.64291192538292e-05,
+  "drift": 1.5933679181368727,
+  "costs": {
+   "Shared pool, no charge": 33.27873255930667,
+   "Equal per-client quotas": 35.849618022207885,
+   "Charge of Theorem 9": 33.278578558602725,
+   "Optimum from the fitted rate": 33.278578558602725,
+   "Oracle tuned on the held-out trace": 32.72925491122637
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "Apple Inc.",
+  "s": 1.0,
+  "lam_train": 1.0310938902949541e-05,
+  "lam_test": 1.64291192538292e-05,
+  "drift": 1.5933679181368727,
+  "costs": {
+   "Shared pool, no charge": 21.591630565932437,
+   "Equal per-client quotas": 21.591630565932437,
+   "Charge of Theorem 9": 18.348400562091303,
+   "Optimum from the fitted rate": 18.348400562091303,
+   "Oracle tuned on the held-out trace": 18.353195991839257
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Microsoft",
+  "s": 0.0,
+  "lam_train": 5.951675079290879e-06,
+  "lam_test": 6.655442973826202e-06,
+  "drift": 1.1182470288043975,
+  "costs": {
+   "Shared pool, no charge": 196.61978109266636,
+   "Equal per-client quotas": 116.21224359092895,
+   "Charge of Theorem 9": 116.21224359092895,
+   "Optimum from the fitted rate": 116.21224359092895,
+   "Oracle tuned on the held-out trace": 113.60765254946568
+  },
+  "oracle_rate": 1.9572664832328417
+ },
+ {
+  "page": "Microsoft",
+  "s": 0.4901,
+  "lam_train": 5.951675079290879e-06,
+  "lam_test": 6.655442973826202e-06,
+  "drift": 1.1182470288043975,
+  "costs": {
+   "Shared pool, no charge": 24.2545006777396,
+   "Equal per-client quotas": 26.230824464293562,
+   "Charge of Theorem 9": 24.254346677035652,
+   "Optimum from the fitted rate": 24.254346677035652,
+   "Oracle tuned on the held-out trace": 24.22280851921292
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Microsoft",
+  "s": 1.0,
+  "lam_train": 5.951675079290879e-06,
+  "lam_test": 6.655442973826202e-06,
+  "drift": 1.1182470288043975,
+  "costs": {
+   "Shared pool, no charge": 15.99055539954314,
+   "Equal per-client quotas": 15.99055539954314,
+   "Charge of Theorem 9": 13.624442896480515,
+   "Optimum from the fitted rate": 13.624442896480517,
+   "Oracle tuned on the held-out trace": 13.620656647437855
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Bitcoin",
+  "s": 0.0,
+  "lam_train": 8.64488876403558e-06,
+  "lam_test": 1.0241909283810965e-05,
+  "drift": 1.1847358090273297,
+  "costs": {
+   "Shared pool, no charge": 194.6546987446411,
+   "Equal per-client quotas": 113.93854747340875,
+   "Charge of Theorem 9": 113.93854747340875,
+   "Optimum from the fitted rate": 113.93854747340875,
+   "Oracle tuned on the held-out trace": 115.23910460271304
+  },
+  "oracle_rate": 6.64573894438423
+ },
+ {
+  "page": "Bitcoin",
+  "s": 0.4901,
+  "lam_train": 8.64488876403558e-06,
+  "lam_test": 1.0241909283810965e-05,
+  "drift": 1.1847358090273297,
+  "costs": {
+   "Shared pool, no charge": 23.797391353403103,
+   "Equal per-client quotas": 26.295835459872283,
+   "Charge of Theorem 9": 23.797237352699153,
+   "Optimum from the fitted rate": 23.797237352699153,
+   "Oracle tuned on the held-out trace": 23.56956789766519
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "Bitcoin",
+  "s": 1.0,
+  "lam_train": 8.64488876403558e-06,
+  "lam_test": 1.0241909283810965e-05,
+  "drift": 1.1847358090273297,
+  "costs": {
+   "Shared pool, no charge": 14.564451421063934,
+   "Equal per-client quotas": 14.564451421063934,
+   "Charge of Theorem 9": 13.765815777093167,
+   "Optimum from the fitted rate": 13.765815777093168,
+   "Oracle tuned on the held-out trace": 13.68952421783897
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Linux",
+  "s": 0.0,
+  "lam_train": 8.849930061633783e-06,
+  "lam_test": 7.807801653889343e-06,
+  "drift": 0.8822444470762232,
+  "costs": {
+   "Shared pool, no charge": 176.91575252830253,
+   "Equal per-client quotas": 95.87204366077646,
+   "Charge of Theorem 9": 95.87204366077644,
+   "Optimum from the fitted rate": 95.87204366077646,
+   "Oracle tuned on the held-out trace": 93.32959338610077
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "Linux",
+  "s": 0.4901,
+  "lam_train": 8.849930061633783e-06,
+  "lam_test": 7.807801653889343e-06,
+  "drift": 0.8822444470762232,
+  "costs": {
+   "Shared pool, no charge": 20.315531016522694,
+   "Equal per-client quotas": 21.322874172392776,
+   "Charge of Theorem 9": 20.315377015818743,
+   "Optimum from the fitted rate": 20.315377015818743,
+   "Oracle tuned on the held-out trace": 20.64832461580183
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Linux",
+  "s": 1.0,
+  "lam_train": 8.849930061633783e-06,
+  "lam_test": 7.807801653889343e-06,
+  "drift": 0.8822444470762232,
+  "costs": {
+   "Shared pool, no charge": 13.772548822622193,
+   "Equal per-client quotas": 13.772548822622193,
+   "Charge of Theorem 9": 12.09684967848959,
+   "Optimum from the fitted rate": 12.09684967848959,
+   "Oracle tuned on the held-out trace": 11.986329136103182
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Python (programming language)",
+  "s": 0.0,
+  "lam_train": 1.14236983627679e-05,
+  "lam_test": 1.2564438654210022e-05,
+  "drift": 1.0998573540036753,
+  "costs": {
+   "Shared pool, no charge": 198.19446068860552,
+   "Equal per-client quotas": 115.3930733480039,
+   "Charge of Theorem 9": 115.39307334800388,
+   "Optimum from the fitted rate": 115.3930733480039,
+   "Oracle tuned on the held-out trace": 114.83686234485197
+  },
+  "oracle_rate": 2.4993588938555114
+ },
+ {
+  "page": "Python (programming language)",
+  "s": 0.4901,
+  "lam_train": 1.14236983627679e-05,
+  "lam_test": 1.2564438654210022e-05,
+  "drift": 1.0998573540036753,
+  "costs": {
+   "Shared pool, no charge": 24.496474360038103,
+   "Equal per-client quotas": 26.05993148651709,
+   "Charge of Theorem 9": 24.49632035933415,
+   "Optimum from the fitted rate": 24.49632035933415,
+   "Oracle tuned on the held-out trace": 24.251952188492037
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Python (programming language)",
+  "s": 1.0,
+  "lam_train": 1.14236983627679e-05,
+  "lam_test": 1.2564438654210022e-05,
+  "drift": 1.0998573540036753,
+  "costs": {
+   "Shared pool, no charge": 16.065006936831768,
+   "Equal per-client quotas": 16.065006936831768,
+   "Charge of Theorem 9": 13.797928025607737,
+   "Optimum from the fitted rate": 13.797928025607739,
+   "Oracle tuned on the held-out trace": 13.723049135239359
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Internet",
+  "s": 0.0,
+  "lam_train": 5.484895268258266e-06,
+  "lam_test": 3.162407728088776e-06,
+  "drift": 0.5765666568676345,
+  "costs": {
+   "Shared pool, no charge": 147.096473405432,
+   "Equal per-client quotas": 65.61017614128124,
+   "Charge of Theorem 9": 65.61017614128123,
+   "Optimum from the fitted rate": 65.61017614128124,
+   "Oracle tuned on the held-out trace": 63.76614305361158
+  },
+  "oracle_rate": 1.9572664832328417
+ },
+ {
+  "page": "Internet",
+  "s": 0.4901,
+  "lam_train": 5.484895268258266e-06,
+  "lam_test": 3.162407728088776e-06,
+  "drift": 0.5765666568676345,
+  "costs": {
+   "Shared pool, no charge": 13.95746941867457,
+   "Equal per-client quotas": 14.807376879488425,
+   "Charge of Theorem 9": 13.95731541797062,
+   "Optimum from the fitted rate": 13.95731541797062,
+   "Oracle tuned on the held-out trace": 13.979046231357366
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Internet",
+  "s": 1.0,
+  "lam_train": 5.484895268258266e-06,
+  "lam_test": 3.162407728088776e-06,
+  "drift": 0.5765666568676345,
+  "costs": {
+   "Shared pool, no charge": 9.384786532963153,
+   "Equal per-client quotas": 9.384786532963153,
+   "Charge of Theorem 9": 8.261577082454181,
+   "Optimum from the fitted rate": 8.261577082454181,
+   "Oracle tuned on the held-out trace": 8.180794548169645
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Wikipedia",
+  "s": 0.0,
+  "lam_train": 1.4839121199614165e-05,
+  "lam_test": 1.0491877711294444e-05,
+  "drift": 0.7070417156217611,
+  "costs": {
+   "Shared pool, no charge": 159.73840818446402,
+   "Equal per-client quotas": 76.71289169592663,
+   "Charge of Theorem 9": 76.71289169592663,
+   "Optimum from the fitted rate": 76.71289169592663,
+   "Oracle tuned on the held-out trace": 75.86600790189051
+  },
+  "oracle_rate": 1.9572664832328417
+ },
+ {
+  "page": "Wikipedia",
+  "s": 0.4901,
+  "lam_train": 1.4839121199614165e-05,
+  "lam_test": 1.0491877711294444e-05,
+  "drift": 0.7070417156217611,
+  "costs": {
+   "Shared pool, no charge": 16.154140756982567,
+   "Equal per-client quotas": 16.497397347844316,
+   "Charge of Theorem 9": 16.153986756278616,
+   "Optimum from the fitted rate": 16.153986756278616,
+   "Oracle tuned on the held-out trace": 16.01623688001627
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Wikipedia",
+  "s": 1.0,
+  "lam_train": 1.4839121199614165e-05,
+  "lam_test": 1.0491877711294444e-05,
+  "drift": 0.7070417156217611,
+  "costs": {
+   "Shared pool, no charge": 10.49183482442994,
+   "Equal per-client quotas": 10.49183482442994,
+   "Charge of Theorem 9": 9.285501590235011,
+   "Optimum from the fitted rate": 9.285501590235013,
+   "Oracle tuned on the held-out trace": 9.153549602415817
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "FIFA World Cup",
+  "s": 0.0,
+  "lam_train": 6.649452726744208e-06,
+  "lam_test": 8.543886833576185e-06,
+  "drift": 1.2849007556986656,
+  "costs": {
+   "Shared pool, no charge": 217.16557441863756,
+   "Equal per-client quotas": 132.42194457014398,
+   "Charge of Theorem 9": 132.42194457014398,
+   "Optimum from the fitted rate": 132.42194457014398,
+   "Oracle tuned on the held-out trace": 129.0615524478568
+  },
+  "oracle_rate": 1.9572664832328417
+ },
+ {
+  "page": "FIFA World Cup",
+  "s": 0.4901,
+  "lam_train": 6.649452726744208e-06,
+  "lam_test": 8.543886833576185e-06,
+  "drift": 1.2849007556986656,
+  "costs": {
+   "Shared pool, no charge": 25.627949837467323,
+   "Equal per-client quotas": 28.624726836893032,
+   "Charge of Theorem 9": 25.627795836763372,
+   "Optimum from the fitted rate": 25.627795836763372,
+   "Oracle tuned on the held-out trace": 25.557889288947887
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "FIFA World Cup",
+  "s": 1.0,
+  "lam_train": 6.649452726744208e-06,
+  "lam_test": 8.543886833576185e-06,
+  "drift": 1.2849007556986656,
+  "costs": {
+   "Shared pool, no charge": 17.22561369608871,
+   "Equal per-client quotas": 17.22561369608871,
+   "Charge of Theorem 9": 14.67484506326629,
+   "Optimum from the fitted rate": 14.67484506326629,
+   "Oracle tuned on the held-out trace": 14.634746467336209
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Olympic Games",
+  "s": 0.0,
+  "lam_train": 6.805160469668878e-06,
+  "lam_test": 3.3619486314642916e-06,
+  "drift": 0.4940292953338506,
+  "costs": {
+   "Shared pool, no charge": 137.55964739687076,
+   "Equal per-client quotas": 56.937119513232794,
+   "Charge of Theorem 9": 56.937119513232794,
+   "Optimum from the fitted rate": 56.937119513232794,
+   "Oracle tuned on the held-out trace": 55.803454323147776
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Olympic Games",
+  "s": 0.4901,
+  "lam_train": 6.805160469668878e-06,
+  "lam_test": 3.3619486314642916e-06,
+  "drift": 0.4940292953338506,
+  "costs": {
+   "Shared pool, no charge": 12.385547447494467,
+   "Equal per-client quotas": 12.223482615767566,
+   "Charge of Theorem 9": 12.318554421889763,
+   "Optimum from the fitted rate": 12.318554421889763,
+   "Oracle tuned on the held-out trace": 12.072919456881271
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Olympic Games",
+  "s": 1.0,
+  "lam_train": 6.805160469668878e-06,
+  "lam_test": 3.3619486314642916e-06,
+  "drift": 0.4940292953338506,
+  "costs": {
+   "Shared pool, no charge": 7.613063261582866,
+   "Equal per-client quotas": 7.613063261582866,
+   "Charge of Theorem 9": 7.262082598207133,
+   "Optimum from the fitted rate": 7.262082598207134,
+   "Oracle tuned on the held-out trace": 7.0956344193401515
+  },
+  "oracle_rate": 0.45141706966010964
+ },
+ {
+  "page": "Indian Premier League",
+  "s": 0.0,
+  "lam_train": 2.6810890470990858e-05,
+  "lam_test": 1.3990143936594595e-05,
+  "drift": 0.5218082536919766,
+  "costs": {
+   "Shared pool, no charge": 140.8465235267371,
+   "Equal per-client quotas": 59.29691307362322,
+   "Charge of Theorem 9": 59.29691307362322,
+   "Optimum from the fitted rate": 59.29691307362322,
+   "Oracle tuned on the held-out trace": 56.54054140807157
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "Indian Premier League",
+  "s": 0.4901,
+  "lam_train": 2.6810890470990858e-05,
+  "lam_test": 1.3990143936594595e-05,
+  "drift": 0.5218082536919766,
+  "costs": {
+   "Shared pool, no charge": 12.088959267092065,
+   "Equal per-client quotas": 12.35670674676564,
+   "Charge of Theorem 9": 12.088805266388112,
+   "Optimum from the fitted rate": 12.088805266388112,
+   "Oracle tuned on the held-out trace": 11.988250857478704
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Indian Premier League",
+  "s": 1.0,
+  "lam_train": 2.6810890470990858e-05,
+  "lam_test": 1.3990143936594595e-05,
+  "drift": 0.5218082536919766,
+  "costs": {
+   "Shared pool, no charge": 7.761090838281812,
+   "Equal per-client quotas": 7.761090838281812,
+   "Charge of Theorem 9": 7.165560983386878,
+   "Optimum from the fitted rate": 7.165560983386879,
+   "Oracle tuned on the held-out trace": 7.065716040061759
+  },
+  "oracle_rate": 0.45141706966010964
+ },
+ {
+  "page": "Premier League",
+  "s": 0.0,
+  "lam_train": 2.1980348908005704e-05,
+  "lam_test": 1.2226629125815723e-05,
+  "drift": 0.5562527317918292,
+  "costs": {
+   "Shared pool, no charge": 144.221190790157,
+   "Equal per-client quotas": 60.42610836809323,
+   "Charge of Theorem 9": 60.42610836809323,
+   "Optimum from the fitted rate": 60.42610836809323,
+   "Oracle tuned on the held-out trace": 59.20194638945782
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "Premier League",
+  "s": 0.4901,
+  "lam_train": 2.1980348908005704e-05,
+  "lam_test": 1.2226629125815723e-05,
+  "drift": 0.5562527317918292,
+  "costs": {
+   "Shared pool, no charge": 12.777358587422313,
+   "Equal per-client quotas": 13.510075028634112,
+   "Charge of Theorem 9": 12.777204586718362,
+   "Optimum from the fitted rate": 12.777204586718362,
+   "Oracle tuned on the held-out trace": 12.761209410387394
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Premier League",
+  "s": 1.0,
+  "lam_train": 2.1980348908005704e-05,
+  "lam_test": 1.2226629125815723e-05,
+  "drift": 0.5562527317918292,
+  "costs": {
+   "Shared pool, no charge": 7.74373943826388,
+   "Equal per-client quotas": 7.74373943826388,
+   "Charge of Theorem 9": 7.319100239483631,
+   "Optimum from the fitted rate": 7.319100239483632,
+   "Oracle tuned on the held-out trace": 7.110159261754599
+  },
+  "oracle_rate": 0.45141706966010964
+ },
+ {
+  "page": "Formula One",
+  "s": 0.0,
+  "lam_train": 1.5170488731341229e-05,
+  "lam_test": 1.9323242783663414e-05,
+  "drift": 1.2737389761044988,
+  "costs": {
+   "Shared pool, no charge": 214.66889706863788,
+   "Equal per-client quotas": 132.17004009026994,
+   "Charge of Theorem 9": 132.1700400902699,
+   "Optimum from the fitted rate": 132.17004009026994,
+   "Oracle tuned on the held-out trace": 131.32158319124764
+  },
+  "oracle_rate": 1.9572664832328417
+ },
+ {
+  "page": "Formula One",
+  "s": 0.4901,
+  "lam_train": 1.5170488731341229e-05,
+  "lam_test": 1.9323242783663414e-05,
+  "drift": 1.2737389761044988,
+  "costs": {
+   "Shared pool, no charge": 27.45448551405748,
+   "Equal per-client quotas": 32.11897187320869,
+   "Charge of Theorem 9": 27.454331513353527,
+   "Optimum from the fitted rate": 27.454331513353527,
+   "Oracle tuned on the held-out trace": 27.71621215138671
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "Formula One",
+  "s": 1.0,
+  "lam_train": 1.5170488731341229e-05,
+  "lam_test": 1.9323242783663414e-05,
+  "drift": 1.2737389761044988,
+  "costs": {
+   "Shared pool, no charge": 18.430133946697158,
+   "Equal per-client quotas": 18.430133946697158,
+   "Charge of Theorem 9": 15.929509751774058,
+   "Optimum from the fitted rate": 15.929509751774058,
+   "Oracle tuned on the held-out trace": 15.799935973028068
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Super Bowl",
+  "s": 0.0,
+  "lam_train": 1.1154799813215725e-05,
+  "lam_test": 1.175069264687175e-05,
+  "drift": 1.0534203072788484,
+  "costs": {
+   "Shared pool, no charge": 193.94418715115887,
+   "Equal per-client quotas": 109.71789280231947,
+   "Charge of Theorem 9": 109.71789280231945,
+   "Optimum from the fitted rate": 109.71789280231947,
+   "Oracle tuned on the held-out trace": 107.23779028418313
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Super Bowl",
+  "s": 0.4901,
+  "lam_train": 1.1154799813215725e-05,
+  "lam_test": 1.175069264687175e-05,
+  "drift": 1.0534203072788484,
+  "costs": {
+   "Shared pool, no charge": 21.728005659897246,
+   "Equal per-client quotas": 23.102601690216073,
+   "Charge of Theorem 9": 21.727851659193295,
+   "Optimum from the fitted rate": 21.727851659193295,
+   "Oracle tuned on the held-out trace": 22.352079821268273
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Super Bowl",
+  "s": 1.0,
+  "lam_train": 1.1154799813215725e-05,
+  "lam_test": 1.175069264687175e-05,
+  "drift": 1.0534203072788484,
+  "costs": {
+   "Shared pool, no charge": 13.700883776359468,
+   "Equal per-client quotas": 13.700883776359468,
+   "Charge of Theorem 9": 12.590756422165521,
+   "Optimum from the fitted rate": 12.590756422165525,
+   "Oracle tuned on the held-out trace": 12.52963245426922
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Wimbledon Championships",
+  "s": 0.0,
+  "lam_train": 6.248851210630478e-06,
+  "lam_test": 6.137986696494456e-06,
+  "drift": 0.9822584167234738,
+  "costs": {
+   "Shared pool, no charge": 185.21867399407063,
+   "Equal per-client quotas": 102.9171117045812,
+   "Charge of Theorem 9": 102.9171117045812,
+   "Optimum from the fitted rate": 102.9171117045812,
+   "Oracle tuned on the held-out trace": 100.6249639759078
+  },
+  "oracle_rate": 3.1915914025037284
+ },
+ {
+  "page": "Wimbledon Championships",
+  "s": 0.4901,
+  "lam_train": 6.248851210630478e-06,
+  "lam_test": 6.137986696494456e-06,
+  "drift": 0.9822584167234738,
+  "costs": {
+   "Shared pool, no charge": 20.59749867251776,
+   "Equal per-client quotas": 21.62647159245468,
+   "Charge of Theorem 9": 20.597344671813808,
+   "Optimum from the fitted rate": 20.597344671813808,
+   "Oracle tuned on the held-out trace": 20.285846658432494
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Wimbledon Championships",
+  "s": 1.0,
+  "lam_train": 6.248851210630478e-06,
+  "lam_test": 6.137986696494456e-06,
+  "drift": 0.9822584167234738,
+  "costs": {
+   "Shared pool, no charge": 13.559632342928131,
+   "Equal per-client quotas": 13.559632342928131,
+   "Charge of Theorem 9": 11.40591160200585,
+   "Optimum from the fitted rate": 11.40591160200585,
+   "Oracle tuned on the held-out trace": 11.346939606780078
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Tour de France",
+  "s": 0.0,
+  "lam_train": 5.98391043287656e-06,
+  "lam_test": 4.0743851067692e-06,
+  "drift": 0.6808900555034844,
+  "costs": {
+   "Shared pool, no charge": 156.6404639279627,
+   "Equal per-client quotas": 72.57084232488344,
+   "Charge of Theorem 9": 72.57084232488343,
+   "Optimum from the fitted rate": 72.57084232488344,
+   "Oracle tuned on the held-out trace": 72.77595852566934
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "Tour de France",
+  "s": 0.4901,
+  "lam_train": 5.98391043287656e-06,
+  "lam_test": 4.0743851067692e-06,
+  "drift": 0.6808900555034844,
+  "costs": {
+   "Shared pool, no charge": 14.936936399036304,
+   "Equal per-client quotas": 15.432322090875038,
+   "Charge of Theorem 9": 14.936782398332353,
+   "Optimum from the fitted rate": 14.936782398332353,
+   "Oracle tuned on the held-out trace": 14.90135515791002
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Tour de France",
+  "s": 1.0,
+  "lam_train": 5.98391043287656e-06,
+  "lam_test": 4.0743851067692e-06,
+  "drift": 0.6808900555034844,
+  "costs": {
+   "Shared pool, no charge": 9.465411728137722,
+   "Equal per-client quotas": 9.465411728137722,
+   "Charge of Theorem 9": 8.411778938293232,
+   "Optimum from the fitted rate": 8.411778938293233,
+   "Oracle tuned on the held-out trace": 8.336011439798641
+  },
+  "oracle_rate": 0.45141706966010964
+ },
+ {
+  "page": "Cricket World Cup",
+  "s": 0.0,
+  "lam_train": 9.656378962862175e-06,
+  "lam_test": 1.1235365809508725e-05,
+  "drift": 1.1635174896013543,
+  "costs": {
+   "Shared pool, no charge": 202.89142175675582,
+   "Equal per-client quotas": 118.76173665675128,
+   "Charge of Theorem 9": 118.76173665675128,
+   "Optimum from the fitted rate": 118.76173665675128,
+   "Oracle tuned on the held-out trace": 119.49676970489458
+  },
+  "oracle_rate": 1.9572664832328417
+ },
+ {
+  "page": "Cricket World Cup",
+  "s": 0.4901,
+  "lam_train": 9.656378962862175e-06,
+  "lam_test": 1.1235365809508725e-05,
+  "drift": 1.1635174896013543,
+  "costs": {
+   "Shared pool, no charge": 25.6719034397196,
+   "Equal per-client quotas": 27.130470087173506,
+   "Charge of Theorem 9": 25.671749439015645,
+   "Optimum from the fitted rate": 25.671749439015645,
+   "Oracle tuned on the held-out trace": 25.97560791406116
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "Cricket World Cup",
+  "s": 1.0,
+  "lam_train": 9.656378962862175e-06,
+  "lam_test": 1.1235365809508725e-05,
+  "drift": 1.1635174896013543,
+  "costs": {
+   "Shared pool, no charge": 16.712469112292496,
+   "Equal per-client quotas": 16.712469112292496,
+   "Charge of Theorem 9": 15.445595367124595,
+   "Optimum from the fitted rate": 15.445595367124596,
+   "Oracle tuned on the held-out trace": 15.281131001502985
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "COVID-19 pandemic",
+  "s": 0.0,
+  "lam_train": 2.322858119035527e-05,
+  "lam_test": 9.746914867284388e-06,
+  "drift": 0.4196087047852669,
+  "costs": {
+   "Shared pool, no charge": 130.94775344608698,
+   "Equal per-client quotas": 46.25965352610276,
+   "Charge of Theorem 9": 46.25965352610276,
+   "Optimum from the fitted rate": 46.25965352610276,
+   "Oracle tuned on the held-out trace": 44.41395074838899
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "COVID-19 pandemic",
+  "s": 0.4901,
+  "lam_train": 2.322858119035527e-05,
+  "lam_test": 9.746914867284388e-06,
+  "drift": 0.4196087047852669,
+  "costs": {
+   "Shared pool, no charge": 10.106483549062538,
+   "Equal per-client quotas": 9.879520942296416,
+   "Charge of Theorem 9": 10.106329548358588,
+   "Optimum from the fitted rate": 10.106329548358588,
+   "Oracle tuned on the held-out trace": 9.315353178501098
+  },
+  "oracle_rate": 0.45141706966010964
+ },
+ {
+  "page": "COVID-19 pandemic",
+  "s": 1.0,
+  "lam_train": 2.322858119035527e-05,
+  "lam_test": 9.746914867284388e-06,
+  "drift": 0.4196087047852669,
+  "costs": {
+   "Shared pool, no charge": 6.043315263695881,
+   "Equal per-client quotas": 6.043315263695881,
+   "Charge of Theorem 9": 5.813577734832425,
+   "Optimum from the fitted rate": 5.813577734832426,
+   "Oracle tuned on the held-out trace": 5.521715106901728
+  },
+  "oracle_rate": 0.35350805463634855
+ },
+ {
+  "page": "Climate change",
+  "s": 0.0,
+  "lam_train": 1.536787508621932e-05,
+  "lam_test": 1.125603275187793e-05,
+  "drift": 0.7324391100739386,
+  "costs": {
+   "Shared pool, no charge": 163.9521814817113,
+   "Equal per-client quotas": 78.83912989836182,
+   "Charge of Theorem 9": 78.8391298983618,
+   "Optimum from the fitted rate": 78.83912989836182,
+   "Oracle tuned on the held-out trace": 78.34457835145939
+  },
+  "oracle_rate": 2.4993588938555114
+ },
+ {
+  "page": "Climate change",
+  "s": 0.4901,
+  "lam_train": 1.536787508621932e-05,
+  "lam_test": 1.125603275187793e-05,
+  "drift": 0.7324391100739386,
+  "costs": {
+   "Shared pool, no charge": 17.310367058920793,
+   "Equal per-client quotas": 17.426028420880577,
+   "Charge of Theorem 9": 17.310213058216846,
+   "Optimum from the fitted rate": 17.310213058216846,
+   "Oracle tuned on the held-out trace": 16.55944715771569
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Climate change",
+  "s": 1.0,
+  "lam_train": 1.536787508621932e-05,
+  "lam_test": 1.125603275187793e-05,
+  "drift": 0.7324391100739386,
+  "costs": {
+   "Shared pool, no charge": 10.488529134664232,
+   "Equal per-client quotas": 10.488529134664232,
+   "Charge of Theorem 9": 9.623791336667466,
+   "Optimum from the fitted rate": 9.623791336667468,
+   "Oracle tuned on the held-out trace": 9.554289808677167
+  },
+  "oracle_rate": 0.45141706966010964
+ },
+ {
+  "page": "Evolution",
+  "s": 0.0,
+  "lam_train": 7.3575498260234065e-06,
+  "lam_test": 2.97055331533182e-06,
+  "drift": 0.40374219483027796,
+  "costs": {
+   "Shared pool, no charge": 130.81370440903788,
+   "Equal per-client quotas": 46.07035534369484,
+   "Charge of Theorem 9": 46.07035534369484,
+   "Optimum from the fitted rate": 46.07035534369484,
+   "Oracle tuned on the held-out trace": 45.78923062545987
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Evolution",
+  "s": 0.4901,
+  "lam_train": 7.3575498260234065e-06,
+  "lam_test": 2.97055331533182e-06,
+  "drift": 0.40374219483027796,
+  "costs": {
+   "Shared pool, no charge": 9.891881696298695,
+   "Equal per-client quotas": 9.862248222198565,
+   "Charge of Theorem 9": 9.891727695594744,
+   "Optimum from the fitted rate": 9.891727695594744,
+   "Oracle tuned on the held-out trace": 9.412854521819533
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Evolution",
+  "s": 1.0,
+  "lam_train": 7.3575498260234065e-06,
+  "lam_test": 2.97055331533182e-06,
+  "drift": 0.40374219483027796,
+  "costs": {
+   "Shared pool, no charge": 5.913364642187928,
+   "Equal per-client quotas": 5.913364642187928,
+   "Charge of Theorem 9": 5.774416438688342,
+   "Optimum from the fitted rate": 5.774416438688344,
+   "Oracle tuned on the held-out trace": 5.605440836269971
+  },
+  "oracle_rate": 0.35350805463634855
+ },
+ {
+  "page": "Black hole",
+  "s": 0.0,
+  "lam_train": 4.863208721455563e-06,
+  "lam_test": 3.668592230795654e-05,
+  "drift": 7.543563192364157,
+  "costs": {
+   "Shared pool, no charge": 821.7674111653563,
+   "Equal per-client quotas": 758.9571226967433,
+   "Charge of Theorem 9": 758.9571226967433,
+   "Optimum from the fitted rate": 758.9571226967433,
+   "Oracle tuned on the held-out trace": 755.3169948500566
+  },
+  "oracle_rate": 5.2043274473851655
+ },
+ {
+  "page": "Black hole",
+  "s": 0.4901,
+  "lam_train": 4.863208721455563e-06,
+  "lam_test": 3.668592230795654e-05,
+  "drift": 7.543563192364157,
+  "costs": {
+   "Shared pool, no charge": 142.52621924523658,
+   "Equal per-client quotas": 157.37253266588135,
+   "Charge of Theorem 9": 142.52606524453265,
+   "Optimum from the fitted rate": 142.52606524453265,
+   "Oracle tuned on the held-out trace": 131.2914015521991
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "Black hole",
+  "s": 1.0,
+  "lam_train": 4.863208721455563e-06,
+  "lam_test": 3.668592230795654e-05,
+  "drift": 7.543563192364157,
+  "costs": {
+   "Shared pool, no charge": 93.92555834892129,
+   "Equal per-client quotas": 93.92555834892129,
+   "Charge of Theorem 9": 80.24444142214178,
+   "Optimum from the fitted rate": 80.24444142214178,
+   "Oracle tuned on the held-out trace": 73.04897581721589
+  },
+  "oracle_rate": 4.075547415610406
+ },
+ {
+  "page": "DNA",
+  "s": 0.0,
+  "lam_train": 5.250551922881407e-06,
+  "lam_test": 2.8252524194766015e-06,
+  "drift": 0.5380867499213596,
+  "costs": {
+   "Shared pool, no charge": 143.56155037024317,
+   "Equal per-client quotas": 60.25468475274016,
+   "Charge of Theorem 9": 60.25468475274016,
+   "Optimum from the fitted rate": 60.25468475274016,
+   "Oracle tuned on the held-out trace": 59.56810411614981
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "DNA",
+  "s": 0.4901,
+  "lam_train": 5.250551922881407e-06,
+  "lam_test": 2.8252524194766015e-06,
+  "drift": 0.5380867499213596,
+  "costs": {
+   "Shared pool, no charge": 13.229298613534198,
+   "Equal per-client quotas": 13.272335520982177,
+   "Charge of Theorem 9": 13.229144612830247,
+   "Optimum from the fitted rate": 13.229144612830247,
+   "Oracle tuned on the held-out trace": 13.14496903854909
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "DNA",
+  "s": 1.0,
+  "lam_train": 5.250551922881407e-06,
+  "lam_test": 2.8252524194766015e-06,
+  "drift": 0.5380867499213596,
+  "costs": {
+   "Shared pool, no charge": 8.515039318852883,
+   "Equal per-client quotas": 8.515039318852883,
+   "Charge of Theorem 9": 7.56917272853327,
+   "Optimum from the fitted rate": 7.569172728533271,
+   "Oracle tuned on the held-out trace": 7.487558553296292
+  },
+  "oracle_rate": 0.45141706966010964
+ },
+ {
+  "page": "World War II",
+  "s": 0.0,
+  "lam_train": 1.4294274906808196e-05,
+  "lam_test": 1.7327460382296852e-05,
+  "drift": 1.2121958263195278,
+  "costs": {
+   "Shared pool, no charge": 204.79205119854282,
+   "Equal per-client quotas": 122.98736772560487,
+   "Charge of Theorem 9": 122.98736772560487,
+   "Optimum from the fitted rate": 122.98736772560487,
+   "Oracle tuned on the held-out trace": 122.23751484525258
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "World War II",
+  "s": 0.4901,
+  "lam_train": 1.4294274906808196e-05,
+  "lam_test": 1.7327460382296852e-05,
+  "drift": 1.2121958263195278,
+  "costs": {
+   "Shared pool, no charge": 25.598808797158238,
+   "Equal per-client quotas": 26.905980652094296,
+   "Charge of Theorem 9": 25.598654796454284,
+   "Optimum from the fitted rate": 25.598654796454284,
+   "Oracle tuned on the held-out trace": 25.384867664931125
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "World War II",
+  "s": 1.0,
+  "lam_train": 1.4294274906808196e-05,
+  "lam_test": 1.7327460382296852e-05,
+  "drift": 1.2121958263195278,
+  "costs": {
+   "Shared pool, no charge": 16.111505440120705,
+   "Equal per-client quotas": 16.111505440120705,
+   "Charge of Theorem 9": 14.554030249879482,
+   "Optimum from the fitted rate": 14.554030249879483,
+   "Oracle tuned on the held-out trace": 14.578894871715391
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Mars",
+  "s": 0.0,
+  "lam_train": 5.870547689073887e-06,
+  "lam_test": 7.0058917094760075e-06,
+  "drift": 1.1933966097431068,
+  "costs": {
+   "Shared pool, no charge": 211.02946147002103,
+   "Equal per-client quotas": 126.95233413814675,
+   "Charge of Theorem 9": 126.95233413814675,
+   "Optimum from the fitted rate": 126.95233413814675,
+   "Oracle tuned on the held-out trace": 127.26446445986942
+  },
+  "oracle_rate": 1.9572664832328417
+ },
+ {
+  "page": "Mars",
+  "s": 0.4901,
+  "lam_train": 5.870547689073887e-06,
+  "lam_test": 7.0058917094760075e-06,
+  "drift": 1.1933966097431068,
+  "costs": {
+   "Shared pool, no charge": 27.694524344117976,
+   "Equal per-client quotas": 29.93284404873177,
+   "Charge of Theorem 9": 27.694370343414022,
+   "Optimum from the fitted rate": 27.694370343414022,
+   "Oracle tuned on the held-out trace": 26.70676704303534
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Mars",
+  "s": 1.0,
+  "lam_train": 5.870547689073887e-06,
+  "lam_test": 7.0058917094760075e-06,
+  "drift": 1.1933966097431068,
+  "costs": {
+   "Shared pool, no charge": 17.38861997589497,
+   "Equal per-client quotas": 17.38861997589497,
+   "Charge of Theorem 9": 15.087115937698025,
+   "Optimum from the fitted rate": 15.087115937698025,
+   "Oracle tuned on the held-out trace": 14.921965950652298
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Moon",
+  "s": 0.0,
+  "lam_train": 1.4579324110414956e-05,
+  "lam_test": 1.3340452692704943e-05,
+  "drift": 0.9150254560274843,
+  "costs": {
+   "Shared pool, no charge": 177.86191889040575,
+   "Equal per-client quotas": 96.74301383146134,
+   "Charge of Theorem 9": 96.74301383146134,
+   "Optimum from the fitted rate": 96.74301383146134,
+   "Oracle tuned on the held-out trace": 95.41582284108203
+  },
+  "oracle_rate": 3.1915914025037284
+ },
+ {
+  "page": "Moon",
+  "s": 0.4901,
+  "lam_train": 1.4579324110414956e-05,
+  "lam_test": 1.3340452692704943e-05,
+  "drift": 0.9150254560274843,
+  "costs": {
+   "Shared pool, no charge": 20.967509863323105,
+   "Equal per-client quotas": 22.515701085251198,
+   "Charge of Theorem 9": 20.967355862619154,
+   "Optimum from the fitted rate": 20.967355862619154,
+   "Oracle tuned on the held-out trace": 20.117017523040474
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "Moon",
+  "s": 1.0,
+  "lam_train": 1.4579324110414956e-05,
+  "lam_test": 1.3340452692704943e-05,
+  "drift": 0.9150254560274843,
+  "costs": {
+   "Shared pool, no charge": 13.668152112872072,
+   "Equal per-client quotas": 13.668152112872072,
+   "Charge of Theorem 9": 11.563235009463469,
+   "Optimum from the fitted rate": 11.563235009463469,
+   "Oracle tuned on the held-out trace": 11.601648629463
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Vaccine",
+  "s": 0.0,
+  "lam_train": 5.88491259921026e-06,
+  "lam_test": 3.004224697747479e-06,
+  "drift": 0.5104960604088901,
+  "costs": {
+   "Shared pool, no charge": 141.58843673524444,
+   "Equal per-client quotas": 57.25713384354564,
+   "Charge of Theorem 9": 57.25713384354564,
+   "Optimum from the fitted rate": 57.25713384354564,
+   "Oracle tuned on the held-out trace": 56.35108465195844
+  },
+  "oracle_rate": 1.9572664832328417
+ },
+ {
+  "page": "Vaccine",
+  "s": 0.4901,
+  "lam_train": 5.88491259921026e-06,
+  "lam_test": 3.004224697747479e-06,
+  "drift": 0.5104960604088901,
+  "costs": {
+   "Shared pool, no charge": 12.901500538362084,
+   "Equal per-client quotas": 13.327633161626318,
+   "Charge of Theorem 9": 12.901346537658133,
+   "Optimum from the fitted rate": 12.901346537658133,
+   "Oracle tuned on the held-out trace": 12.455081017128661
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Vaccine",
+  "s": 1.0,
+  "lam_train": 5.88491259921026e-06,
+  "lam_test": 3.004224697747479e-06,
+  "drift": 0.5104960604088901,
+  "costs": {
+   "Shared pool, no charge": 7.906784593980894,
+   "Equal per-client quotas": 7.906784593980894,
+   "Charge of Theorem 9": 7.34290328999522,
+   "Optimum from the fitted rate": 7.3429032899952205,
+   "Oracle tuned on the held-out trace": 7.225960083680213
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Photosynthesis",
+  "s": 0.0,
+  "lam_train": 1.422932501508928e-05,
+  "lam_test": 2.0621689313182934e-06,
+  "drift": 0.14492387580798782,
+  "costs": {
+   "Shared pool, no charge": 104.88405418115042,
+   "Equal per-client quotas": 19.78891718145856,
+   "Charge of Theorem 9": 19.78891718145856,
+   "Optimum from the fitted rate": 19.78891718145856,
+   "Oracle tuned on the held-out trace": 18.112821399649704
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Photosynthesis",
+  "s": 0.4901,
+  "lam_train": 1.422932501508928e-05,
+  "lam_test": 2.0621689313182934e-06,
+  "drift": 0.14492387580798782,
+  "costs": {
+   "Shared pool, no charge": 4.9165967880726695,
+   "Equal per-client quotas": 4.142413426439192,
+   "Charge of Theorem 9": 4.916442787368719,
+   "Optimum from the fitted rate": 4.916442787368719,
+   "Oracle tuned on the held-out trace": 4.165304268556084
+  },
+  "oracle_rate": 0.35350805463634855
+ },
+ {
+  "page": "Photosynthesis",
+  "s": 1.0,
+  "lam_train": 1.422932501508928e-05,
+  "lam_test": 2.0621689313182934e-06,
+  "drift": 0.14492387580798782,
+  "costs": {
+   "Shared pool, no charge": 2.5737744668472478,
+   "Equal per-client quotas": 2.5737744668472478,
+   "Charge of Theorem 9": 3.0701890180964178,
+   "Optimum from the fitted rate": 3.070189018096419,
+   "Oracle tuned on the held-out trace": 2.5419118517848207
+  },
+  "oracle_rate": 0.2768347789481444
+ },
+ {
+  "page": "Hayden Panettiere",
+  "s": 0.0,
+  "lam_train": 4.294443742077686e-06,
+  "lam_test": 9.424265844973827e-06,
+  "drift": 2.1945253939720475,
+  "costs": {
+   "Shared pool, no charge": 209.73356893408592,
+   "Equal per-client quotas": 128.9982602083467,
+   "Charge of Theorem 9": 128.9982602083467,
+   "Optimum from the fitted rate": 128.9982602083467,
+   "Oracle tuned on the held-out trace": 126.01927291615327
+  },
+  "oracle_rate": 1.9572664832328417
+ },
+ {
+  "page": "Hayden Panettiere",
+  "s": 0.4901,
+  "lam_train": 4.294443742077686e-06,
+  "lam_test": 9.424265844973827e-06,
+  "drift": 2.1945253939720475,
+  "costs": {
+   "Shared pool, no charge": 57.14044079602629,
+   "Equal per-client quotas": 58.555152665924574,
+   "Charge of Theorem 9": 57.14028679532233,
+   "Optimum from the fitted rate": 57.14028679532233,
+   "Oracle tuned on the held-out trace": 46.61676938191582
+  },
+  "oracle_rate": 1.9572664832328417
+ },
+ {
+  "page": "Hayden Panettiere",
+  "s": 1.0,
+  "lam_train": 4.294443742077686e-06,
+  "lam_test": 9.424265844973827e-06,
+  "drift": 2.1945253939720475,
+  "costs": {
+   "Shared pool, no charge": 48.851764375820416,
+   "Equal per-client quotas": 48.851764375820416,
+   "Charge of Theorem 9": 41.50327175163243,
+   "Optimum from the fitted rate": 41.50327175163243,
+   "Oracle tuned on the held-out trace": 28.834095239957147
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Dolly Parton",
+  "s": 0.0,
+  "lam_train": 1.1559782915839642e-05,
+  "lam_test": 0.001873755050135608,
+  "drift": 162.0925811304051,
+  "costs": {
+   "Shared pool, no charge": 7080.696295927487,
+   "Equal per-client quotas": 7128.612648476862,
+   "Charge of Theorem 9": 7128.612648476862,
+   "Optimum from the fitted rate": 7128.612648476862,
+   "Oracle tuned on the held-out trace": 6996.857802514115
+  },
+  "oracle_rate": 3.1915914025037284
+ },
+ {
+  "page": "Dolly Parton",
+  "s": 0.4901,
+  "lam_train": 1.1559782915839642e-05,
+  "lam_test": 0.001873755050135608,
+  "drift": 162.0925811304051,
+  "costs": {
+   "Shared pool, no charge": 4248.766546358457,
+   "Equal per-client quotas": 4233.114286629684,
+   "Charge of Theorem 9": 4248.766392357753,
+   "Optimum from the fitted rate": 4248.766392357753,
+   "Oracle tuned on the held-out trace": 3143.7931185309662
+  },
+  "oracle_rate": 3.1915914025037284
+ },
+ {
+  "page": "Dolly Parton",
+  "s": 1.0,
+  "lam_train": 1.1559782915839642e-05,
+  "lam_test": 0.001873755050135608,
+  "drift": 162.0925811304051,
+  "costs": {
+   "Shared pool, no charge": 2735.3921177035268,
+   "Equal per-client quotas": 2735.3921177035268,
+   "Charge of Theorem 9": 2283.0202875409636,
+   "Optimum from the fitted rate": 2283.0202875409636,
+   "Oracle tuned on the held-out trace": 1972.4153542218892
+  },
+  "oracle_rate": 3.1915914025037284
+ },
+ {
+  "page": "Spider-Man: Brand New Day",
+  "s": 0.0,
+  "lam_train": 0.00021684190922463716,
+  "lam_test": 0.0003980384156875745,
+  "drift": 1.8356157124369672,
+  "costs": {
+   "Shared pool, no charge": 271.9966304116801,
+   "Equal per-client quotas": 194.45198791889229,
+   "Charge of Theorem 9": 194.45198791889229,
+   "Optimum from the fitted rate": 194.45198791889229,
+   "Oracle tuned on the held-out trace": 192.9048723970211
+  },
+  "oracle_rate": 3.1915914025037284
+ },
+ {
+  "page": "Spider-Man: Brand New Day",
+  "s": 0.4901,
+  "lam_train": 0.00021684190922463716,
+  "lam_test": 0.0003980384156875745,
+  "drift": 1.8356157124369672,
+  "costs": {
+   "Shared pool, no charge": 40.62349057281428,
+   "Equal per-client quotas": 43.13405994063664,
+   "Charge of Theorem 9": 40.62333657211034,
+   "Optimum from the fitted rate": 40.62333657211034,
+   "Oracle tuned on the held-out trace": 38.70057818138112
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "Spider-Man: Brand New Day",
+  "s": 1.0,
+  "lam_train": 0.00021684190922463716,
+  "lam_test": 0.0003980384156875745,
+  "drift": 1.8356157124369672,
+  "costs": {
+   "Shared pool, no charge": 27.624158527615617,
+   "Equal per-client quotas": 27.624158527615617,
+   "Charge of Theorem 9": 23.7402089028304,
+   "Optimum from the fitted rate": 23.7402089028304,
+   "Oracle tuned on the held-out trace": 23.03581552970586
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "The Odyssey (2026 film)",
+  "s": 0.0,
+  "lam_train": 5.486626115428618e-05,
+  "lam_test": 0.00025984335529300134,
+  "drift": 4.735940627744092,
+  "costs": {
+   "Shared pool, no charge": 572.4739352536526,
+   "Equal per-client quotas": 532.9212229928609,
+   "Charge of Theorem 9": 532.9212229928609,
+   "Optimum from the fitted rate": 532.9212229928609,
+   "Oracle tuned on the held-out trace": 508.6567263003479
+  },
+  "oracle_rate": 8.486369576744389
+ },
+ {
+  "page": "The Odyssey (2026 film)",
+  "s": 0.4901,
+  "lam_train": 5.486626115428618e-05,
+  "lam_test": 0.00025984335529300134,
+  "drift": 4.735940627744092,
+  "costs": {
+   "Shared pool, no charge": 99.99385767453039,
+   "Equal per-client quotas": 107.59927163887546,
+   "Charge of Theorem 9": 99.99370367382643,
+   "Optimum from the fitted rate": 99.99370367382643,
+   "Oracle tuned on the held-out trace": 92.15447337242058
+  },
+  "oracle_rate": 3.1915914025037284
+ },
+ {
+  "page": "The Odyssey (2026 film)",
+  "s": 1.0,
+  "lam_train": 5.486626115428618e-05,
+  "lam_test": 0.00025984335529300134,
+  "drift": 4.735940627744092,
+  "costs": {
+   "Shared pool, no charge": 65.81335028679044,
+   "Equal per-client quotas": 65.81335028679044,
+   "Charge of Theorem 9": 54.3629800243815,
+   "Optimum from the fitted rate": 54.3629800243815,
+   "Oracle tuned on the held-out trace": 54.19711614373111
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "Tim Curry",
+  "s": 0.0,
+  "lam_train": 5.714571925020881e-06,
+  "lam_test": 8.654888129203219e-06,
+  "drift": 1.5145295645520453,
+  "costs": {
+   "Shared pool, no charge": 174.7680302531322,
+   "Equal per-client quotas": 96.39979132350102,
+   "Charge of Theorem 9": 96.39979132350102,
+   "Optimum from the fitted rate": 96.39979132350102,
+   "Oracle tuned on the held-out trace": 95.61912773754726
+  },
+  "oracle_rate": 3.1915914025037284
+ },
+ {
+  "page": "Tim Curry",
+  "s": 0.4901,
+  "lam_train": 5.714571925020881e-06,
+  "lam_test": 8.654888129203219e-06,
+  "drift": 1.5145295645520453,
+  "costs": {
+   "Shared pool, no charge": 26.277203182218702,
+   "Equal per-client quotas": 25.308698274997948,
+   "Charge of Theorem 9": 26.27704918151475,
+   "Optimum from the fitted rate": 26.27704918151475,
+   "Oracle tuned on the held-out trace": 25.37078340415991
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Tim Curry",
+  "s": 1.0,
+  "lam_train": 5.714571925020881e-06,
+  "lam_test": 8.654888129203219e-06,
+  "drift": 1.5145295645520453,
+  "costs": {
+   "Shared pool, no charge": 16.86354969873894,
+   "Equal per-client quotas": 16.86354969873894,
+   "Charge of Theorem 9": 15.431412501749932,
+   "Optimum from the fitted rate": 15.431412501749932,
+   "Oracle tuned on the held-out trace": 15.460952944700429
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Roblox",
+  "s": 0.0,
+  "lam_train": 7.800541329458206e-06,
+  "lam_test": 5.694496325733124e-06,
+  "drift": 0.7300129677190802,
+  "costs": {
+   "Shared pool, no charge": 161.97420962145895,
+   "Equal per-client quotas": 76.25326462102497,
+   "Charge of Theorem 9": 76.25326462102497,
+   "Optimum from the fitted rate": 76.25326462102497,
+   "Oracle tuned on the held-out trace": 76.12186633076612
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Roblox",
+  "s": 0.4901,
+  "lam_train": 7.800541329458206e-06,
+  "lam_test": 5.694496325733124e-06,
+  "drift": 0.7300129677190802,
+  "costs": {
+   "Shared pool, no charge": 16.86064000854925,
+   "Equal per-client quotas": 16.759196779775966,
+   "Charge of Theorem 9": 16.8604860078453,
+   "Optimum from the fitted rate": 16.8604860078453,
+   "Oracle tuned on the held-out trace": 16.583157465848846
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Roblox",
+  "s": 1.0,
+  "lam_train": 7.800541329458206e-06,
+  "lam_test": 5.694496325733124e-06,
+  "drift": 0.7300129677190802,
+  "costs": {
+   "Shared pool, no charge": 11.196230441748916,
+   "Equal per-client quotas": 11.196230441748916,
+   "Charge of Theorem 9": 9.476146473328262,
+   "Optimum from the fitted rate": 9.476146473328264,
+   "Oracle tuned on the held-out trace": 9.44901082999077
+  },
+  "oracle_rate": 0.45141706966010964
+ },
+ {
+  "page": "Deaths in 2026",
+  "s": 0.0,
+  "lam_train": 0.0008945625105775972,
+  "lam_test": 0.0009279557107824924,
+  "drift": 1.0373290852344506,
+  "costs": {
+   "Shared pool, no charge": 189.48011781604373,
+   "Equal per-client quotas": 110.95523627524796,
+   "Charge of Theorem 9": 110.95523627524794,
+   "Optimum from the fitted rate": 110.95523627524796,
+   "Oracle tuned on the held-out trace": 108.8325315131887
+  },
+  "oracle_rate": 3.1915914025037284
+ },
+ {
+  "page": "Deaths in 2026",
+  "s": 0.4901,
+  "lam_train": 0.0008945625105775972,
+  "lam_test": 0.0009279557107824924,
+  "drift": 1.0373290852344506,
+  "costs": {
+   "Shared pool, no charge": 23.541822389595946,
+   "Equal per-client quotas": 25.344595262019208,
+   "Charge of Theorem 9": 23.541668388891996,
+   "Optimum from the fitted rate": 23.541668388891996,
+   "Oracle tuned on the held-out trace": 22.910433764287063
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Deaths in 2026",
+  "s": 1.0,
+  "lam_train": 0.0008945625105775972,
+  "lam_test": 0.0009279557107824924,
+  "drift": 1.0373290852344506,
+  "costs": {
+   "Shared pool, no charge": 15.572590729454362,
+   "Equal per-client quotas": 15.572590729454362,
+   "Charge of Theorem 9": 13.33339660518754,
+   "Optimum from the fitted rate": 13.33339660518754,
+   "Oracle tuned on the held-out trace": 13.368085621486323
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Toxic (2026 film)",
+  "s": 0.0,
+  "lam_train": 2.7933188175822728e-05,
+  "lam_test": 6.202417477580495e-05,
+  "drift": 2.2204473898718557,
+  "costs": {
+   "Shared pool, no charge": 281.47268617363324,
+   "Equal per-client quotas": 203.059902811721,
+   "Charge of Theorem 9": 203.059902811721,
+   "Optimum from the fitted rate": 203.059902811721,
+   "Oracle tuned on the held-out trace": 203.1687523726525
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "Toxic (2026 film)",
+  "s": 0.4901,
+  "lam_train": 2.7933188175822728e-05,
+  "lam_test": 6.202417477580495e-05,
+  "drift": 2.2204473898718557,
+  "costs": {
+   "Shared pool, no charge": 44.89651331717905,
+   "Equal per-client quotas": 46.77439855750052,
+   "Charge of Theorem 9": 44.76443348207138,
+   "Optimum from the fitted rate": 44.76443348207138,
+   "Oracle tuned on the held-out trace": 44.28833871725009
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Toxic (2026 film)",
+  "s": 1.0,
+  "lam_train": 2.7933188175822728e-05,
+  "lam_test": 6.202417477580495e-05,
+  "drift": 2.2204473898718557,
+  "costs": {
+   "Shared pool, no charge": 29.828024234016695,
+   "Equal per-client quotas": 29.828024234016695,
+   "Charge of Theorem 9": 25.88573154286293,
+   "Optimum from the fitted rate": 25.88573154286293,
+   "Oracle tuned on the held-out trace": 24.595797872526063
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "Jason Arday",
+  "s": 0.0,
+  "lam_train": 0.0011748228063800288,
+  "lam_test": 0.000710866581229849,
+  "drift": 0.6050840836332042,
+  "costs": {
+   "Shared pool, no charge": 148.25450879851468,
+   "Equal per-client quotas": 65.4309498188198,
+   "Charge of Theorem 9": 65.4309498188198,
+   "Optimum from the fitted rate": 65.4309498188198,
+   "Oracle tuned on the held-out trace": 64.74925495774296
+  },
+  "oracle_rate": 1.9572664832328417
+ },
+ {
+  "page": "Jason Arday",
+  "s": 0.4901,
+  "lam_train": 0.0011748228063800288,
+  "lam_test": 0.000710866581229849,
+  "drift": 0.6050840836332042,
+  "costs": {
+   "Shared pool, no charge": 13.956566722867306,
+   "Equal per-client quotas": 14.589037589753465,
+   "Charge of Theorem 9": 13.956412722163355,
+   "Optimum from the fitted rate": 13.956412722163355,
+   "Oracle tuned on the held-out trace": 14.08469682131801
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Jason Arday",
+  "s": 1.0,
+  "lam_train": 0.0011748228063800288,
+  "lam_test": 0.000710866581229849,
+  "drift": 0.6050840836332042,
+  "costs": {
+   "Shared pool, no charge": 8.80134146953817,
+   "Equal per-client quotas": 8.80134146953817,
+   "Charge of Theorem 9": 7.984046980054035,
+   "Optimum from the fitted rate": 7.9840469800540355,
+   "Oracle tuned on the held-out trace": 7.87830275814052
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": ".xxx",
+  "s": 0.0,
+  "lam_train": 1.7245226528429608e-06,
+  "lam_test": 1.394839196833368e-06,
+  "drift": 0.8088262537658794,
+  "costs": {
+   "Shared pool, no charge": 167.96581664828787,
+   "Equal per-client quotas": 87.63105161717112,
+   "Charge of Theorem 9": 87.63105161717111,
+   "Optimum from the fitted rate": 87.63105161717112,
+   "Oracle tuned on the held-out trace": 86.42352453038085
+  },
+  "oracle_rate": 3.1915914025037284
+ },
+ {
+  "page": ".xxx",
+  "s": 0.4901,
+  "lam_train": 1.7245226528429608e-06,
+  "lam_test": 1.394839196833368e-06,
+  "drift": 0.8088262537658794,
+  "costs": {
+   "Shared pool, no charge": 18.301478473925634,
+   "Equal per-client quotas": 19.106864930816894,
+   "Charge of Theorem 9": 18.301324473221683,
+   "Optimum from the fitted rate": 18.301324473221683,
+   "Oracle tuned on the held-out trace": 18.131834919900196
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": ".xxx",
+  "s": 1.0,
+  "lam_train": 1.7245226528429608e-06,
+  "lam_test": 1.394839196833368e-06,
+  "drift": 0.8088262537658794,
+  "costs": {
+   "Shared pool, no charge": 11.84466135304289,
+   "Equal per-client quotas": 11.84466135304289,
+   "Charge of Theorem 9": 11.053302519250463,
+   "Optimum from the fitted rate": 11.053302519250465,
+   "Oracle tuned on the held-out trace": 10.856281021750583
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Zendaya",
+  "s": 0.0,
+  "lam_train": 1.1161826847149943e-05,
+  "lam_test": 7.515252520947826e-06,
+  "drift": 0.6732995076757321,
+  "costs": {
+   "Shared pool, no charge": 156.46177203161497,
+   "Equal per-client quotas": 74.55508139244816,
+   "Charge of Theorem 9": 74.55508139244816,
+   "Optimum from the fitted rate": 74.55508139244816,
+   "Oracle tuned on the held-out trace": 72.41313623743838
+  },
+  "oracle_rate": 1.9572664832328417
+ },
+ {
+  "page": "Zendaya",
+  "s": 0.4901,
+  "lam_train": 1.1161826847149943e-05,
+  "lam_test": 7.515252520947826e-06,
+  "drift": 0.6732995076757321,
+  "costs": {
+   "Shared pool, no charge": 15.513326804952827,
+   "Equal per-client quotas": 16.06160055494619,
+   "Charge of Theorem 9": 15.513172804248876,
+   "Optimum from the fitted rate": 15.513172804248876,
+   "Oracle tuned on the held-out trace": 15.584959645456758
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Zendaya",
+  "s": 1.0,
+  "lam_train": 1.1161826847149943e-05,
+  "lam_test": 7.515252520947826e-06,
+  "drift": 0.6732995076757321,
+  "costs": {
+   "Shared pool, no charge": 9.952573873362718,
+   "Equal per-client quotas": 9.952573873362718,
+   "Charge of Theorem 9": 8.756278771425613,
+   "Optimum from the fitted rate": 8.756278771425613,
+   "Oracle tuned on the held-out trace": 8.76434575691325
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Abdul El-Sayed",
+  "s": 0.0,
+  "lam_train": 1.6620899223961923e-06,
+  "lam_test": 1.0732230772387939e-05,
+  "drift": 6.457069877973605,
+  "costs": {
+   "Shared pool, no charge": 424.7017581085194,
+   "Equal per-client quotas": 354.2273638187888,
+   "Charge of Theorem 9": 354.2273638187888,
+   "Optimum from the fitted rate": 354.2273638187888,
+   "Oracle tuned on the held-out trace": 348.9444423366774
+  },
+  "oracle_rate": 6.64573894438423
+ },
+ {
+  "page": "Abdul El-Sayed",
+  "s": 0.4901,
+  "lam_train": 1.6620899223961923e-06,
+  "lam_test": 1.0732230772387939e-05,
+  "drift": 6.457069877973605,
+  "costs": {
+   "Shared pool, no charge": 110.3953755817754,
+   "Equal per-client quotas": 122.31823918350956,
+   "Charge of Theorem 9": 110.39522158107145,
+   "Optimum from the fitted rate": 110.39522158107145,
+   "Oracle tuned on the held-out trace": 105.25897186527703
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Abdul El-Sayed",
+  "s": 1.0,
+  "lam_train": 1.6620899223961923e-06,
+  "lam_test": 1.0732230772387939e-05,
+  "drift": 6.457069877973605,
+  "costs": {
+   "Shared pool, no charge": 67.54009636646292,
+   "Equal per-client quotas": 67.54009636646292,
+   "Charge of Theorem 9": 60.65199214400576,
+   "Optimum from the fitted rate": 60.65199214400576,
+   "Oracle tuned on the held-out trace": 55.586988036237905
+  },
+  "oracle_rate": 2.4993588938555114
+ },
+ {
+  "page": "Tom Holland",
+  "s": 0.0,
+  "lam_train": 2.4135743480196392e-05,
+  "lam_test": 7.0962899850102065e-06,
+  "drift": 0.2940158023651842,
+  "costs": {
+   "Shared pool, no charge": 120.34497157181397,
+   "Equal per-client quotas": 35.980481583342474,
+   "Charge of Theorem 9": 35.980481583342474,
+   "Optimum from the fitted rate": 35.980481583342474,
+   "Oracle tuned on the held-out trace": 34.59029252221007
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Tom Holland",
+  "s": 0.4901,
+  "lam_train": 2.4135743480196392e-05,
+  "lam_test": 7.0962899850102065e-06,
+  "drift": 0.2940158023651842,
+  "costs": {
+   "Shared pool, no charge": 7.855497219166076,
+   "Equal per-client quotas": 7.779095272249001,
+   "Charge of Theorem 9": 7.855343218462127,
+   "Optimum from the fitted rate": 7.855343218462127,
+   "Oracle tuned on the held-out trace": 7.558732950130423
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Tom Holland",
+  "s": 1.0,
+  "lam_train": 2.4135743480196392e-05,
+  "lam_test": 7.0962899850102065e-06,
+  "drift": 0.2940158023651842,
+  "costs": {
+   "Shared pool, no charge": 4.733722777739696,
+   "Equal per-client quotas": 4.733722777739696,
+   "Charge of Theorem 9": 4.649881310250113,
+   "Optimum from the fitted rate": 4.649881310250114,
+   "Oracle tuned on the held-out trace": 4.489081548211641
+  },
+  "oracle_rate": 0.45141706966010964
+ },
+ {
+  "page": "Wladimir Klitschko",
+  "s": 0.0,
+  "lam_train": 1.3951312516857837e-05,
+  "lam_test": 5.818447760796588e-06,
+  "drift": 0.4170537900119407,
+  "costs": {
+   "Shared pool, no charge": 132.17498671597448,
+   "Equal per-client quotas": 48.14650898481477,
+   "Charge of Theorem 9": 48.14650898481477,
+   "Optimum from the fitted rate": 48.14650898481477,
+   "Oracle tuned on the held-out trace": 47.33479395678109
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "Wladimir Klitschko",
+  "s": 0.4901,
+  "lam_train": 1.3951312516857837e-05,
+  "lam_test": 5.818447760796588e-06,
+  "drift": 0.4170537900119407,
+  "costs": {
+   "Shared pool, no charge": 10.525753881895307,
+   "Equal per-client quotas": 10.604942426339926,
+   "Charge of Theorem 9": 10.525599881191356,
+   "Optimum from the fitted rate": 10.525599881191356,
+   "Oracle tuned on the held-out trace": 10.242690527982054
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Wladimir Klitschko",
+  "s": 1.0,
+  "lam_train": 1.3951312516857837e-05,
+  "lam_test": 5.818447760796588e-06,
+  "drift": 0.4170537900119407,
+  "costs": {
+   "Shared pool, no charge": 6.316025839803706,
+   "Equal per-client quotas": 6.316025839803706,
+   "Charge of Theorem 9": 6.244363693790558,
+   "Optimum from the fitted rate": 6.24436369379056,
+   "Oracle tuned on the held-out trace": 5.995515035034373
+  },
+  "oracle_rate": 0.45141706966010964
+ },
+ {
+  "page": "Awarapan 2",
+  "s": 0.0,
+  "lam_train": 1.703604659971277e-05,
+  "lam_test": 0.00025193943828828383,
+  "drift": 14.788609365070153,
+  "costs": {
+   "Shared pool, no charge": 1221.2574710973286,
+   "Equal per-client quotas": 1124.3219825767403,
+   "Charge of Theorem 9": 1124.3219825767403,
+   "Optimum from the fitted rate": 1124.3219825767403,
+   "Oracle tuned on the held-out trace": 1118.5515984334274
+  },
+  "oracle_rate": 3.1915914025037284
+ },
+ {
+  "page": "Awarapan 2",
+  "s": 0.4901,
+  "lam_train": 1.703604659971277e-05,
+  "lam_test": 0.00025193943828828383,
+  "drift": 14.788609365070153,
+  "costs": {
+   "Shared pool, no charge": 296.85129810466174,
+   "Equal per-client quotas": 330.5647733827259,
+   "Charge of Theorem 9": 296.8511441039577,
+   "Optimum from the fitted rate": 296.8511441039577,
+   "Oracle tuned on the held-out trace": 274.2895218018752
+  },
+  "oracle_rate": 6.64573894438423
+ },
+ {
+  "page": "Awarapan 2",
+  "s": 1.0,
+  "lam_train": 1.703604659971277e-05,
+  "lam_test": 0.00025193943828828383,
+  "drift": 14.788609365070153,
+  "costs": {
+   "Shared pool, no charge": 178.80452792842166,
+   "Equal per-client quotas": 178.80452792842166,
+   "Charge of Theorem 9": 154.93382767737515,
+   "Optimum from the fitted rate": 154.93382767737515,
+   "Oracle tuned on the held-out trace": 141.65922992158553
+  },
+  "oracle_rate": 3.1915914025037284
+ },
+ {
+  "page": "List of highest-grossing films",
+  "s": 0.0,
+  "lam_train": 2.0752535979631355e-05,
+  "lam_test": 1.9667692385714907e-05,
+  "drift": 0.947724769879632,
+  "costs": {
+   "Shared pool, no charge": 183.7816469093129,
+   "Equal per-client quotas": 100.98072365809638,
+   "Charge of Theorem 9": 100.98072365809635,
+   "Optimum from the fitted rate": 100.98072365809638,
+   "Oracle tuned on the held-out trace": 99.9947025612339
+  },
+  "oracle_rate": 1.9572664832328417
+ },
+ {
+  "page": "List of highest-grossing films",
+  "s": 0.4901,
+  "lam_train": 2.0752535979631355e-05,
+  "lam_test": 1.9667692385714907e-05,
+  "drift": 0.947724769879632,
+  "costs": {
+   "Shared pool, no charge": 21.236094476294188,
+   "Equal per-client quotas": 23.107651202456225,
+   "Charge of Theorem 9": 21.235940475590237,
+   "Optimum from the fitted rate": 21.235940475590237,
+   "Oracle tuned on the held-out trace": 21.51290684318171
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "List of highest-grossing films",
+  "s": 1.0,
+  "lam_train": 2.0752535979631355e-05,
+  "lam_test": 1.9667692385714907e-05,
+  "drift": 0.947724769879632,
+  "costs": {
+   "Shared pool, no charge": 13.981260904969185,
+   "Equal per-client quotas": 13.981260904969185,
+   "Charge of Theorem 9": 12.233979524686838,
+   "Optimum from the fitted rate": 12.23397952468684,
+   "Oracle tuned on the held-out trace": 12.277417257789828
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Anna's Archive",
+  "s": 0.0,
+  "lam_train": 9.33869223722009e-06,
+  "lam_test": 1.270587626194387e-05,
+  "drift": 1.360562693275575,
+  "costs": {
+   "Shared pool, no charge": 230.56620670446668,
+   "Equal per-client quotas": 147.64629122346142,
+   "Charge of Theorem 9": 147.64629122346142,
+   "Optimum from the fitted rate": 147.64629122346142,
+   "Oracle tuned on the held-out trace": 147.98014654391747
+  },
+  "oracle_rate": 1.9572664832328417
+ },
+ {
+  "page": "Anna's Archive",
+  "s": 0.4901,
+  "lam_train": 9.33869223722009e-06,
+  "lam_test": 1.270587626194387e-05,
+  "drift": 1.360562693275575,
+  "costs": {
+   "Shared pool, no charge": 28.782876147583778,
+   "Equal per-client quotas": 31.08933954592275,
+   "Charge of Theorem 9": 28.78272214687983,
+   "Optimum from the fitted rate": 28.78272214687983,
+   "Oracle tuned on the held-out trace": 29.160398165430525
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Anna's Archive",
+  "s": 1.0,
+  "lam_train": 9.33869223722009e-06,
+  "lam_test": 1.270587626194387e-05,
+  "drift": 1.360562693275575,
+  "costs": {
+   "Shared pool, no charge": 19.062318404168472,
+   "Equal per-client quotas": 19.062318404168472,
+   "Charge of Theorem 9": 17.529148715609114,
+   "Optimum from the fitted rate": 17.529148715609114,
+   "Oracle tuned on the held-out trace": 17.284938760566693
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "List of Marvel Cinematic Universe films",
+  "s": 0.0,
+  "lam_train": 1.7103073822978528e-05,
+  "lam_test": 7.717858516603952e-06,
+  "drift": 0.45125563957016673,
+  "costs": {
+   "Shared pool, no charge": 134.28807951058562,
+   "Equal per-client quotas": 51.05219214029942,
+   "Charge of Theorem 9": 51.05219214029942,
+   "Optimum from the fitted rate": 51.05219214029942,
+   "Oracle tuned on the held-out trace": 49.47047843079539
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "List of Marvel Cinematic Universe films",
+  "s": 0.4901,
+  "lam_train": 1.7103073822978528e-05,
+  "lam_test": 7.717858516603952e-06,
+  "drift": 0.45125563957016673,
+  "costs": {
+   "Shared pool, no charge": 10.994498138461042,
+   "Equal per-client quotas": 11.143988185646668,
+   "Charge of Theorem 9": 10.994344137757091,
+   "Optimum from the fitted rate": 10.994344137757091,
+   "Oracle tuned on the held-out trace": 10.794338743171624
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "List of Marvel Cinematic Universe films",
+  "s": 1.0,
+  "lam_train": 1.7103073822978528e-05,
+  "lam_test": 7.717858516603952e-06,
+  "drift": 0.45125563957016673,
+  "costs": {
+   "Shared pool, no charge": 6.7634285438744515,
+   "Equal per-client quotas": 6.7634285438744515,
+   "Charge of Theorem 9": 6.358990809292304,
+   "Optimum from the fitted rate": 6.3589908092923055,
+   "Oracle tuned on the held-out trace": 6.208249952506253
+  },
+  "oracle_rate": 0.45141706966010964
+ },
+ {
+  "page": "Natalie Harp",
+  "s": 0.0,
+  "lam_train": 4.390729789470779e-06,
+  "lam_test": 0.00031963039890957275,
+  "drift": 72.79664525839524,
+  "costs": {
+   "Shared pool, no charge": 2147.6292342040033,
+   "Equal per-client quotas": 2061.8796939406225,
+   "Charge of Theorem 9": 2061.8796939406225,
+   "Optimum from the fitted rate": 2061.8796939406225,
+   "Oracle tuned on the held-out trace": 2015.6956692023184
+  },
+  "oracle_rate": 0.21679136820264105
+ },
+ {
+  "page": "Natalie Harp",
+  "s": 0.4901,
+  "lam_train": 4.390729789470779e-06,
+  "lam_test": 0.00031963039890957275,
+  "drift": 72.79664525839524,
+  "costs": {
+   "Shared pool, no charge": 1247.3965735997751,
+   "Equal per-client quotas": 1246.3003630959354,
+   "Charge of Theorem 9": 1247.3964195990711,
+   "Optimum from the fitted rate": 1247.3964195990711,
+   "Oracle tuned on the held-out trace": 1245.9074408230078
+  },
+  "oracle_rate": 0.21679136820264105
+ },
+ {
+  "page": "Natalie Harp",
+  "s": 1.0,
+  "lam_train": 4.390729789470779e-06,
+  "lam_test": 0.00031963039890957275,
+  "drift": 72.79664525839524,
+  "costs": {
+   "Shared pool, no charge": 930.0484330477892,
+   "Equal per-client quotas": 930.0484330477892,
+   "Charge of Theorem 9": 931.0154330146623,
+   "Optimum from the fitted rate": 931.0154330146623,
+   "Oracle tuned on the held-out trace": 909.6494438099152
+  },
+  "oracle_rate": 2.4993588938555114
+ },
+ {
+  "page": "Limonene",
+  "s": 0.0,
+  "lam_train": 1.4496512189288177e-06,
+  "lam_test": 9.092433150660145e-07,
+  "drift": 0.6272152247337648,
+  "costs": {
+   "Shared pool, no charge": 150.5329896460246,
+   "Equal per-client quotas": 65.32251248339651,
+   "Charge of Theorem 9": 65.32251248339651,
+   "Optimum from the fitted rate": 65.32251248339651,
+   "Oracle tuned on the held-out trace": 65.2368587751288
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Limonene",
+  "s": 0.4901,
+  "lam_train": 1.4496512189288177e-06,
+  "lam_test": 9.092433150660145e-07,
+  "drift": 0.6272152247337648,
+  "costs": {
+   "Shared pool, no charge": 13.690339910717677,
+   "Equal per-client quotas": 13.935551184007666,
+   "Charge of Theorem 9": 13.690185910013726,
+   "Optimum from the fitted rate": 13.690185910013726,
+   "Oracle tuned on the held-out trace": 13.522737764434458
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Limonene",
+  "s": 1.0,
+  "lam_train": 1.4496512189288177e-06,
+  "lam_test": 9.092433150660145e-07,
+  "drift": 0.6272152247337648,
+  "costs": {
+   "Shared pool, no charge": 8.30629933355491,
+   "Equal per-client quotas": 8.30629933355491,
+   "Charge of Theorem 9": 7.6547127131724535,
+   "Optimum from the fitted rate": 7.6547127131724535,
+   "Oracle tuned on the held-out trace": 7.660440811583666
+  },
+  "oracle_rate": 0.45141706966010964
+ },
+ {
+  "page": "Pan Am Flight 103",
+  "s": 0.0,
+  "lam_train": 5.106155151091617e-06,
+  "lam_test": 5.324727720527716e-06,
+  "drift": 1.042805704677691,
+  "costs": {
+   "Shared pool, no charge": 187.5750537820787,
+   "Equal per-client quotas": 107.86819651272283,
+   "Charge of Theorem 9": 107.86819651272282,
+   "Optimum from the fitted rate": 107.86819651272283,
+   "Oracle tuned on the held-out trace": 106.29036172566992
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "Pan Am Flight 103",
+  "s": 0.4901,
+  "lam_train": 5.106155151091617e-06,
+  "lam_test": 5.324727720527716e-06,
+  "drift": 1.042805704677691,
+  "costs": {
+   "Shared pool, no charge": 23.247466009185263,
+   "Equal per-client quotas": 25.97044811659369,
+   "Charge of Theorem 9": 23.247312008481313,
+   "Optimum from the fitted rate": 23.247312008481313,
+   "Oracle tuned on the held-out trace": 22.487605103872554
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Pan Am Flight 103",
+  "s": 1.0,
+  "lam_train": 5.106155151091617e-06,
+  "lam_test": 5.324727720527716e-06,
+  "drift": 1.042805704677691,
+  "costs": {
+   "Shared pool, no charge": 15.68349253096333,
+   "Equal per-client quotas": 15.68349253096333,
+   "Charge of Theorem 9": 13.241075093866334,
+   "Optimum from the fitted rate": 13.241075093866337,
+   "Oracle tuned on the held-out trace": 13.151169682619956
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Obsession (2025 film)",
+  "s": 0.0,
+  "lam_train": 0.0004276638125779395,
+  "lam_test": 0.00013635926229502602,
+  "drift": 0.31884685653681594,
+  "costs": {
+   "Shared pool, no charge": 122.56345960963925,
+   "Equal per-client quotas": 37.9150078099837,
+   "Charge of Theorem 9": 37.9150078099837,
+   "Optimum from the fitted rate": 37.9150078099837,
+   "Oracle tuned on the held-out trace": 37.1570411208441
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "Obsession (2025 film)",
+  "s": 0.4901,
+  "lam_train": 0.0004276638125779395,
+  "lam_test": 0.00013635926229502602,
+  "drift": 0.31884685653681594,
+  "costs": {
+   "Shared pool, no charge": 8.543728845192055,
+   "Equal per-client quotas": 8.228268913464161,
+   "Charge of Theorem 9": 8.505399274802523,
+   "Optimum from the fitted rate": 8.505399274802523,
+   "Oracle tuned on the held-out trace": 8.073072901593113
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Obsession (2025 film)",
+  "s": 1.0,
+  "lam_train": 0.0004276638125779395,
+  "lam_test": 0.00013635926229502602,
+  "drift": 0.31884685653681594,
+  "costs": {
+   "Shared pool, no charge": 4.926889546976523,
+   "Equal per-client quotas": 4.926889546976523,
+   "Charge of Theorem 9": 5.094087050992927,
+   "Optimum from the fitted rate": 5.094087050992929,
+   "Oracle tuned on the held-out trace": 4.782367168049428
+  },
+  "oracle_rate": 0.35350805463634855
+ },
+ {
+  "page": "Jansen Panettiere",
+  "s": 0.0,
+  "lam_train": 1.0739226133171441e-06,
+  "lam_test": 9.61987583458958e-07,
+  "drift": 0.8957699293504585,
+  "costs": {
+   "Shared pool, no charge": 178.85009156727173,
+   "Equal per-client quotas": 84.64395284377993,
+   "Charge of Theorem 9": 84.64395284377993,
+   "Optimum from the fitted rate": 84.64395284377993,
+   "Oracle tuned on the held-out trace": 85.59247862632911
+  },
+  "oracle_rate": 1.9572664832328417
+ },
+ {
+  "page": "Jansen Panettiere",
+  "s": 0.4901,
+  "lam_train": 1.0739226133171441e-06,
+  "lam_test": 9.61987583458958e-07,
+  "drift": 0.8957699293504585,
+  "costs": {
+   "Shared pool, no charge": 15.778868375974037,
+   "Equal per-client quotas": 16.63013219639289,
+   "Charge of Theorem 9": 15.77871437527009,
+   "Optimum from the fitted rate": 15.77871437527009,
+   "Oracle tuned on the held-out trace": 15.279948560140541
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Jansen Panettiere",
+  "s": 1.0,
+  "lam_train": 1.0739226133171441e-06,
+  "lam_test": 9.61987583458958e-07,
+  "drift": 0.8957699293504585,
+  "costs": {
+   "Shared pool, no charge": 9.939461619201381,
+   "Equal per-client quotas": 9.939461619201381,
+   "Charge of Theorem 9": 8.505968133391711,
+   "Optimum from the fitted rate": 8.505968133391713,
+   "Oracle tuned on the held-out trace": 8.545568206372772
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "The End of Oak Street",
+  "s": 0.0,
+  "lam_train": 3.0238752161140355e-06,
+  "lam_test": 0.00019568587900591574,
+  "drift": 64.71360920024686,
+  "costs": {
+   "Shared pool, no charge": 2088.7993429056837,
+   "Equal per-client quotas": 2038.3724733239733,
+   "Charge of Theorem 9": 2038.3724733239733,
+   "Optimum from the fitted rate": 2038.3724733239733,
+   "Oracle tuned on the held-out trace": 2015.5504058407923
+  },
+  "oracle_rate": 8.486369576744389
+ },
+ {
+  "page": "The End of Oak Street",
+  "s": 0.4901,
+  "lam_train": 3.0238752161140355e-06,
+  "lam_test": 0.00019568587900591574,
+  "drift": 64.71360920024686,
+  "costs": {
+   "Shared pool, no charge": 1405.2082156270806,
+   "Equal per-client quotas": 1404.112005123241,
+   "Charge of Theorem 9": 1405.2080616263763,
+   "Optimum from the fitted rate": 1405.2080616263763,
+   "Oracle tuned on the held-out trace": 1197.44464876908
+  },
+  "oracle_rate": 8.486369576744389
+ },
+ {
+  "page": "The End of Oak Street",
+  "s": 1.0,
+  "lam_train": 3.0238752161140355e-06,
+  "lam_test": 0.00019568587900591574,
+  "drift": 64.71360920024686,
+  "costs": {
+   "Shared pool, no charge": 979.9729861786078,
+   "Equal per-client quotas": 979.9729861786078,
+   "Charge of Theorem 9": 941.142360796704,
+   "Optimum from the fitted rate": 941.142360796704,
+   "Oracle tuned on the held-out trace": 731.8799964686074
+  },
+  "oracle_rate": 8.486369576744389
+ },
+ {
+  "page": "Perez Hilton",
+  "s": 0.0,
+  "lam_train": 1.839068644093164e-05,
+  "lam_test": 1.8277425767689754e-06,
+  "drift": 0.099384141132493,
+  "costs": {
+   "Shared pool, no charge": 99.88558556878094,
+   "Equal per-client quotas": 14.763874039672535,
+   "Charge of Theorem 9": 14.763874039672535,
+   "Optimum from the fitted rate": 14.763874039672535,
+   "Oracle tuned on the held-out trace": 12.668170342543975
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Perez Hilton",
+  "s": 0.4901,
+  "lam_train": 1.839068644093164e-05,
+  "lam_test": 1.8277425767689754e-06,
+  "drift": 0.099384141132493,
+  "costs": {
+   "Shared pool, no charge": 3.999412343220653,
+   "Equal per-client quotas": 3.0726589161014606,
+   "Charge of Theorem 9": 3.9992583425167028,
+   "Optimum from the fitted rate": 3.9992583425167028,
+   "Oracle tuned on the held-out trace": 3.0571845941943345
+  },
+  "oracle_rate": 0.2768347789481444
+ },
+ {
+  "page": "Perez Hilton",
+  "s": 1.0,
+  "lam_train": 1.839068644093164e-05,
+  "lam_test": 1.8277425767689754e-06,
+  "drift": 0.099384141132493,
+  "costs": {
+   "Shared pool, no charge": 1.8612176150080402,
+   "Equal per-client quotas": 1.86121761500804,
+   "Charge of Theorem 9": 2.524150370640411,
+   "Optimum from the fitted rate": 2.524150370640412,
+   "Oracle tuned on the held-out trace": 1.8578830957568153
+  },
+  "oracle_rate": 0.21679136820264105
+ },
+ {
+  "page": "2026 in film",
+  "s": 0.0,
+  "lam_train": 0.00011469601537546585,
+  "lam_test": 0.00017259078638167131,
+  "drift": 1.5047670646332627,
+  "costs": {
+   "Shared pool, no charge": 235.71517549718183,
+   "Equal per-client quotas": 156.57994623710275,
+   "Charge of Theorem 9": 156.57994623710275,
+   "Optimum from the fitted rate": 156.57994623710275,
+   "Oracle tuned on the held-out trace": 155.02520991478679
+  },
+  "oracle_rate": 4.075547415610406
+ },
+ {
+  "page": "2026 in film",
+  "s": 0.4901,
+  "lam_train": 0.00011469601537546585,
+  "lam_test": 0.00017259078638167131,
+  "drift": 1.5047670646332627,
+  "costs": {
+   "Shared pool, no charge": 34.3018849260624,
+   "Equal per-client quotas": 35.48222327317853,
+   "Charge of Theorem 9": 34.30173092535845,
+   "Optimum from the fitted rate": 34.30173092535845,
+   "Oracle tuned on the held-out trace": 32.76316902802861
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "2026 in film",
+  "s": 1.0,
+  "lam_train": 0.00011469601537546585,
+  "lam_test": 0.00017259078638167131,
+  "drift": 1.5047670646332627,
+  "costs": {
+   "Shared pool, no charge": 22.527240212775038,
+   "Equal per-client quotas": 22.527240212775038,
+   "Charge of Theorem 9": 18.805360461357246,
+   "Optimum from the fitted rate": 18.805360461357246,
+   "Oracle tuned on the held-out trace": 18.850292664321948
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Lanterns (TV series)",
+  "s": 0.0,
+  "lam_train": 3.2354692948277002e-06,
+  "lam_test": 2.2233582680813093e-05,
+  "drift": 6.871826203498898,
+  "costs": {
+   "Shared pool, no charge": 423.93107635192837,
+   "Equal per-client quotas": 351.48539139129656,
+   "Charge of Theorem 9": 351.48539139129656,
+   "Optimum from the fitted rate": 351.48539139129656,
+   "Oracle tuned on the held-out trace": 346.07361669349734
+  },
+  "oracle_rate": 3.1915914025037284
+ },
+ {
+  "page": "Lanterns (TV series)",
+  "s": 0.4901,
+  "lam_train": 3.2354692948277002e-06,
+  "lam_test": 2.2233582680813093e-05,
+  "drift": 6.871826203498898,
+  "costs": {
+   "Shared pool, no charge": 107.10836617108178,
+   "Equal per-client quotas": 127.00095650190372,
+   "Charge of Theorem 9": 107.10821217037783,
+   "Optimum from the fitted rate": 107.10821217037783,
+   "Oracle tuned on the held-out trace": 98.88547346734181
+  },
+  "oracle_rate": 2.4993588938555114
+ },
+ {
+  "page": "Lanterns (TV series)",
+  "s": 1.0,
+  "lam_train": 3.2354692948277002e-06,
+  "lam_test": 2.2233582680813093e-05,
+  "drift": 6.871826203498898,
+  "costs": {
+   "Shared pool, no charge": 77.59949380146058,
+   "Equal per-client quotas": 77.59949380146058,
+   "Charge of Theorem 9": 59.513249175595945,
+   "Optimum from the fitted rate": 59.513249175595945,
+   "Oracle tuned on the held-out trace": 56.369117144823086
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "SummerSlam (2026)",
+  "s": 0.0,
+  "lam_train": 7.828993706114798e-06,
+  "lam_test": 0.0001833314250508421,
+  "drift": 23.416984600160294,
+  "costs": {
+   "Shared pool, no charge": 2027.8026984460867,
+   "Equal per-client quotas": 1931.0797813707857,
+   "Charge of Theorem 9": 1931.0797813707857,
+   "Optimum from the fitted rate": 1931.0797813707857,
+   "Oracle tuned on the held-out trace": 1914.8029547391318
+  },
+  "oracle_rate": 4.075547415610406
+ },
+ {
+  "page": "SummerSlam (2026)",
+  "s": 0.4901,
+  "lam_train": 7.828993706114798e-06,
+  "lam_test": 0.0001833314250508421,
+  "drift": 23.416984600160294,
+  "costs": {
+   "Shared pool, no charge": 543.5580806939241,
+   "Equal per-client quotas": 544.0544562868685,
+   "Charge of Theorem 9": 543.5579266932202,
+   "Optimum from the fitted rate": 543.5579266932202,
+   "Oracle tuned on the held-out trace": 451.51759448512826
+  },
+  "oracle_rate": 4.075547415610406
+ },
+ {
+  "page": "SummerSlam (2026)",
+  "s": 1.0,
+  "lam_train": 7.828993706114798e-06,
+  "lam_test": 0.0001833314250508421,
+  "drift": 23.416984600160294,
+  "costs": {
+   "Shared pool, no charge": 247.64836975088375,
+   "Equal per-client quotas": 247.64836975088375,
+   "Charge of Theorem 9": 214.45883384481036,
+   "Optimum from the fitted rate": 214.45883384481036,
+   "Oracle tuned on the held-out trace": 209.82283829030973
+  },
+  "oracle_rate": 3.1915914025037284
+ },
+ {
+  "page": "Odyssey",
+  "s": 0.0,
+  "lam_train": 5.988325785854916e-06,
+  "lam_test": 3.668091327880858e-06,
+  "drift": 0.6125403759002713,
+  "costs": {
+   "Shared pool, no charge": 151.11165393864155,
+   "Equal per-client quotas": 67.45925824266057,
+   "Charge of Theorem 9": 67.45925824266057,
+   "Optimum from the fitted rate": 67.45925824266057,
+   "Oracle tuned on the held-out trace": 68.61046915845674
+  },
+  "oracle_rate": 3.1915914025037284
+ },
+ {
+  "page": "Odyssey",
+  "s": 0.4901,
+  "lam_train": 5.988325785854916e-06,
+  "lam_test": 3.668091327880858e-06,
+  "drift": 0.6125403759002713,
+  "costs": {
+   "Shared pool, no charge": 15.110389328001638,
+   "Equal per-client quotas": 15.663191117651612,
+   "Charge of Theorem 9": 15.110235327297687,
+   "Optimum from the fitted rate": 15.110235327297687,
+   "Oracle tuned on the held-out trace": 15.135514416779921
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Odyssey",
+  "s": 1.0,
+  "lam_train": 5.988325785854916e-06,
+  "lam_test": 3.668091327880858e-06,
+  "drift": 0.6125403759002713,
+  "costs": {
+   "Shared pool, no charge": 10.194173021081575,
+   "Equal per-client quotas": 10.194173021081575,
+   "Charge of Theorem 9": 8.824484066070974,
+   "Optimum from the fitted rate": 8.824484066070978,
+   "Oracle tuned on the held-out trace": 8.849950347805043
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Nirmal Purja",
+  "s": 0.0,
+  "lam_train": 3.3942847077793647e-06,
+  "lam_test": 5.075692019686583e-06,
+  "drift": 1.4953642539335605,
+  "costs": {
+   "Shared pool, no charge": 183.17680821906467,
+   "Equal per-client quotas": 101.02577102865784,
+   "Charge of Theorem 9": 101.02577102865784,
+   "Optimum from the fitted rate": 101.02577102865784,
+   "Oracle tuned on the held-out trace": 97.34281004338739
+  },
+  "oracle_rate": 1.9572664832328417
+ },
+ {
+  "page": "Nirmal Purja",
+  "s": 0.4901,
+  "lam_train": 3.3942847077793647e-06,
+  "lam_test": 5.075692019686583e-06,
+  "drift": 1.4953642539335605,
+  "costs": {
+   "Shared pool, no charge": 21.141410566653903,
+   "Equal per-client quotas": 20.115145455973344,
+   "Charge of Theorem 9": 21.14125656594995,
+   "Optimum from the fitted rate": 21.14125656594995,
+   "Oracle tuned on the held-out trace": 20.16604546399179
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Nirmal Purja",
+  "s": 1.0,
+  "lam_train": 3.3942847077793647e-06,
+  "lam_test": 5.075692019686583e-06,
+  "drift": 1.4953642539335605,
+  "costs": {
+   "Shared pool, no charge": 12.093486031392658,
+   "Equal per-client quotas": 12.093486031392658,
+   "Charge of Theorem 9": 10.863367674251238,
+   "Optimum from the fitted rate": 10.863367674251242,
+   "Oracle tuned on the held-out trace": 10.811805981503985
+  },
+  "oracle_rate": 0.35350805463634855
+ },
+ {
+  "page": "Peter Cullen",
+  "s": 0.0,
+  "lam_train": 2.9812292528555814e-06,
+  "lam_test": 2.575950361516615e-06,
+  "drift": 0.864056448879009,
+  "costs": {
+   "Shared pool, no charge": 165.97332710364492,
+   "Equal per-client quotas": 83.19005714264695,
+   "Charge of Theorem 9": 83.19005714264695,
+   "Optimum from the fitted rate": 83.19005714264695,
+   "Oracle tuned on the held-out trace": 82.37061687732229
+  },
+  "oracle_rate": 1.9572664832328417
+ },
+ {
+  "page": "Peter Cullen",
+  "s": 0.4901,
+  "lam_train": 2.9812292528555814e-06,
+  "lam_test": 2.575950361516615e-06,
+  "drift": 0.864056448879009,
+  "costs": {
+   "Shared pool, no charge": 17.657575213650976,
+   "Equal per-client quotas": 19.022218383975304,
+   "Charge of Theorem 9": 17.657421212947025,
+   "Optimum from the fitted rate": 17.657421212947025,
+   "Oracle tuned on the held-out trace": 17.49714659394857
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Peter Cullen",
+  "s": 1.0,
+  "lam_train": 2.9812292528555814e-06,
+  "lam_test": 2.575950361516615e-06,
+  "drift": 0.864056448879009,
+  "costs": {
+   "Shared pool, no charge": 12.478831934162926,
+   "Equal per-client quotas": 12.478831934162926,
+   "Charge of Theorem 9": 9.92862762720978,
+   "Optimum from the fitted rate": 9.92862762720978,
+   "Oracle tuned on the held-out trace": 9.92351167927941
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Avengers: Doomsday",
+  "s": 0.0,
+  "lam_train": 4.1479407280445637e-05,
+  "lam_test": 2.384789084741582e-05,
+  "drift": 0.5749332599228889,
+  "costs": {
+   "Shared pool, no charge": 145.2269206282883,
+   "Equal per-client quotas": 61.90453743583456,
+   "Charge of Theorem 9": 61.90453743583456,
+   "Optimum from the fitted rate": 61.90453743583456,
+   "Oracle tuned on the held-out trace": 61.069684265087574
+  },
+  "oracle_rate": 2.4993588938555114
+ },
+ {
+  "page": "Avengers: Doomsday",
+  "s": 0.4901,
+  "lam_train": 4.1479407280445637e-05,
+  "lam_test": 2.384789084741582e-05,
+  "drift": 0.5749332599228889,
+  "costs": {
+   "Shared pool, no charge": 12.937835015536855,
+   "Equal per-client quotas": 13.42112211617526,
+   "Charge of Theorem 9": 12.937681014832904,
+   "Optimum from the fitted rate": 12.937681014832904,
+   "Oracle tuned on the held-out trace": 12.78767021158445
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Avengers: Doomsday",
+  "s": 1.0,
+  "lam_train": 4.1479407280445637e-05,
+  "lam_test": 2.384789084741582e-05,
+  "drift": 0.5749332599228889,
+  "costs": {
+   "Shared pool, no charge": 8.385886845384055,
+   "Equal per-client quotas": 8.385886845384055,
+   "Charge of Theorem 9": 7.685934874206102,
+   "Optimum from the fitted rate": 7.685934874206102,
+   "Oracle tuned on the held-out trace": 7.468010713929345
+  },
+  "oracle_rate": 0.45141706966010964
+ },
+ {
+  "page": "Spider-Man: No Way Home",
+  "s": 0.0,
+  "lam_train": 3.422137281965922e-05,
+  "lam_test": 8.761331080352807e-06,
+  "drift": 0.2560192756299849,
+  "costs": {
+   "Shared pool, no charge": 116.92318152108247,
+   "Equal per-client quotas": 32.065511745335584,
+   "Charge of Theorem 9": 32.065511745335584,
+   "Optimum from the fitted rate": 32.065511745335584,
+   "Oracle tuned on the held-out trace": 30.62264922020169
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Spider-Man: No Way Home",
+  "s": 0.4901,
+  "lam_train": 3.422137281965922e-05,
+  "lam_test": 8.761331080352807e-06,
+  "drift": 0.2560192756299849,
+  "costs": {
+   "Shared pool, no charge": 7.09657538547289,
+   "Equal per-client quotas": 6.8114203973015295,
+   "Charge of Theorem 9": 7.093644132202328,
+   "Optimum from the fitted rate": 7.093644132202328,
+   "Oracle tuned on the held-out trace": 6.72935489729958
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Spider-Man: No Way Home",
+  "s": 1.0,
+  "lam_train": 3.422137281965922e-05,
+  "lam_test": 8.761331080352807e-06,
+  "drift": 0.2560192756299849,
+  "costs": {
+   "Shared pool, no charge": 4.179447970887672,
+   "Equal per-client quotas": 4.179447970887672,
+   "Charge of Theorem 9": 4.292597399973074,
+   "Optimum from the fitted rate": 4.292597399973075,
+   "Oracle tuned on the held-out trace": 3.995434203558403
+  },
+  "oracle_rate": 0.35350805463634855
+ },
+ {
+  "page": "Inde Navarrette",
+  "s": 0.0,
+  "lam_train": 9.386730499863009e-06,
+  "lam_test": 5.7156489982886214e-05,
+  "drift": 6.0890732916770505,
+  "costs": {
+   "Shared pool, no charge": 565.7488077240123,
+   "Equal per-client quotas": 488.37416355082723,
+   "Charge of Theorem 9": 488.37416355082723,
+   "Optimum from the fitted rate": 488.37416355082723,
+   "Oracle tuned on the held-out trace": 484.5347752423075
+  },
+  "oracle_rate": 3.1915914025037284
+ },
+ {
+  "page": "Inde Navarrette",
+  "s": 0.4901,
+  "lam_train": 9.386730499863009e-06,
+  "lam_test": 5.7156489982886214e-05,
+  "drift": 6.0890732916770505,
+  "costs": {
+   "Shared pool, no charge": 114.49877455089796,
+   "Equal per-client quotas": 129.78125535727773,
+   "Charge of Theorem 9": 114.498620550194,
+   "Optimum from the fitted rate": 114.498620550194,
+   "Oracle tuned on the held-out trace": 106.99185843878212
+  },
+  "oracle_rate": 4.075547415610406
+ },
+ {
+  "page": "Inde Navarrette",
+  "s": 1.0,
+  "lam_train": 9.386730499863009e-06,
+  "lam_test": 5.7156489982886214e-05,
+  "drift": 6.0890732916770505,
+  "costs": {
+   "Shared pool, no charge": 84.556801125503,
+   "Equal per-client quotas": 84.556801125503,
+   "Charge of Theorem 9": 63.91958135049322,
+   "Optimum from the fitted rate": 63.91958135049322,
+   "Oracle tuned on the held-out trace": 60.47067275456603
+  },
+  "oracle_rate": 2.4993588938555114
+ },
+ {
+  "page": "YouTube",
+  "s": 0.0,
+  "lam_train": 1.1614971169990578e-05,
+  "lam_test": 1.2543602044117444e-05,
+  "drift": 1.079951199235531,
+  "costs": {
+   "Shared pool, no charge": 197.29032828227864,
+   "Equal per-client quotas": 117.60120121465462,
+   "Charge of Theorem 9": 117.60120121465461,
+   "Optimum from the fitted rate": 117.60120121465462,
+   "Oracle tuned on the held-out trace": 115.36086000310654
+  },
+  "oracle_rate": 3.1915914025037284
+ },
+ {
+  "page": "YouTube",
+  "s": 0.4901,
+  "lam_train": 1.1614971169990578e-05,
+  "lam_test": 1.2543602044117444e-05,
+  "drift": 1.079951199235531,
+  "costs": {
+   "Shared pool, no charge": 24.386939744301927,
+   "Equal per-client quotas": 25.75954387895672,
+   "Charge of Theorem 9": 24.38678574359798,
+   "Optimum from the fitted rate": 24.38678574359798,
+   "Oracle tuned on the held-out trace": 24.345668676421884
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "YouTube",
+  "s": 1.0,
+  "lam_train": 1.1614971169990578e-05,
+  "lam_test": 1.2543602044117444e-05,
+  "drift": 1.079951199235531,
+  "costs": {
+   "Shared pool, no charge": 16.038323544946856,
+   "Equal per-client quotas": 16.038323544946856,
+   "Charge of Theorem 9": 13.925938837389365,
+   "Optimum from the fitted rate": 13.925938837389367,
+   "Oracle tuned on the held-out trace": 13.854535195199205
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "XXX (film series)",
+  "s": 0.0,
+  "lam_train": 7.396149707613501e-06,
+  "lam_test": 2.211797765683838e-06,
+  "drift": 0.29904718713400863,
+  "costs": {
+   "Shared pool, no charge": 119.79290305322046,
+   "Equal per-client quotas": 35.11512300697485,
+   "Charge of Theorem 9": 35.11512300697485,
+   "Optimum from the fitted rate": 35.11512300697485,
+   "Oracle tuned on the held-out trace": 33.76020668276154
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "XXX (film series)",
+  "s": 0.4901,
+  "lam_train": 7.396149707613501e-06,
+  "lam_test": 2.211797765683838e-06,
+  "drift": 0.29904718713400863,
+  "costs": {
+   "Shared pool, no charge": 8.024511002119917,
+   "Equal per-client quotas": 7.873192336517971,
+   "Charge of Theorem 9": 8.024357001415966,
+   "Optimum from the fitted rate": 8.024357001415966,
+   "Oracle tuned on the held-out trace": 7.7273891530700025
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "XXX (film series)",
+  "s": 1.0,
+  "lam_train": 7.396149707613501e-06,
+  "lam_test": 2.211797765683838e-06,
+  "drift": 0.29904718713400863,
+  "costs": {
+   "Shared pool, no charge": 4.719037599941336,
+   "Equal per-client quotas": 4.719037599941336,
+   "Charge of Theorem 9": 4.892712617473769,
+   "Optimum from the fitted rate": 4.892712617473769,
+   "Oracle tuned on the held-out trace": 4.567621197790223
+  },
+  "oracle_rate": 0.45141706966010964
+ },
+ {
+  "page": "Ted Lasso",
+  "s": 0.0,
+  "lam_train": 1.961828396572515e-05,
+  "lam_test": 9.66333249452254e-06,
+  "drift": 0.49256767367651644,
+  "costs": {
+   "Shared pool, no charge": 137.41335597287733,
+   "Equal per-client quotas": 53.73739035061019,
+   "Charge of Theorem 9": 53.73739035061019,
+   "Optimum from the fitted rate": 53.73739035061019,
+   "Oracle tuned on the held-out trace": 52.50225473440276
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Ted Lasso",
+  "s": 0.4901,
+  "lam_train": 1.961828396572515e-05,
+  "lam_test": 9.66333249452254e-06,
+  "drift": 0.49256767367651644,
+  "costs": {
+   "Shared pool, no charge": 11.895926715117184,
+   "Equal per-client quotas": 11.958764950645104,
+   "Charge of Theorem 9": 11.895772714413233,
+   "Optimum from the fitted rate": 11.895772714413233,
+   "Oracle tuned on the held-out trace": 11.597515509419233
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Ted Lasso",
+  "s": 1.0,
+  "lam_train": 1.961828396572515e-05,
+  "lam_test": 9.66333249452254e-06,
+  "drift": 0.49256767367651644,
+  "costs": {
+   "Shared pool, no charge": 7.6688828709183445,
+   "Equal per-client quotas": 7.6688828709183445,
+   "Charge of Theorem 9": 6.891001672542431,
+   "Optimum from the fitted rate": 6.891001672542433,
+   "Oracle tuned on the held-out trace": 6.625036181190246
+  },
+  "oracle_rate": 0.45141706966010964
+ },
+ {
+  "page": "List of S&P 500 companies",
+  "s": 0.0,
+  "lam_train": 8.462902430918319e-06,
+  "lam_test": 5.2453264653125325e-06,
+  "drift": 0.6198023087385821,
+  "costs": {
+   "Shared pool, no charge": 150.4761079610321,
+   "Equal per-client quotas": 68.00166201360572,
+   "Charge of Theorem 9": 68.00166201360572,
+   "Optimum from the fitted rate": 68.00166201360572,
+   "Oracle tuned on the held-out trace": 67.54153014558045
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "List of S&P 500 companies",
+  "s": 0.4901,
+  "lam_train": 8.462902430918319e-06,
+  "lam_test": 5.2453264653125325e-06,
+  "drift": 0.6198023087385821,
+  "costs": {
+   "Shared pool, no charge": 14.499524125486245,
+   "Equal per-client quotas": 14.90535176624006,
+   "Charge of Theorem 9": 14.499370124782294,
+   "Optimum from the fitted rate": 14.499370124782294,
+   "Oracle tuned on the held-out trace": 14.267906903318027
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "List of S&P 500 companies",
+  "s": 1.0,
+  "lam_train": 8.462902430918319e-06,
+  "lam_test": 5.2453264653125325e-06,
+  "drift": 0.6198023087385821,
+  "costs": {
+   "Shared pool, no charge": 9.330978055099669,
+   "Equal per-client quotas": 9.330978055099669,
+   "Charge of Theorem 9": 8.240344752542402,
+   "Optimum from the fitted rate": 8.240344752542404,
+   "Oracle tuned on the held-out trace": 8.274378545620934
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Anne Hathaway",
+  "s": 0.0,
+  "lam_train": 9.329927153441747e-06,
+  "lam_test": 6.247576523478571e-06,
+  "drift": 0.6696275780860607,
+  "costs": {
+   "Shared pool, no charge": 156.3074169175741,
+   "Equal per-client quotas": 74.02449547633908,
+   "Charge of Theorem 9": 74.02449547633908,
+   "Optimum from the fitted rate": 74.02449547633908,
+   "Oracle tuned on the held-out trace": 72.02491700360328
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "Anne Hathaway",
+  "s": 0.4901,
+  "lam_train": 9.329927153441747e-06,
+  "lam_test": 6.247576523478571e-06,
+  "drift": 0.6696275780860607,
+  "costs": {
+   "Shared pool, no charge": 15.75190679228001,
+   "Equal per-client quotas": 15.946804256545505,
+   "Charge of Theorem 9": 15.751752791576058,
+   "Optimum from the fitted rate": 15.751752791576058,
+   "Oracle tuned on the held-out trace": 15.56785065515506
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Anne Hathaway",
+  "s": 1.0,
+  "lam_train": 9.329927153441747e-06,
+  "lam_test": 6.247576523478571e-06,
+  "drift": 0.6696275780860607,
+  "costs": {
+   "Shared pool, no charge": 9.986968805274813,
+   "Equal per-client quotas": 9.986968805274813,
+   "Charge of Theorem 9": 9.087605779373407,
+   "Optimum from the fitted rate": 9.087605779373407,
+   "Oracle tuned on the held-out trace": 8.94452975834668
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Sadie Sink",
+  "s": 0.0,
+  "lam_train": 6.193265403523633e-06,
+  "lam_test": 8.540463291665361e-06,
+  "drift": 1.3789919751874835,
+  "costs": {
+   "Shared pool, no charge": 219.3546767927468,
+   "Equal per-client quotas": 141.53009308974035,
+   "Charge of Theorem 9": 141.53009308974035,
+   "Optimum from the fitted rate": 141.53009308974035,
+   "Oracle tuned on the held-out trace": 140.59054890015048
+  },
+  "oracle_rate": 2.4993588938555114
+ },
+ {
+  "page": "Sadie Sink",
+  "s": 0.4901,
+  "lam_train": 6.193265403523633e-06,
+  "lam_test": 8.540463291665361e-06,
+  "drift": 1.3789919751874835,
+  "costs": {
+   "Shared pool, no charge": 29.91692334727073,
+   "Equal per-client quotas": 31.802075842046026,
+   "Charge of Theorem 9": 29.916769346566777,
+   "Optimum from the fitted rate": 29.916769346566777,
+   "Oracle tuned on the held-out trace": 29.27643153548514
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Sadie Sink",
+  "s": 1.0,
+  "lam_train": 6.193265403523633e-06,
+  "lam_test": 8.540463291665361e-06,
+  "drift": 1.3789919751874835,
+  "costs": {
+   "Shared pool, no charge": 19.658129565056118,
+   "Equal per-client quotas": 19.658129565056118,
+   "Charge of Theorem 9": 16.639545321840178,
+   "Optimum from the fitted rate": 16.639545321840178,
+   "Oracle tuned on the held-out trace": 16.613553897576473
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Silo (TV series)",
+  "s": 0.0,
+  "lam_train": 5.232331656029945e-06,
+  "lam_test": 7.85815462693358e-06,
+  "drift": 1.5018456671945735,
+  "costs": {
+   "Shared pool, no charge": 224.12968269463997,
+   "Equal per-client quotas": 141.14002482390643,
+   "Charge of Theorem 9": 141.14002482390643,
+   "Optimum from the fitted rate": 141.14002482390643,
+   "Oracle tuned on the held-out trace": 138.373411114872
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Silo (TV series)",
+  "s": 0.4901,
+  "lam_train": 5.232331656029945e-06,
+  "lam_test": 7.85815462693358e-06,
+  "drift": 1.5018456671945735,
+  "costs": {
+   "Shared pool, no charge": 28.897809823570938,
+   "Equal per-client quotas": 29.66475668471811,
+   "Charge of Theorem 9": 28.897655822866984,
+   "Optimum from the fitted rate": 28.897655822866984,
+   "Oracle tuned on the held-out trace": 29.708190215324034
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Silo (TV series)",
+  "s": 1.0,
+  "lam_train": 5.232331656029945e-06,
+  "lam_test": 7.85815462693358e-06,
+  "drift": 1.5018456671945735,
+  "costs": {
+   "Shared pool, no charge": 19.214380308799573,
+   "Equal per-client quotas": 19.214380308799573,
+   "Charge of Theorem 9": 16.411642571743673,
+   "Optimum from the fitted rate": 16.411642571743677,
+   "Oracle tuned on the held-out trace": 16.30384707411167
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "House of the Dragon",
+  "s": 0.0,
+  "lam_train": 1.9051341592042237e-05,
+  "lam_test": 1.4532323006670423e-05,
+  "drift": 0.7627978815277023,
+  "costs": {
+   "Shared pool, no charge": 165.0136239679544,
+   "Equal per-client quotas": 84.4598445566176,
+   "Charge of Theorem 9": 84.4598445566176,
+   "Optimum from the fitted rate": 84.4598445566176,
+   "Oracle tuned on the held-out trace": 83.1590495112049
+  },
+  "oracle_rate": 2.4993588938555114
+ },
+ {
+  "page": "House of the Dragon",
+  "s": 0.4901,
+  "lam_train": 1.9051341592042237e-05,
+  "lam_test": 1.4532323006670423e-05,
+  "drift": 0.7627978815277023,
+  "costs": {
+   "Shared pool, no charge": 18.0900672444329,
+   "Equal per-client quotas": 20.3216385356877,
+   "Charge of Theorem 9": 18.089913243728944,
+   "Optimum from the fitted rate": 18.089913243728944,
+   "Oracle tuned on the held-out trace": 17.801233224352284
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "House of the Dragon",
+  "s": 1.0,
+  "lam_train": 1.9051341592042237e-05,
+  "lam_test": 1.4532323006670423e-05,
+  "drift": 0.7627978815277023,
+  "costs": {
+   "Shared pool, no charge": 12.428028202147848,
+   "Equal per-client quotas": 12.428028202147848,
+   "Charge of Theorem 9": 10.93930624285874,
+   "Optimum from the fitted rate": 10.939306242858741,
+   "Oracle tuned on the held-out trace": 10.908884240934325
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Michael Jackson",
+  "s": 0.0,
+  "lam_train": 1.219738504425508e-05,
+  "lam_test": 2.31800241188267e-05,
+  "drift": 1.9004093118913548,
+  "costs": {
+   "Shared pool, no charge": 276.0193149295074,
+   "Equal per-client quotas": 203.15697153942332,
+   "Charge of Theorem 9": 203.15697153942332,
+   "Optimum from the fitted rate": 203.15697153942332,
+   "Oracle tuned on the held-out trace": 199.04077943174653
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "Michael Jackson",
+  "s": 0.4901,
+  "lam_train": 1.219738504425508e-05,
+  "lam_test": 2.31800241188267e-05,
+  "drift": 1.9004093118913548,
+  "costs": {
+   "Shared pool, no charge": 40.84193364178095,
+   "Equal per-client quotas": 44.72734768158693,
+   "Charge of Theorem 9": 40.841779641077004,
+   "Optimum from the fitted rate": 40.841779641077004,
+   "Oracle tuned on the held-out trace": 39.81682077728853
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Michael Jackson",
+  "s": 1.0,
+  "lam_train": 1.219738504425508e-05,
+  "lam_test": 2.31800241188267e-05,
+  "drift": 1.9004093118913548,
+  "costs": {
+   "Shared pool, no charge": 29.072617743537467,
+   "Equal per-client quotas": 29.072617743537467,
+   "Charge of Theorem 9": 23.846918705283652,
+   "Optimum from the fitted rate": 23.846918705283652,
+   "Oracle tuned on the held-out trace": 23.452216759687303
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Ansel Adams",
+  "s": 0.0,
+  "lam_train": 5.264666344655994e-06,
+  "lam_test": 4.084501658559122e-06,
+  "drift": 0.7758329571455517,
+  "costs": {
+   "Shared pool, no charge": 167.86614392139447,
+   "Equal per-client quotas": 86.74616420922393,
+   "Charge of Theorem 9": 86.74616420922393,
+   "Optimum from the fitted rate": 86.74616420922393,
+   "Oracle tuned on the held-out trace": 85.4890586774714
+  },
+  "oracle_rate": 1.9572664832328417
+ },
+ {
+  "page": "Ansel Adams",
+  "s": 0.4901,
+  "lam_train": 5.264666344655994e-06,
+  "lam_test": 4.084501658559122e-06,
+  "drift": 0.7758329571455517,
+  "costs": {
+   "Shared pool, no charge": 19.49574382937699,
+   "Equal per-client quotas": 20.967703772713556,
+   "Charge of Theorem 9": 19.495589828673037,
+   "Optimum from the fitted rate": 19.495589828673037,
+   "Oracle tuned on the held-out trace": 19.79969121622801
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Ansel Adams",
+  "s": 1.0,
+  "lam_train": 5.264666344655994e-06,
+  "lam_test": 4.084501658559122e-06,
+  "drift": 0.7758329571455517,
+  "costs": {
+   "Shared pool, no charge": 13.396999890709884,
+   "Equal per-client quotas": 13.396999890709884,
+   "Charge of Theorem 9": 12.399879290611523,
+   "Optimum from the fitted rate": 12.399879290611524,
+   "Oracle tuned on the held-out trace": 12.33643694081544
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Enes Kanter Freedom",
+  "s": 0.0,
+  "lam_train": 7.08145692150921e-06,
+  "lam_test": 6.081000274996346e-06,
+  "drift": 0.8587216362957631,
+  "costs": {
+   "Shared pool, no charge": 171.44192470905318,
+   "Equal per-client quotas": 90.11513996733942,
+   "Charge of Theorem 9": 90.1151399673394,
+   "Optimum from the fitted rate": 90.11513996733942,
+   "Oracle tuned on the held-out trace": 87.4677710749127
+  },
+  "oracle_rate": 1.9572664832328417
+ },
+ {
+  "page": "Enes Kanter Freedom",
+  "s": 0.4901,
+  "lam_train": 7.08145692150921e-06,
+  "lam_test": 6.081000274996346e-06,
+  "drift": 0.8587216362957631,
+  "costs": {
+   "Shared pool, no charge": 20.176142001113778,
+   "Equal per-client quotas": 20.933250146081132,
+   "Charge of Theorem 9": 20.175988000409827,
+   "Optimum from the fitted rate": 20.175988000409827,
+   "Oracle tuned on the held-out trace": 19.68480803075265
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Enes Kanter Freedom",
+  "s": 1.0,
+  "lam_train": 7.08145692150921e-06,
+  "lam_test": 6.081000274996346e-06,
+  "drift": 0.8587216362957631,
+  "costs": {
+   "Shared pool, no charge": 12.630853236851621,
+   "Equal per-client quotas": 12.630853236851621,
+   "Charge of Theorem 9": 11.151141429143623,
+   "Optimum from the fitted rate": 11.151141429143626,
+   "Oracle tuned on the held-out trace": 11.109982138438221
+  },
+  "oracle_rate": 0.45141706966010964
+ },
+ {
+  "page": "2026 Clacton by-election",
+  "s": 0.0,
+  "lam_train": 0.0009540212958042271,
+  "lam_test": 0.00016413309682038174,
+  "drift": 0.1720434308355976,
+  "costs": {
+   "Shared pool, no charge": 108.18750840535635,
+   "Equal per-client quotas": 22.986691167666407,
+   "Charge of Theorem 9": 22.986691167666407,
+   "Optimum from the fitted rate": 22.986691167666407,
+   "Oracle tuned on the held-out trace": 20.697114765998602
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "2026 Clacton by-election",
+  "s": 0.4901,
+  "lam_train": 0.0009540212958042271,
+  "lam_test": 0.00016413309682038174,
+  "drift": 0.1720434308355976,
+  "costs": {
+   "Shared pool, no charge": 5.400168206179017,
+   "Equal per-client quotas": 4.725206762780537,
+   "Charge of Theorem 9": 5.400014205475066,
+   "Optimum from the fitted rate": 5.400014205475066,
+   "Oracle tuned on the held-out trace": 4.737335137818881
+  },
+  "oracle_rate": 0.45141706966010964
+ },
+ {
+  "page": "2026 Clacton by-election",
+  "s": 1.0,
+  "lam_train": 0.0009540212958042271,
+  "lam_test": 0.00016413309682038174,
+  "drift": 0.1720434308355976,
+  "costs": {
+   "Shared pool, no charge": 2.878840713121343,
+   "Equal per-client quotas": 2.8788407131213423,
+   "Charge of Theorem 9": 3.3140640224157067,
+   "Optimum from the fitted rate": 3.314064022415708,
+   "Oracle tuned on the held-out trace": 2.836559747804165
+  },
+  "oracle_rate": 0.2768347789481444
+ },
+ {
+  "page": "Jon Bernthal",
+  "s": 0.0,
+  "lam_train": 2.8706921711526213e-06,
+  "lam_test": 3.71947078208076e-06,
+  "drift": 1.2956703680936097,
+  "costs": {
+   "Shared pool, no charge": 209.68303259057043,
+   "Equal per-client quotas": 127.41771404042754,
+   "Charge of Theorem 9": 127.41771404042754,
+   "Optimum from the fitted rate": 127.41771404042754,
+   "Oracle tuned on the held-out trace": 126.17721676131475
+  },
+  "oracle_rate": 2.4993588938555114
+ },
+ {
+  "page": "Jon Bernthal",
+  "s": 0.4901,
+  "lam_train": 2.8706921711526213e-06,
+  "lam_test": 3.71947078208076e-06,
+  "drift": 1.2956703680936097,
+  "costs": {
+   "Shared pool, no charge": 27.87462427448915,
+   "Equal per-client quotas": 30.418752553841113,
+   "Charge of Theorem 9": 27.874470273785196,
+   "Optimum from the fitted rate": 27.874470273785196,
+   "Oracle tuned on the held-out trace": 27.748759543559192
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Jon Bernthal",
+  "s": 1.0,
+  "lam_train": 2.8706921711526213e-06,
+  "lam_test": 3.71947078208076e-06,
+  "drift": 1.2956703680936097,
+  "costs": {
+   "Shared pool, no charge": 18.82707042556785,
+   "Equal per-client quotas": 18.82707042556785,
+   "Charge of Theorem 9": 16.61858274937106,
+   "Optimum from the fitted rate": 16.61858274937106,
+   "Oracle tuned on the held-out trace": 16.60091360614884
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Christopher Nolan",
+  "s": 0.0,
+  "lam_train": 1.2166708162164658e-05,
+  "lam_test": 1.0247927631043093e-05,
+  "drift": 0.8422925490159713,
+  "costs": {
+   "Shared pool, no charge": 168.99008456227588,
+   "Equal per-client quotas": 86.27797438238376,
+   "Charge of Theorem 9": 86.27797438238376,
+   "Optimum from the fitted rate": 86.27797438238376,
+   "Oracle tuned on the held-out trace": 85.04614731865337
+  },
+  "oracle_rate": 1.9572664832328417
+ },
+ {
+  "page": "Christopher Nolan",
+  "s": 0.4901,
+  "lam_train": 1.2166708162164658e-05,
+  "lam_test": 1.0247927631043093e-05,
+  "drift": 0.8422925490159713,
+  "costs": {
+   "Shared pool, no charge": 18.477730003209356,
+   "Equal per-client quotas": 18.646005421494365,
+   "Charge of Theorem 9": 18.477576002505405,
+   "Optimum from the fitted rate": 18.477576002505405,
+   "Oracle tuned on the held-out trace": 18.19335582942708
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Christopher Nolan",
+  "s": 1.0,
+  "lam_train": 1.2166708162164658e-05,
+  "lam_test": 1.0247927631043093e-05,
+  "drift": 0.8422925490159713,
+  "costs": {
+   "Shared pool, no charge": 12.028316465409048,
+   "Equal per-client quotas": 12.028316465409048,
+   "Charge of Theorem 9": 10.24501467747208,
+   "Optimum from the fitted rate": 10.24501467747208,
+   "Oracle tuned on the held-out trace": 10.291498959458146
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Harald V",
+  "s": 0.0,
+  "lam_train": 3.0486623920513735e-06,
+  "lam_test": 5.634578656811655e-06,
+  "drift": 1.8482133907324119,
+  "costs": {
+   "Shared pool, no charge": 204.81195129947412,
+   "Equal per-client quotas": 125.34274673881976,
+   "Charge of Theorem 9": 125.34274673881976,
+   "Optimum from the fitted rate": 125.34274673881976,
+   "Oracle tuned on the held-out trace": 124.80812688569404
+  },
+  "oracle_rate": 3.1915914025037284
+ },
+ {
+  "page": "Harald V",
+  "s": 0.4901,
+  "lam_train": 3.0486623920513735e-06,
+  "lam_test": 5.634578656811655e-06,
+  "drift": 1.8482133907324119,
+  "costs": {
+   "Shared pool, no charge": 29.816264444824572,
+   "Equal per-client quotas": 31.832482369774734,
+   "Charge of Theorem 9": 29.816110444120625,
+   "Optimum from the fitted rate": 29.816110444120625,
+   "Oracle tuned on the held-out trace": 29.49635512679654
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Harald V",
+  "s": 1.0,
+  "lam_train": 3.0486623920513735e-06,
+  "lam_test": 5.634578656811655e-06,
+  "drift": 1.8482133907324119,
+  "costs": {
+   "Shared pool, no charge": 21.725273139975673,
+   "Equal per-client quotas": 21.725273139975673,
+   "Charge of Theorem 9": 18.771103051249156,
+   "Optimum from the fitted rate": 18.771103051249156,
+   "Oracle tuned on the held-out trace": 18.800189694331902
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "XXX (2002 film)",
+  "s": 0.0,
+  "lam_train": 4.087882450865494e-06,
+  "lam_test": 3.295198594824406e-06,
+  "drift": 0.8060893713141729,
+  "costs": {
+   "Shared pool, no charge": 168.49651670805588,
+   "Equal per-client quotas": 87.74715785663977,
+   "Charge of Theorem 9": 87.74715785663977,
+   "Optimum from the fitted rate": 87.74715785663977,
+   "Oracle tuned on the held-out trace": 87.65131565002334
+  },
+  "oracle_rate": 4.075547415610406
+ },
+ {
+  "page": "XXX (2002 film)",
+  "s": 0.4901,
+  "lam_train": 4.087882450865494e-06,
+  "lam_test": 3.295198594824406e-06,
+  "drift": 0.8060893713141729,
+  "costs": {
+   "Shared pool, no charge": 19.17853728451308,
+   "Equal per-client quotas": 19.995743990466924,
+   "Charge of Theorem 9": 19.17838328380913,
+   "Optimum from the fitted rate": 19.17838328380913,
+   "Oracle tuned on the held-out trace": 19.00261814440342
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "XXX (2002 film)",
+  "s": 1.0,
+  "lam_train": 4.087882450865494e-06,
+  "lam_test": 3.295198594824406e-06,
+  "drift": 0.8060893713141729,
+  "costs": {
+   "Shared pool, no charge": 12.50920297149932,
+   "Equal per-client quotas": 12.50920297149932,
+   "Charge of Theorem 9": 11.449585122176764,
+   "Optimum from the fitted rate": 11.449585122176764,
+   "Oracle tuned on the held-out trace": 11.363762733921376
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Joshua Kushner",
+  "s": 0.0,
+  "lam_train": 1.4436571924104366e-06,
+  "lam_test": 1.8947855529311903e-06,
+  "drift": 1.3124899476776177,
+  "costs": {
+   "Shared pool, no charge": 202.7175378779522,
+   "Equal per-client quotas": 123.52828435176541,
+   "Charge of Theorem 9": 123.52828435176541,
+   "Optimum from the fitted rate": 123.52828435176541,
+   "Oracle tuned on the held-out trace": 122.50138386963097
+  },
+  "oracle_rate": 2.4993588938555114
+ },
+ {
+  "page": "Joshua Kushner",
+  "s": 0.4901,
+  "lam_train": 1.4436571924104366e-06,
+  "lam_test": 1.8947855529311903e-06,
+  "drift": 1.3124899476776177,
+  "costs": {
+   "Shared pool, no charge": 27.320461591174745,
+   "Equal per-client quotas": 28.079230635370475,
+   "Charge of Theorem 9": 27.32030759047079,
+   "Optimum from the fitted rate": 27.32030759047079,
+   "Oracle tuned on the held-out trace": 25.934817256578324
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Joshua Kushner",
+  "s": 1.0,
+  "lam_train": 1.4436571924104366e-06,
+  "lam_test": 1.8947855529311903e-06,
+  "drift": 1.3124899476776177,
+  "costs": {
+   "Shared pool, no charge": 18.046267117529187,
+   "Equal per-client quotas": 18.046267117529187,
+   "Charge of Theorem 9": 15.948285738871135,
+   "Optimum from the fitted rate": 15.948285738871135,
+   "Oracle tuned on the held-out trace": 15.823637617389636
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Vishwanath & Sons",
+  "s": 0.0,
+  "lam_train": 0.00043490612177957144,
+  "lam_test": 0.00022631382030682668,
+  "drift": 0.5203739588230767,
+  "costs": {
+   "Shared pool, no charge": 142.7131307792816,
+   "Equal per-client quotas": 58.0735760697276,
+   "Charge of Theorem 9": 58.0735760697276,
+   "Optimum from the fitted rate": 58.0735760697276,
+   "Oracle tuned on the held-out trace": 58.53772919249564
+  },
+  "oracle_rate": 1.9572664832328417
+ },
+ {
+  "page": "Vishwanath & Sons",
+  "s": 0.4901,
+  "lam_train": 0.00043490612177957144,
+  "lam_test": 0.00022631382030682668,
+  "drift": 0.5203739588230767,
+  "costs": {
+   "Shared pool, no charge": 12.86986159386531,
+   "Equal per-client quotas": 12.810276880043768,
+   "Charge of Theorem 9": 12.86970759316136,
+   "Optimum from the fitted rate": 12.86970759316136,
+   "Oracle tuned on the held-out trace": 12.514971581820532
+  },
+  "oracle_rate": 0.45141706966010964
+ },
+ {
+  "page": "Vishwanath & Sons",
+  "s": 1.0,
+  "lam_train": 0.00043490612177957144,
+  "lam_test": 0.00022631382030682668,
+  "drift": 0.5203739588230767,
+  "costs": {
+   "Shared pool, no charge": 7.949492688361279,
+   "Equal per-client quotas": 7.949492688361279,
+   "Charge of Theorem 9": 7.5860884202519685,
+   "Optimum from the fitted rate": 7.586088420251971,
+   "Oracle tuned on the held-out trace": 7.311988106518055
+  },
+  "oracle_rate": 0.45141706966010964
+ },
+ {
+  "page": "Batwara 1947",
+  "s": 0.0,
+  "lam_train": 1.4519698296251519e-05,
+  "lam_test": 3.4621824404636916e-05,
+  "drift": 2.3844727141179693,
+  "costs": {
+   "Shared pool, no charge": 291.7466246727404,
+   "Equal per-client quotas": 224.65652798383803,
+   "Charge of Theorem 9": 224.65652798383803,
+   "Optimum from the fitted rate": 224.65652798383803,
+   "Oracle tuned on the held-out trace": 207.1320020998199
+  },
+  "oracle_rate": 5.2043274473851655
+ },
+ {
+  "page": "Batwara 1947",
+  "s": 0.4901,
+  "lam_train": 1.4519698296251519e-05,
+  "lam_test": 3.4621824404636916e-05,
+  "drift": 2.3844727141179693,
+  "costs": {
+   "Shared pool, no charge": 49.032047267471796,
+   "Equal per-client quotas": 47.74428102933539,
+   "Charge of Theorem 9": 49.03189326676784,
+   "Optimum from the fitted rate": 49.03189326676784,
+   "Oracle tuned on the held-out trace": 46.30786475550203
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "Batwara 1947",
+  "s": 1.0,
+  "lam_train": 1.4519698296251519e-05,
+  "lam_test": 3.4621824404636916e-05,
+  "drift": 2.3844727141179693,
+  "costs": {
+   "Shared pool, no charge": 33.13958287071817,
+   "Equal per-client quotas": 33.13958287071817,
+   "Charge of Theorem 9": 27.710556086537945,
+   "Optimum from the fitted rate": 27.710556086537945,
+   "Oracle tuned on the held-out trace": 26.70698465545446
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Donald Trump",
+  "s": 0.0,
+  "lam_train": 0.0001060169332071035,
+  "lam_test": 7.278030982993157e-05,
+  "drift": 0.6864970305050764,
+  "costs": {
+   "Shared pool, no charge": 158.87119184605,
+   "Equal per-client quotas": 75.09928070340027,
+   "Charge of Theorem 9": 75.09928070340025,
+   "Optimum from the fitted rate": 75.09928070340027,
+   "Oracle tuned on the held-out trace": 74.51004489088656
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Donald Trump",
+  "s": 0.4901,
+  "lam_train": 0.0001060169332071035,
+  "lam_test": 7.278030982993157e-05,
+  "drift": 0.6864970305050764,
+  "costs": {
+   "Shared pool, no charge": 16.10992721425382,
+   "Equal per-client quotas": 16.79224617436529,
+   "Charge of Theorem 9": 16.109773213549868,
+   "Optimum from the fitted rate": 16.109773213549868,
+   "Oracle tuned on the held-out trace": 16.018912763600067
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Donald Trump",
+  "s": 1.0,
+  "lam_train": 0.0001060169332071035,
+  "lam_test": 7.278030982993157e-05,
+  "drift": 0.6864970305050764,
+  "costs": {
+   "Shared pool, no charge": 10.73765693797243,
+   "Equal per-client quotas": 10.73765693797243,
+   "Charge of Theorem 9": 9.383582359080924,
+   "Optimum from the fitted rate": 9.383582359080926,
+   "Oracle tuned on the held-out trace": 9.371718715069397
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Coyote vs. Acme",
+  "s": 0.0,
+  "lam_train": 1.697236085862341e-05,
+  "lam_test": 2.1879200357496058e-05,
+  "drift": 1.2891076580179799,
+  "costs": {
+   "Shared pool, no charge": 185.60890357532733,
+   "Equal per-client quotas": 102.73466297118262,
+   "Charge of Theorem 9": 102.73466297118262,
+   "Optimum from the fitted rate": 102.73466297118262,
+   "Oracle tuned on the held-out trace": 101.91339953609041
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Coyote vs. Acme",
+  "s": 0.4901,
+  "lam_train": 1.697236085862341e-05,
+  "lam_test": 2.1879200357496058e-05,
+  "drift": 1.2891076580179799,
+  "costs": {
+   "Shared pool, no charge": 25.85784984412815,
+   "Equal per-client quotas": 28.692878221920314,
+   "Charge of Theorem 9": 25.8576958434242,
+   "Optimum from the fitted rate": 25.8576958434242,
+   "Oracle tuned on the held-out trace": 25.016197553290784
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Coyote vs. Acme",
+  "s": 1.0,
+  "lam_train": 1.697236085862341e-05,
+  "lam_test": 2.1879200357496058e-05,
+  "drift": 1.2891076580179799,
+  "costs": {
+   "Shared pool, no charge": 17.105940455436926,
+   "Equal per-client quotas": 17.105940455436926,
+   "Charge of Theorem 9": 15.530710583482318,
+   "Optimum from the fitted rate": 15.530710583482323,
+   "Oracle tuned on the held-out trace": 15.189530725808808
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Shelley Fabares",
+  "s": 0.0,
+  "lam_train": 1.0776755654808685e-06,
+  "lam_test": 1.0694360092107938e-06,
+  "drift": 0.9923543257971168,
+  "costs": {
+   "Shared pool, no charge": 164.44593524346402,
+   "Equal per-client quotas": 79.82241181249746,
+   "Charge of Theorem 9": 79.82241181249745,
+   "Optimum from the fitted rate": 79.82241181249746,
+   "Oracle tuned on the held-out trace": 78.59240055602231
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Shelley Fabares",
+  "s": 0.4901,
+  "lam_train": 1.0776755654808685e-06,
+  "lam_test": 1.0694360092107938e-06,
+  "drift": 0.9923543257971168,
+  "costs": {
+   "Shared pool, no charge": 17.148947201742157,
+   "Equal per-client quotas": 18.725403087482302,
+   "Charge of Theorem 9": 17.148793201038202,
+   "Optimum from the fitted rate": 17.148793201038202,
+   "Oracle tuned on the held-out trace": 17.153870269750104
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Shelley Fabares",
+  "s": 1.0,
+  "lam_train": 1.0776755654808685e-06,
+  "lam_test": 1.0694360092107938e-06,
+  "drift": 0.9923543257971168,
+  "costs": {
+   "Shared pool, no charge": 12.355232957804,
+   "Equal per-client quotas": 12.355232957804,
+   "Charge of Theorem 9": 10.816590758956453,
+   "Optimum from the fitted rate": 10.816590758956456,
+   "Oracle tuned on the held-out trace": 10.863721123337791
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Chris Hansen",
+  "s": 0.0,
+  "lam_train": 8.843513965318227e-06,
+  "lam_test": 1.46236184541087e-06,
+  "drift": 0.165359816374559,
+  "costs": {
+   "Shared pool, no charge": 106.84156519995604,
+   "Equal per-client quotas": 22.44087260694482,
+   "Charge of Theorem 9": 22.44087260694482,
+   "Optimum from the fitted rate": 22.44087260694482,
+   "Oracle tuned on the held-out trace": 20.49541592728447
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Chris Hansen",
+  "s": 0.4901,
+  "lam_train": 8.843513965318227e-06,
+  "lam_test": 1.46236184541087e-06,
+  "drift": 0.165359816374559,
+  "costs": {
+   "Shared pool, no charge": 5.290729790847337,
+   "Equal per-client quotas": 4.5279019249687185,
+   "Charge of Theorem 9": 5.290575790143387,
+   "Optimum from the fitted rate": 5.290575790143387,
+   "Oracle tuned on the held-out trace": 4.558207979449733
+  },
+  "oracle_rate": 0.45141706966010964
+ },
+ {
+  "page": "Chris Hansen",
+  "s": 1.0,
+  "lam_train": 8.843513965318227e-06,
+  "lam_test": 1.46236184541087e-06,
+  "drift": 0.165359816374559,
+  "costs": {
+   "Shared pool, no charge": 2.7363789612591902,
+   "Equal per-client quotas": 2.73637896125919,
+   "Charge of Theorem 9": 3.213910543081017,
+   "Optimum from the fitted rate": 3.213910543081018,
+   "Oracle tuned on the held-out trace": 2.6888752386123578
+  },
+  "oracle_rate": 0.2768347789481444
+ },
+ {
+  "page": "XXXX (beer)",
+  "s": 0.0,
+  "lam_train": 1.2364226030975003e-06,
+  "lam_test": 2.073449624297308e-06,
+  "drift": 1.6769748620761848,
+  "costs": {
+   "Shared pool, no charge": 248.54362849899567,
+   "Equal per-client quotas": 170.96404554950777,
+   "Charge of Theorem 9": 170.96404554950777,
+   "Optimum from the fitted rate": 170.96404554950777,
+   "Oracle tuned on the held-out trace": 167.97501167378968
+  },
+  "oracle_rate": 3.1915914025037284
+ },
+ {
+  "page": "XXXX (beer)",
+  "s": 0.4901,
+  "lam_train": 1.2364226030975003e-06,
+  "lam_test": 2.073449624297308e-06,
+  "drift": 1.6769748620761848,
+  "costs": {
+   "Shared pool, no charge": 33.132485306657735,
+   "Equal per-client quotas": 35.99226507027521,
+   "Charge of Theorem 9": 33.13233130595378,
+   "Optimum from the fitted rate": 33.13233130595378,
+   "Oracle tuned on the held-out trace": 32.808095045470374
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "XXXX (beer)",
+  "s": 1.0,
+  "lam_train": 1.2364226030975003e-06,
+  "lam_test": 2.073449624297308e-06,
+  "drift": 1.6769748620761848,
+  "costs": {
+   "Shared pool, no charge": 20.468433541392663,
+   "Equal per-client quotas": 20.468433541392663,
+   "Charge of Theorem 9": 18.60611262696105,
+   "Optimum from the fitted rate": 18.60611262696105,
+   "Oracle tuned on the held-out trace": 18.327549604971722
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "2026\u201327 UEFA Champions League",
+  "s": 0.0,
+  "lam_train": 7.39449213073894e-06,
+  "lam_test": 4.779721824410324e-05,
+  "drift": 6.463894666330088,
+  "costs": {
+   "Shared pool, no charge": 721.1542117313714,
+   "Equal per-client quotas": 654.7563763138678,
+   "Charge of Theorem 9": 654.7563763138678,
+   "Optimum from the fitted rate": 654.7563763138678,
+   "Oracle tuned on the held-out trace": 633.9133214479251
+  },
+  "oracle_rate": 8.486369576744389
+ },
+ {
+  "page": "2026\u201327 UEFA Champions League",
+  "s": 0.4901,
+  "lam_train": 7.39449213073894e-06,
+  "lam_test": 4.779721824410324e-05,
+  "drift": 6.463894666330088,
+  "costs": {
+   "Shared pool, no charge": 131.61628458481792,
+   "Equal per-client quotas": 138.21633536126902,
+   "Charge of Theorem 9": 131.61613058411396,
+   "Optimum from the fitted rate": 131.61613058411396,
+   "Oracle tuned on the held-out trace": 116.1640415136536
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "2026\u201327 UEFA Champions League",
+  "s": 1.0,
+  "lam_train": 7.39449213073894e-06,
+  "lam_test": 4.779721824410324e-05,
+  "drift": 6.463894666330088,
+  "costs": {
+   "Shared pool, no charge": 79.41596756407176,
+   "Equal per-client quotas": 79.41596756407176,
+   "Charge of Theorem 9": 60.86965091238358,
+   "Optimum from the fitted rate": 60.86965091238358,
+   "Oracle tuned on the held-out trace": 60.54615843876454
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Jeff Bezos",
+  "s": 0.0,
+  "lam_train": 1.0668841871583988e-05,
+  "lam_test": 6.190601135627668e-06,
+  "drift": 0.5802505286085525,
+  "costs": {
+   "Shared pool, no charge": 148.20538364847832,
+   "Equal per-client quotas": 63.8575876842836,
+   "Charge of Theorem 9": 63.8575876842836,
+   "Optimum from the fitted rate": 63.8575876842836,
+   "Oracle tuned on the held-out trace": 63.65998693584036
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Jeff Bezos",
+  "s": 0.4901,
+  "lam_train": 1.0668841871583988e-05,
+  "lam_test": 6.190601135627668e-06,
+  "drift": 0.5802505286085525,
+  "costs": {
+   "Shared pool, no charge": 13.97766324949496,
+   "Equal per-client quotas": 14.153381795608675,
+   "Charge of Theorem 9": 13.977509248791009,
+   "Optimum from the fitted rate": 13.977509248791009,
+   "Oracle tuned on the held-out trace": 13.760252056888623
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Jeff Bezos",
+  "s": 1.0,
+  "lam_train": 1.0668841871583988e-05,
+  "lam_test": 6.190601135627668e-06,
+  "drift": 0.5802505286085525,
+  "costs": {
+   "Shared pool, no charge": 9.179672190698225,
+   "Equal per-client quotas": 9.179672190698225,
+   "Charge of Theorem 9": 8.273735632935251,
+   "Optimum from the fitted rate": 8.273735632935251,
+   "Oracle tuned on the held-out trace": 8.102408237916917
+  },
+  "oracle_rate": 0.45141706966010964
+ },
+ {
+  "page": "Big Brother 28 (American season)",
+  "s": 0.0,
+  "lam_train": 7.358109923018453e-05,
+  "lam_test": 0.0001057570329710385,
+  "drift": 1.4372853093726916,
+  "costs": {
+   "Shared pool, no charge": 221.7939003717022,
+   "Equal per-client quotas": 138.47175984627532,
+   "Charge of Theorem 9": 138.47175984627532,
+   "Optimum from the fitted rate": 138.47175984627532,
+   "Oracle tuned on the held-out trace": 135.22825015158864
+  },
+  "oracle_rate": 2.4993588938555114
+ },
+ {
+  "page": "Big Brother 28 (American season)",
+  "s": 0.4901,
+  "lam_train": 7.358109923018453e-05,
+  "lam_test": 0.0001057570329710385,
+  "drift": 1.4372853093726916,
+  "costs": {
+   "Shared pool, no charge": 29.28356534705353,
+   "Equal per-client quotas": 31.84851490269701,
+   "Charge of Theorem 9": 29.283411346349578,
+   "Optimum from the fitted rate": 29.283411346349578,
+   "Oracle tuned on the held-out trace": 27.68638038628947
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Big Brother 28 (American season)",
+  "s": 1.0,
+  "lam_train": 7.358109923018453e-05,
+  "lam_test": 0.0001057570329710385,
+  "drift": 1.4372853093726916,
+  "costs": {
+   "Shared pool, no charge": 20.755370332243256,
+   "Equal per-client quotas": 20.755370332243256,
+   "Charge of Theorem 9": 16.43178718392805,
+   "Optimum from the fitted rate": 16.43178718392805,
+   "Oracle tuned on the held-out trace": 16.402130303226187
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Spider-Man in film",
+  "s": 0.0,
+  "lam_train": 1.3812102753417106e-05,
+  "lam_test": 1.3147360432477882e-05,
+  "drift": 0.951872474973098,
+  "costs": {
+   "Shared pool, no charge": 177.48046411121564,
+   "Equal per-client quotas": 97.18797646096232,
+   "Charge of Theorem 9": 97.18797646096232,
+   "Optimum from the fitted rate": 97.18797646096232,
+   "Oracle tuned on the held-out trace": 96.78473107090478
+  },
+  "oracle_rate": 1.9572664832328417
+ },
+ {
+  "page": "Spider-Man in film",
+  "s": 0.4901,
+  "lam_train": 1.3812102753417106e-05,
+  "lam_test": 1.3147360432477882e-05,
+  "drift": 0.951872474973098,
+  "costs": {
+   "Shared pool, no charge": 21.055208938379682,
+   "Equal per-client quotas": 22.12121621387638,
+   "Charge of Theorem 9": 21.05505493767573,
+   "Optimum from the fitted rate": 21.05505493767573,
+   "Oracle tuned on the held-out trace": 20.5747263245025
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Spider-Man in film",
+  "s": 1.0,
+  "lam_train": 1.3812102753417106e-05,
+  "lam_test": 1.3147360432477882e-05,
+  "drift": 0.951872474973098,
+  "costs": {
+   "Shared pool, no charge": 13.600263303012392,
+   "Equal per-client quotas": 13.600263303012392,
+   "Charge of Theorem 9": 11.881037648895315,
+   "Optimum from the fitted rate": 11.881037648895315,
+   "Oracle tuned on the held-out trace": 11.819309901960205
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Lioness (American TV series)",
+  "s": 0.0,
+  "lam_train": 6.032962173411905e-06,
+  "lam_test": 6.4321008605304145e-06,
+  "drift": 1.0661596535243614,
+  "costs": {
+   "Shared pool, no charge": 180.58927015126633,
+   "Equal per-client quotas": 95.92000603077223,
+   "Charge of Theorem 9": 95.9200060307722,
+   "Optimum from the fitted rate": 95.92000603077223,
+   "Oracle tuned on the held-out trace": 92.51319070812978
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "Lioness (American TV series)",
+  "s": 0.4901,
+  "lam_train": 6.032962173411905e-06,
+  "lam_test": 6.4321008605304145e-06,
+  "drift": 1.0661596535243614,
+  "costs": {
+   "Shared pool, no charge": 20.673637718205523,
+   "Equal per-client quotas": 22.08249103190668,
+   "Charge of Theorem 9": 20.673483717501572,
+   "Optimum from the fitted rate": 20.673483717501572,
+   "Oracle tuned on the held-out trace": 20.793694848350956
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Lioness (American TV series)",
+  "s": 1.0,
+  "lam_train": 6.032962173411905e-06,
+  "lam_test": 6.4321008605304145e-06,
+  "drift": 1.0661596535243614,
+  "costs": {
+   "Shared pool, no charge": 13.187069215790169,
+   "Equal per-client quotas": 13.187069215790169,
+   "Charge of Theorem 9": 11.72889009484642,
+   "Optimum from the fitted rate": 11.728890094846422,
+   "Oracle tuned on the held-out trace": 11.63871663272956
+  },
+  "oracle_rate": 0.45141706966010964
+ },
+ {
+  "page": "Hannah Waddingham",
+  "s": 0.0,
+  "lam_train": 1.2332620213816952e-06,
+  "lam_test": 4.8462938446193604e-06,
+  "drift": 3.929654656185533,
+  "costs": {
+   "Shared pool, no charge": 465.9411451585329,
+   "Equal per-client quotas": 379.77128013615555,
+   "Charge of Theorem 9": 379.77128013615555,
+   "Optimum from the fitted rate": 379.77128013615555,
+   "Oracle tuned on the held-out trace": 379.0580606917395
+  },
+  "oracle_rate": 2.4993588938555114
+ },
+ {
+  "page": "Hannah Waddingham",
+  "s": 0.4901,
+  "lam_train": 1.2332620213816952e-06,
+  "lam_test": 4.8462938446193604e-06,
+  "drift": 3.929654656185533,
+  "costs": {
+   "Shared pool, no charge": 77.62037167835847,
+   "Equal per-client quotas": 83.60010218603493,
+   "Charge of Theorem 9": 77.62021767765451,
+   "Optimum from the fitted rate": 77.62021767765451,
+   "Oracle tuned on the held-out trace": 74.1192885741597
+  },
+  "oracle_rate": 3.1915914025037284
+ },
+ {
+  "page": "Hannah Waddingham",
+  "s": 1.0,
+  "lam_train": 1.2332620213816952e-06,
+  "lam_test": 4.8462938446193604e-06,
+  "drift": 3.929654656185533,
+  "costs": {
+   "Shared pool, no charge": 50.31797016691805,
+   "Equal per-client quotas": 50.31797016691805,
+   "Charge of Theorem 9": 42.65932648047715,
+   "Optimum from the fitted rate": 42.65932648047715,
+   "Oracle tuned on the held-out trace": 38.76312634308507
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "Lake Ontario",
+  "s": 0.0,
+  "lam_train": 2.6309296578634908e-06,
+  "lam_test": 1.9604043683781363e-06,
+  "drift": 0.7451375077698312,
+  "costs": {
+   "Shared pool, no charge": 155.45145005082932,
+   "Equal per-client quotas": 74.37853457402271,
+   "Charge of Theorem 9": 74.37853457402271,
+   "Optimum from the fitted rate": 74.37853457402271,
+   "Oracle tuned on the held-out trace": 73.31459027134221
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "Lake Ontario",
+  "s": 0.4901,
+  "lam_train": 2.6309296578634908e-06,
+  "lam_test": 1.9604043683781363e-06,
+  "drift": 0.7451375077698312,
+  "costs": {
+   "Shared pool, no charge": 15.963862689241187,
+   "Equal per-client quotas": 16.321525654007598,
+   "Charge of Theorem 9": 15.963708688537237,
+   "Optimum from the fitted rate": 15.963708688537237,
+   "Oracle tuned on the held-out trace": 15.878892439758408
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Lake Ontario",
+  "s": 1.0,
+  "lam_train": 2.6309296578634908e-06,
+  "lam_test": 1.9604043683781363e-06,
+  "drift": 0.7451375077698312,
+  "costs": {
+   "Shared pool, no charge": 10.16257635219899,
+   "Equal per-client quotas": 10.16257635219899,
+   "Charge of Theorem 9": 9.230736990664967,
+   "Optimum from the fitted rate": 9.230736990664967,
+   "Oracle tuned on the held-out trace": 9.154872729408794
+  },
+  "oracle_rate": 0.45141706966010964
+ },
+ {
+  "page": "2022 Idaho student murders",
+  "s": 0.0,
+  "lam_train": 5.165872951812091e-05,
+  "lam_test": 7.720424182658644e-06,
+  "drift": 0.14945052374837178,
+  "costs": {
+   "Shared pool, no charge": 105.90081110911483,
+   "Equal per-client quotas": 20.693757118294375,
+   "Charge of Theorem 9": 20.693757118294375,
+   "Optimum from the fitted rate": 20.693757118294375,
+   "Oracle tuned on the held-out trace": 18.938826807529725
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "2022 Idaho student murders",
+  "s": 0.4901,
+  "lam_train": 5.165872951812091e-05,
+  "lam_test": 7.720424182658644e-06,
+  "drift": 0.14945052374837178,
+  "costs": {
+   "Shared pool, no charge": 5.1048668173974745,
+   "Equal per-client quotas": 4.33529473449751,
+   "Charge of Theorem 9": 5.104712816693524,
+   "Optimum from the fitted rate": 5.104712816693524,
+   "Oracle tuned on the held-out trace": 4.3942257246215135
+  },
+  "oracle_rate": 0.45141706966010964
+ },
+ {
+  "page": "2022 Idaho student murders",
+  "s": 1.0,
+  "lam_train": 5.165872951812091e-05,
+  "lam_test": 7.720424182658644e-06,
+  "drift": 0.14945052374837178,
+  "costs": {
+   "Shared pool, no charge": 2.6913290514694093,
+   "Equal per-client quotas": 2.6913290514694084,
+   "Charge of Theorem 9": 3.2070343172470097,
+   "Optimum from the fitted rate": 3.207034317247011,
+   "Oracle tuned on the held-out trace": 2.700512533710773
+  },
+  "oracle_rate": 0.2768347789481444
+ },
+ {
+  "page": "2026 Men's FIH Hockey World Cup",
+  "s": 0.0,
+  "lam_train": 2.97673182374812e-06,
+  "lam_test": 0.0003520841400052227,
+  "drift": 118.2787569899057,
+  "costs": {
+   "Shared pool, no charge": 1943.2567816590924,
+   "Equal per-client quotas": 1857.507241395712,
+   "Charge of Theorem 9": 1857.507241395712,
+   "Optimum from the fitted rate": 1857.507241395712,
+   "Oracle tuned on the held-out trace": 1854.187992160593
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "2026 Men's FIH Hockey World Cup",
+  "s": 0.4901,
+  "lam_train": 2.97673182374812e-06,
+  "lam_test": 0.0003520841400052227,
+  "drift": 118.2787569899057,
+  "costs": {
+   "Shared pool, no charge": 1205.7667882982653,
+   "Equal per-client quotas": 1358.2436051668994,
+   "Charge of Theorem 9": 1205.7666342975615,
+   "Optimum from the fitted rate": 1205.7666342975615,
+   "Oracle tuned on the held-out trace": 1204.9969595049733
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "2026 Men's FIH Hockey World Cup",
+  "s": 1.0,
+  "lam_train": 2.97673182374812e-06,
+  "lam_test": 0.0003520841400052227,
+  "drift": 118.2787569899057,
+  "costs": {
+   "Shared pool, no charge": 1278.3626539947136,
+   "Equal per-client quotas": 1278.3626539947136,
+   "Charge of Theorem 9": 890.9628782637927,
+   "Optimum from the fitted rate": 890.9628782637927,
+   "Oracle tuned on the held-out trace": 890.7015514213002
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Glen Hansard",
+  "s": 0.0,
+  "lam_train": 1.5659851539492016e-06,
+  "lam_test": 2.4027474655782766e-06,
+  "drift": 1.5343360436839866,
+  "costs": {
+   "Shared pool, no charge": 170.5671497045108,
+   "Equal per-client quotas": 87.56099796779897,
+   "Charge of Theorem 9": 87.56099796779897,
+   "Optimum from the fitted rate": 87.56099796779897,
+   "Oracle tuned on the held-out trace": 87.20029757487752
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Glen Hansard",
+  "s": 0.4901,
+  "lam_train": 1.5659851539492016e-06,
+  "lam_test": 2.4027474655782766e-06,
+  "drift": 1.5343360436839866,
+  "costs": {
+   "Shared pool, no charge": 31.38112469162445,
+   "Equal per-client quotas": 32.5105446660445,
+   "Charge of Theorem 9": 31.380970690920503,
+   "Optimum from the fitted rate": 31.380970690920503,
+   "Oracle tuned on the held-out trace": 29.787839217351745
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Glen Hansard",
+  "s": 1.0,
+  "lam_train": 1.5659851539492016e-06,
+  "lam_test": 2.4027474655782766e-06,
+  "drift": 1.5343360436839866,
+  "costs": {
+   "Shared pool, no charge": 24.907386030763117,
+   "Equal per-client quotas": 24.907386030763117,
+   "Charge of Theorem 9": 22.71603131158569,
+   "Optimum from the fitted rate": 22.71603131158569,
+   "Oracle tuned on the held-out trace": 22.58940257352469
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Jean Grey",
+  "s": 0.0,
+  "lam_train": 5.118487739467027e-06,
+  "lam_test": 3.932212900634043e-06,
+  "drift": 0.7682372413074282,
+  "costs": {
+   "Shared pool, no charge": 162.6063785661049,
+   "Equal per-client quotas": 78.79872647031051,
+   "Charge of Theorem 9": 78.7987264703105,
+   "Optimum from the fitted rate": 78.79872647031051,
+   "Oracle tuned on the held-out trace": 77.7705042882215
+  },
+  "oracle_rate": 1.5327498967053592
+ },
+ {
+  "page": "Jean Grey",
+  "s": 0.4901,
+  "lam_train": 5.118487739467027e-06,
+  "lam_test": 3.932212900634043e-06,
+  "drift": 0.7682372413074282,
+  "costs": {
+   "Shared pool, no charge": 17.854704131846773,
+   "Equal per-client quotas": 18.845975939449044,
+   "Charge of Theorem 9": 17.854550131142826,
+   "Optimum from the fitted rate": 17.854550131142826,
+   "Oracle tuned on the held-out trace": 17.356390086307595
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Jean Grey",
+  "s": 1.0,
+  "lam_train": 5.118487739467027e-06,
+  "lam_test": 3.932212900634043e-06,
+  "drift": 0.7682372413074282,
+  "costs": {
+   "Shared pool, no charge": 11.865126247483502,
+   "Equal per-client quotas": 11.865126247483502,
+   "Charge of Theorem 9": 10.372822003044933,
+   "Optimum from the fitted rate": 10.372822003044934,
+   "Oracle tuned on the held-out trace": 10.33766955251972
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Project Hail Mary (film)",
+  "s": 0.0,
+  "lam_train": 6.122943182948578e-05,
+  "lam_test": 8.923536546705692e-05,
+  "drift": 1.457393328678326,
+  "costs": {
+   "Shared pool, no charge": 234.85201005263764,
+   "Equal per-client quotas": 156.0194302568099,
+   "Charge of Theorem 9": 156.0194302568099,
+   "Optimum from the fitted rate": 156.0194302568099,
+   "Oracle tuned on the held-out trace": 155.14909782568415
+  },
+  "oracle_rate": 3.1915914025037284
+ },
+ {
+  "page": "Project Hail Mary (film)",
+  "s": 0.4901,
+  "lam_train": 6.122943182948578e-05,
+  "lam_test": 8.923536546705692e-05,
+  "drift": 1.457393328678326,
+  "costs": {
+   "Shared pool, no charge": 31.113617379647167,
+   "Equal per-client quotas": 33.247646276172,
+   "Charge of Theorem 9": 31.113463378943212,
+   "Optimum from the fitted rate": 31.113463378943212,
+   "Oracle tuned on the held-out trace": 31.252173526751733
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Project Hail Mary (film)",
+  "s": 1.0,
+  "lam_train": 6.122943182948578e-05,
+  "lam_test": 8.923536546705692e-05,
+  "drift": 1.457393328678326,
+  "costs": {
+   "Shared pool, no charge": 21.033244241914954,
+   "Equal per-client quotas": 21.033244241914954,
+   "Charge of Theorem 9": 17.548952181903385,
+   "Optimum from the fitted rate": 17.548952181903385,
+   "Oracle tuned on the held-out trace": 17.5447299600525
+  },
+  "oracle_rate": 0.576443359940256
+ },
+ {
+  "page": "Reacher (TV series)",
+  "s": 0.0,
+  "lam_train": 5.3258147074042905e-06,
+  "lam_test": 8.200722192395937e-06,
+  "drift": 1.539806141020033,
+  "costs": {
+   "Shared pool, no charge": 245.8439851300234,
+   "Equal per-client quotas": 156.58983886192576,
+   "Charge of Theorem 9": 156.58983886192576,
+   "Optimum from the fitted rate": 156.58983886192576,
+   "Oracle tuned on the held-out trace": 148.04988456179558
+  },
+  "oracle_rate": 1.2003078098848783
+ },
+ {
+  "page": "Reacher (TV series)",
+  "s": 0.4901,
+  "lam_train": 5.3258147074042905e-06,
+  "lam_test": 8.200722192395937e-06,
+  "drift": 1.539806141020033,
+  "costs": {
+   "Shared pool, no charge": 29.512094169456148,
+   "Equal per-client quotas": 31.28188442771571,
+   "Charge of Theorem 9": 29.5119401687522,
+   "Optimum from the fitted rate": 29.5119401687522,
+   "Oracle tuned on the held-out trace": 29.00448331965373
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Reacher (TV series)",
+  "s": 1.0,
+  "lam_train": 5.3258147074042905e-06,
+  "lam_test": 8.200722192395937e-06,
+  "drift": 1.539806141020033,
+  "costs": {
+   "Shared pool, no charge": 19.600359121897313,
+   "Equal per-client quotas": 19.600359121897313,
+   "Charge of Theorem 9": 16.155940308964222,
+   "Optimum from the fitted rate": 16.155940308964222,
+   "Oracle tuned on the held-out trace": 16.209388071952045
+  },
+  "oracle_rate": 0.7360974352817539
+ },
+ {
+  "page": "Jana Nayagan",
+  "s": 0.0,
+  "lam_train": 3.4193644048478167e-05,
+  "lam_test": 4.757239134601534e-05,
+  "drift": 1.3912641565365014,
+  "costs": {
+   "Shared pool, no charge": 232.70000218943815,
+   "Equal per-client quotas": 153.6708636642219,
+   "Charge of Theorem 9": 153.6708636642219,
+   "Optimum from the fitted rate": 153.6708636642219,
+   "Oracle tuned on the held-out trace": 150.07110588834655
+  },
+  "oracle_rate": 3.1915914025037284
+ },
+ {
+  "page": "Jana Nayagan",
+  "s": 0.4901,
+  "lam_train": 3.4193644048478167e-05,
+  "lam_test": 4.757239134601534e-05,
+  "drift": 1.3912641565365014,
+  "costs": {
+   "Shared pool, no charge": 31.146440485705956,
+   "Equal per-client quotas": 33.07160339514528,
+   "Charge of Theorem 9": 31.14628648500201,
+   "Optimum from the fitted rate": 31.14628648500201,
+   "Oracle tuned on the held-out trace": 30.375232658840826
+  },
+  "oracle_rate": 0.9399699465434616
+ },
+ {
+  "page": "Jana Nayagan",
+  "s": 1.0,
+  "lam_train": 3.4193644048478167e-05,
+  "lam_test": 4.757239134601534e-05,
+  "drift": 1.3912641565365014,
+  "costs": {
+   "Shared pool, no charge": 20.09608744550438,
+   "Equal per-client quotas": 20.09608744550438,
+   "Charge of Theorem 9": 17.303010394943406,
+   "Optimum from the fitted rate": 17.303010394943406,
+   "Oracle tuned on the held-out trace": 17.27716964714568
+  },
+  "oracle_rate": 0.7360974352817539
+ }
+]

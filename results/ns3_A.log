@@ -1,0 +1,23 @@
+A s=0.0 x=  0.2  p accept 0.3330 vs 0.3333   age   15.638 vs   15.000   delay 1.016s  lam*delay 1.016
+A s=0.0 x=  0.5  p accept 0.1675 vs 0.1667   age   12.962 vs   12.000   delay 1.008s  lam*delay 1.008
+A s=0.0 x=  1.0  p accept 0.0911 vs 0.0909   age   12.189 vs   11.000   delay 1.010s  lam*delay 1.010
+A s=0.0 x=  2.0  p accept 0.0479 vs 0.0476   age   11.467 vs   10.500   delay 1.009s  lam*delay 1.009
+A s=0.0 x=  5.0  p accept 0.0197 vs 0.0196   age   11.303 vs   10.200   delay 1.009s  lam*delay 1.009
+A s=0.0 x= 10.0  p accept 0.0099 vs 0.0099   age   11.047 vs   10.100   delay 1.009s  lam*delay 1.009
+A s=0.0 x= 20.0  p accept 0.0050 vs 0.0050   age   11.089 vs   10.050   delay 1.009s  lam*delay 1.009
+A s=0.3 x=  0.2  p accept 0.3330 vs 0.3333   age    4.765 vs    4.054   delay 1.016s  lam*delay 1.016
+A s=0.3 x=  0.5  p accept 0.1675 vs 0.1667   age    4.084 vs    3.243   delay 1.008s  lam*delay 1.008
+A s=0.3 x=  1.0  p accept 0.0911 vs 0.0909   age    3.899 vs    2.973   delay 1.010s  lam*delay 1.010
+A s=0.3 x=  2.0  p accept 0.0479 vs 0.0476   age    3.818 vs    2.838   delay 1.009s  lam*delay 1.009
+A s=0.3 x=  5.0  p accept 0.0197 vs 0.0196   age    3.732 vs    2.757   delay 1.009s  lam*delay 1.009
+A s=0.3 x= 10.0  p accept 0.0099 vs 0.0099   age    3.682 vs    2.730   delay 1.009s  lam*delay 1.009
+A s=0.3 x= 20.0  p accept 0.0050 vs 0.0050   age    3.713 vs    2.716   delay 1.009s  lam*delay 1.009
+A s=1.0 x=  0.2  p accept 0.3330 vs 0.3333   age    2.252 vs    1.500   delay 1.016s  lam*delay 1.016
+A s=1.0 x=  0.5  p accept 0.1675 vs 0.1667   age    2.044 vs    1.200   delay 1.008s  lam*delay 1.008
+A s=1.0 x=  1.0  p accept 0.0911 vs 0.0909   age    2.033 vs    1.100   delay 1.010s  lam*delay 1.010
+A s=1.0 x=  2.0  p accept 0.0479 vs 0.0476   age    2.054 vs    1.050   delay 1.009s  lam*delay 1.009
+A s=1.0 x=  5.0  p accept 0.0197 vs 0.0196   age    2.015 vs    1.020   delay 1.009s  lam*delay 1.009
+A s=1.0 x= 10.0  p accept 0.0099 vs 0.0099   age    2.005 vs    1.010   delay 1.009s  lam*delay 1.009
+A s=1.0 x= 20.0  p accept 0.0050 vs 0.0050   age    2.018 vs    1.005   delay 1.009s  lam*delay 1.009
+A: max relative error after the lambda*delay correction: 0.117
+A: max relative error of the plain formula:              0.502

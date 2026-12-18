@@ -1,0 +1,26 @@
+pages: 121   s values: 0, 0.4901 (s*), 1
+change rate of the held-out half divided by the fitted rate: median 0.896, quartiles 0.580 to 1.437
+
+ s = 0.0   (121 pages)
+   rule                                     / oracle   / fitted optimum
+   Shared pool, no charge                      1.922              1.893
+   Equal per-client quotas                     1.014              1.000
+   Charge of Theorem 9                         1.014              1.000
+   Optimum from the fitted rate                1.014              1.000
+   oracle rate on the trace: median 1.957, theory optimum from the fitted rate 2.236
+
+ s = 0.4901   (121 pages)
+   rule                                     / oracle   / fitted optimum
+   Shared pool, no charge                      1.019              1.000
+   Equal per-client quotas                     1.062              1.045
+   Charge of Theorem 9                         1.019              1.000
+   Optimum from the fitted rate                1.019              1.000
+   oracle rate on the trace: median 0.940, theory optimum from the fitted rate 0.961
+
+ s = 1.0   (121 pages)
+   rule                                     / oracle   / fitted optimum
+   Shared pool, no charge                      1.136              1.130
+   Equal per-client quotas                     1.136              1.130
+   Charge of Theorem 9                         1.008              1.000
+   Optimum from the fitted rate                1.008              1.000
+   oracle rate on the trace: median 0.576, theory optimum from the fitted rate 0.707

@@ -1,0 +1,72 @@
+random load shedding  p=eta/(eta+L N= 10 s=0.00  xNE=   45.111 xOPT=  2.236  PoA=  1.748  charge +4.0000 -> 1.0000  dev 0.0e+00  racing
+random load shedding  p=eta/(eta+L N= 10 s=0.30  xNE=    2.450 xOPT=  1.162  PoA=  1.043  charge +0.2499 -> 1.0000  dev -1.3e-16  racing
+random load shedding  p=eta/(eta+L N= 10 s=0.60  xNE=    0.632 xOPT=  0.884  PoA=  1.010  charge -0.0693 -> 1.0000  dev 1.1e-16  free riding
+random load shedding  p=eta/(eta+L N= 10 s=1.00  xNE=    0.224 xOPT=  0.707  PoA=  1.163  charge -0.1800 -> 1.0000  dev 1.5e-16  free riding
+random load shedding  p=eta/(eta+L N= 50 s=0.00  xNE=  245.020 xOPT=  2.236  PoA=  1.945  charge +4.0000 -> 1.0300  dev -1.4e-16  racing
+random load shedding  p=eta/(eta+L N= 50 s=0.30  xNE=    0.724 xOPT=  0.564  PoA=  1.002  charge +0.0593 -> 1.0000  dev 1.3e-16  racing
+random load shedding  p=eta/(eta+L N= 50 s=0.60  xNE=    0.144 xOPT=  0.406  PoA=  1.053  charge -0.1411 -> 1.0000  dev 2.3e-16  free riding
+random load shedding  p=eta/(eta+L N= 50 s=1.00  xNE=    0.045 xOPT=  0.316  PoA=  1.293  charge -0.1800 -> 1.0384  dev 1.5e-16  free riding
+power family beta=0.6 (1+L/eta)^-0 N= 10 s=0.00  xNE=    8.150 xOPT=  4.545  PoA=  1.081  charge +0.2559 -> 1.0000  dev 1.3e-16  racing
+power family beta=0.6 (1+L/eta)^-0 N= 10 s=0.30  xNE=    1.150 xOPT=  1.863  PoA=  1.050  charge -0.1009 -> 1.0000  dev 1.7e-16  free riding
+power family beta=0.6 (1+L/eta)^-0 N= 10 s=0.60  xNE=    0.491 xOPT=  1.298  PoA=  1.209  charge -0.1546 -> 1.0000  dev 2.2e-16  free riding
+power family beta=0.6 (1+L/eta)^-0 N= 10 s=1.00  xNE=    0.246 xOPT=  0.973  PoA=  1.458  charge -0.1800 -> 1.0000  dev 1.2e-16  free riding
+power family beta=0.6 (1+L/eta)^-0 N= 50 s=0.00  xNE=   16.745 xOPT=  8.803  PoA=  1.096  charge +0.2923 -> 1.0000  dev -1.3e-16  racing
+power family beta=0.6 (1+L/eta)^-0 N= 50 s=0.30  xNE=    0.296 xOPT=  1.256  PoA=  1.372  charge -0.1747 -> 1.0000  dev 0.0e+00  free riding
+power family beta=0.6 (1+L/eta)^-0 N= 50 s=0.60  xNE=    0.106 xOPT=  0.794  PoA=  1.764  charge -0.1800 -> 1.0434  dev 1.2e-16  free riding
+power family beta=0.6 (1+L/eta)^-0 N= 50 s=1.00  xNE=    0.049 xOPT=  0.564  PoA=  2.272  charge -0.1800 -> 1.2214  dev 1.3e-16  free riding
+exponential  eta(1-e^{-L/eta})/L   N= 10 s=0.00  xNE=   45.000 xOPT=  0.622  PoA=  1.873  charge +4.0000 -> 1.0280  dev 0.0e+00  racing
+exponential  eta(1-e^{-L/eta})/L   N= 10 s=0.30  xNE=    2.301 xOPT=  0.492  PoA=  1.121  charge +0.7620 -> 1.0000  dev 2.8e-16  racing
+exponential  eta(1-e^{-L/eta})/L   N= 10 s=0.60  xNE=    0.476 xOPT=  0.438  PoA=  1.001  charge +0.0230 -> 1.0000  dev 0.0e+00  racing
+exponential  eta(1-e^{-L/eta})/L   N= 10 s=1.00  xNE=    0.192 xOPT=  0.395  PoA=  1.101  charge -0.1800 -> 1.0000  dev 1.8e-16  free riding
+exponential  eta(1-e^{-L/eta})/L   N= 50 s=0.00  xNE=  245.000 xOPT=  0.189  PoA=  1.978  charge +4.0000 -> 1.0458  dev 0.0e+00  racing
+exponential  eta(1-e^{-L/eta})/L   N= 50 s=0.30  xNE=    0.696 xOPT=  0.134  PoA=  1.034  charge +0.8465 -> 1.0000  dev 2.7e-16  racing
+exponential  eta(1-e^{-L/eta})/L   N= 50 s=0.60  xNE=    0.110 xOPT=  0.120  PoA=  1.000  charge -0.0195 -> 1.0000  dev 2.7e-16  free riding
+exponential  eta(1-e^{-L/eta})/L   N= 50 s=1.00  xNE=    0.038 xOPT=  0.111  PoA=  1.149  charge -0.1800 -> 1.0091  dev 0.0e+00  free riding
+M/M/1/1 loss system (Erlang-B, c=1 N= 10 s=0.00  xNE=   45.111 xOPT=  2.236  PoA=  1.748  charge +4.0000 -> 1.0000  dev 0.0e+00  racing
+M/M/1/1 loss system (Erlang-B, c=1 N= 10 s=0.30  xNE=    2.450 xOPT=  1.162  PoA=  1.043  charge +0.2499 -> 1.0000  dev -1.3e-16  racing
+M/M/1/1 loss system (Erlang-B, c=1 N= 10 s=0.60  xNE=    0.632 xOPT=  0.884  PoA=  1.010  charge -0.0693 -> 1.0000  dev 1.1e-16  free riding
+M/M/1/1 loss system (Erlang-B, c=1 N= 10 s=1.00  xNE=    0.224 xOPT=  0.707  PoA=  1.163  charge -0.1800 -> 1.0000  dev 1.5e-16  free riding
+M/M/1/1 loss system (Erlang-B, c=1 N= 50 s=0.00  xNE=  245.020 xOPT=  2.236  PoA=  1.945  charge +4.0000 -> 1.0300  dev -1.4e-16  racing
+M/M/1/1 loss system (Erlang-B, c=1 N= 50 s=0.30  xNE=    0.724 xOPT=  0.564  PoA=  1.002  charge +0.0593 -> 1.0000  dev 1.3e-16  racing
+M/M/1/1 loss system (Erlang-B, c=1 N= 50 s=0.60  xNE=    0.144 xOPT=  0.406  PoA=  1.053  charge -0.1411 -> 1.0000  dev 2.3e-16  free riding
+M/M/1/1 loss system (Erlang-B, c=1 N= 50 s=1.00  xNE=    0.045 xOPT=  0.316  PoA=  1.293  charge -0.1800 -> 1.0384  dev 1.5e-16  free riding
+M/M/1/K accept, K=4                N= 10 s=0.00  xNE=   45.000 xOPT=  0.427  PoA=  1.880  charge +4.0000 -> 1.0317  dev 3.9e-14  racing
+M/M/1/K accept, K=4                N= 10 s=0.30  xNE=    2.301 xOPT=  0.320  PoA=  1.136  charge +1.2670 -> 1.0000  dev 3.8e-15  racing
+M/M/1/K accept, K=4                N= 10 s=0.60  xNE=    0.446 xOPT=  0.283  PoA=  1.012  charge +0.1342 -> 1.0000  dev 2.7e-16  racing
+M/M/1/K accept, K=4                N= 10 s=1.00  xNE=    0.142 xOPT=  0.255  PoA=  1.056  charge -0.1800 -> 1.0000  dev 0.0e+00  free riding
+M/M/1/K accept, K=4                N= 50 s=0.00  xNE=  245.000 xOPT=  0.169  PoA=  1.978  charge +4.0000 -> 1.0458  dev 4.7e-13  racing
+M/M/1/K accept, K=4                N= 50 s=0.30  xNE=    0.696 xOPT=  0.094  PoA=  1.036  charge +1.2793 -> 1.0000  dev 6.4e-15  racing
+M/M/1/K accept, K=4                N= 50 s=0.60  xNE=    0.107 xOPT=  0.082  PoA=  1.001  charge +0.0637 -> 1.0000  dev 1.3e-16  racing
+M/M/1/K accept, K=4                N= 50 s=1.00  xNE=    0.028 xOPT=  0.073  PoA=  1.082  charge -0.1800 -> 1.0061  dev 4.0e-16  free riding
+M/M/c/c accept (Erlang-B), c=4     N= 10 s=0.00  xNE=   11.363 xOPT=  1.358  PoA=  1.599  charge +1.6272 -> 1.0000  dev 1.9e-16  racing
+M/M/c/c accept (Erlang-B), c=4     N= 10 s=0.30  xNE=    0.764 xOPT=  0.787  PoA=  1.000  charge -0.0076 -> 1.0000  dev 2.3e-16  free riding
+M/M/c/c accept (Erlang-B), c=4     N= 10 s=0.60  xNE=    0.335 xOPT=  0.630  PoA=  1.120  charge -0.1368 -> 1.0000  dev 0.0e+00  free riding
+M/M/c/c accept (Erlang-B), c=4     N= 10 s=1.00  xNE=    0.205 xOPT=  0.527  PoA=  1.349  charge -0.1800 -> 1.0000  dev 1.9e-16  free riding
+M/M/c/c accept (Erlang-B), c=4     N= 50 s=0.00  xNE=   61.270 xOPT=  1.175  PoA=  1.911  charge +4.0000 -> 1.0166  dev 2.8e-14  racing
+M/M/c/c accept (Erlang-B), c=4     N= 50 s=0.30  xNE=    0.208 xOPT=  0.332  PoA=  1.020  charge -0.0838 -> 1.0000  dev 2.4e-16  free riding
+M/M/c/c accept (Erlang-B), c=4     N= 50 s=0.60  xNE=    0.072 xOPT=  0.250  PoA=  1.279  charge -0.1727 -> 1.0000  dev 1.7e-16  free riding
+M/M/c/c accept (Erlang-B), c=4     N= 50 s=1.00  xNE=    0.041 xOPT=  0.203  PoA=  1.702  charge -0.1800 -> 1.0764  dev 2.0e-16  free riding
+fluid token bucket p=min(1,eta/L)  N= 10 s=0.00  xNE=   45.000 xOPT=  0.100  PoA=  1.896  charge +4.0000 -> 1.0408  dev 0.0e+00  racing
+fluid token bucket p=min(1,eta/L)  N= 10 s=0.30  xNE=    2.301 xOPT=  0.100  PoA=  1.162  charge +4.0000 -> 1.0007  dev 1.4e-16  racing
+fluid token bucket p=min(1,eta/L)  N= 10 s=0.60  xNE=    0.439 xOPT=  0.100  PoA=  1.043  charge +1.4602 -> 1.0000  dev 0.0e+00  racing
+fluid token bucket p=min(1,eta/L)  N= 10 s=1.00  xNE=    0.100 xOPT=  0.100  PoA=  1.000  charge +0.3000 -> 1.0000  dev 1.2e-08  at the optimum
+fluid token bucket p=min(1,eta/L)  N= 50 s=0.00  xNE=  245.000 xOPT=  0.020  PoA=  1.980  charge +4.0000 -> 1.0466  dev 0.0e+00  racing
+fluid token bucket p=min(1,eta/L)  N= 50 s=0.30  xNE=    0.696 xOPT=  0.020  PoA=  1.042  charge +4.0000 -> 1.0008  dev 1.3e-16  racing
+fluid token bucket p=min(1,eta/L)  N= 50 s=0.60  xNE=    0.106 xOPT=  0.020  PoA=  1.010  charge +1.6828 -> 1.0000  dev 2.7e-16  racing
+fluid token bucket p=min(1,eta/L)  N= 50 s=1.00  xNE=    0.020 xOPT=  0.020  PoA=  1.000  charge +0.3000 -> 1.0000  dev 2.3e-09  at the optimum
+
+sharing level where racing turns into free riding, by limiter
+  random load shedding  p=eta/(eta+L N= 10  s* = 0.4901
+  random load shedding  p=eta/(eta+L N= 50  s* = 0.3456
+  power family beta=0.6 (1+L/eta)^-0 N= 10  s* = 0.1208
+  power family beta=0.6 (1+L/eta)^-0 N= 50  s* = 0.0288
+  exponential  eta(1-e^{-L/eta})/L   N= 10  s* = 0.6240
+  exponential  eta(1-e^{-L/eta})/L   N= 50  s* = 0.5807
+  M/M/1/1 loss system (Erlang-B, c=1 N= 10  s* = 0.4901
+  M/M/1/1 loss system (Erlang-B, c=1 N= 50  s* = 0.3456
+  M/M/1/K accept, K=4                N= 10  s* = 0.7068
+  M/M/1/K accept, K=4                N= 50  s* = 0.6518
+  M/M/c/c accept (Erlang-B), c=4     N= 10  s* = 0.2916
+  M/M/c/c accept (Erlang-B), c=4     N= 50  s* = 0.2187
+  fluid token bucket p=min(1,eta/L)  N= 10  s* = nan
+  fluid token bucket p=min(1,eta/L)  N= 50  s* = nan
