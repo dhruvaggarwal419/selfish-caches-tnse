@@ -52,9 +52,10 @@ traffic-control,flow-monitor,stats,internet-apps,csma
 ./ns3 build
 ```
 
-Then set `NS3` in `code/ns3_driver.py` to that directory and run
+Then point `NS3_DIR` at that directory and run
 
 ```
+export NS3_DIR=/path/to/ns-3.45
 cd code
 python3 ns3_driver.py A     # the acceptance and age check
 python3 ns3_driver.py B     # equilibrium and optimum under three limiters

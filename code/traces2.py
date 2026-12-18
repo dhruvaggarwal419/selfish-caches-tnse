@@ -1,8 +1,8 @@
 """RQ6 on real edit histories, with a held-out split and a trace-based benchmark.
 
-Reviewer 4 objected that some entries of the old trace table were one by
-construction, because the denominator was the cost at the rate that the same
-rule was built to produce.  This version fixes both problems:
+Dividing a trace cost by the cost at the rate the theory calls optimal makes
+some entries one by construction, because the denominator is then the output
+of the rule being scored.  This version avoids that:
 
   * The change rate is fitted on the FIRST half of each page's history.  Every
     rule that needs lambda uses the fitted value, never the true rate of the
@@ -15,7 +15,7 @@ rule was built to produce.  This version fixes both problems:
 Both the theory denominator and the trace oracle are reported, so the gap
 between them is visible.
 """
-import json, numpy as np, collections, sys
+import os, json, numpy as np, collections, sys
 from multiprocessing import Pool
 from datetime import datetime
 from scipy.optimize import brentq
@@ -104,7 +104,7 @@ def one(job):
     return out
 
 if __name__ == "__main__":
-    data = json.load(open("/Users/dhruvaggarwal/research/aamas-cache-game/code/wiki_snapshot_20261002.json"))
+    data = json.load(open(os.path.join(os.path.dirname(__file__), "..", "data", "wiki_snapshot_20261002.json")))
     pages = [(p, v["ts"]) for p, v in data.items() if len(v["ts"]) >= 500]
     ss = s_star(1.0, ETA, C)
     jobs = [(p, ts, s) for p, ts in pages for s in (0.0, round(ss,4), 1.0)]

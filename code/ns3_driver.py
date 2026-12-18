@@ -13,9 +13,9 @@ import json, os, subprocess, hashlib, itertools, sys
 from concurrent.futures import ProcessPoolExecutor
 import numpy as np
 
-NS3 = "/Users/dhruvaggarwal/research/aamas-cache-game/ns3build/ns-allinone-3.45/ns-3.45"
+NS3 = os.environ.get("NS3_DIR", os.path.expanduser("~/ns-allinone-3.45/ns-3.45"))  # set NS3_DIR to your ns-3 source directory
 BIN = f"{NS3}/build/scratch/ns3.45-cache-game-optimized"
-CACHE = "/Users/dhruvaggarwal/research/aamas-cache-game/v2/results/ns3_cache"
+CACHE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "results", "ns3_cache")
 os.makedirs(CACHE, exist_ok=True)
 LAM, C, ETA, N = 1.0, 0.2, 1.0, 10
 

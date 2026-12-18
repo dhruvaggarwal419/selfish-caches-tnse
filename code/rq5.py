@@ -1,7 +1,7 @@
 """RQ5. Every benchmark is recomputed under the same rate limiter.
 
-A reviewer pointed out that the first version compared the behaviour under one
-limiter against an optimum derived for random load shedding.  Here the
+Comparing behaviour under one limiter against an optimum derived for random
+load shedding confuses the limiter with the game.  Here the
 equilibrium, the social optimum, the best single flat charge and the exact
 charge are all computed under whichever limiter is in force.
 """
