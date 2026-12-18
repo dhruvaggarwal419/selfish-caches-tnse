@@ -54,6 +54,21 @@ print(f"  racing bound slack (must be <= 0)      : {worst_r:.3e}")
 print(f"  free-riding bound slack (must be <= 0) : {worst_g:.3e}")
 print(f"  PoA < 2 held on every racing point.")
 
+
+# ----------------------------------- (1b) is the PoA ever largest in between?
+print()
+print("== (1b) where on the sharing axis is the loss largest? ==")
+grids = interior = 0
+for N in (2,3,5,10,50,200,1000):
+    for rho in (0.05,0.25,1.0,2.0,10.0,100.0):
+        lam,c=1.0,0.2; eta=rho*np.sqrt(lam/c)
+        ss=np.linspace(1e-9,1-1e-9,400)
+        ps=np.array([poa(x,N,lam,c,eta) for x in ss])
+        j=int(ps.argmax()); grids+=1
+        if j not in (0,len(ss)-1): interior+=1
+print(f"  grids checked                           : {grids}")
+print(f"  grids whose largest PoA was in between  : {interior}")
+
 # ------------------------------------------------------- (2) costly sharing
 def ne_cond(x,s,N,lam,c,eta,g):
     L=N*x; k=k_of(s,N); p=eta/(eta+L); eps=L/(eta+L)

@@ -15,7 +15,7 @@ of the rule being scored.  This version avoids that:
 Both the theory denominator and the trace oracle are reported, so the gap
 between them is visible.
 """
-import os, json, numpy as np, collections, sys
+import json, numpy as np, collections, sys
 from multiprocessing import Pool
 from datetime import datetime
 from scipy.optimize import brentq
