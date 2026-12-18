@@ -1,0 +1,36 @@
+D loss  s=0.00  Fetch at the change rate       x=   1.000  cost/opt =  1.040
+D loss  s=0.00  Single-client optimum          x=   2.236  cost/opt =  1.007
+D loss  s=0.00  Shared pool, no charge         x=  45.111  cost/opt =  1.677
+D loss  s=0.00  Equal per-client quotas        x=   2.236  cost/opt =  1.007
+D loss  s=0.00  Charge of the price theorem    x=   2.236  cost/opt =  1.007
+
+D loss  s=0.33  Fetch at the change rate       x=   1.000  cost/opt =  1.000
+D loss  s=0.33  Single-client optimum          x=   2.236  cost/opt =  1.034
+D loss  s=0.33  Shared pool, no charge         x=   2.066  cost/opt =  1.037
+D loss  s=0.33  Equal per-client quotas        x=   0.563  cost/opt =  1.010
+D loss  s=0.33  Charge of the price theorem    x=   1.122  cost/opt =  0.998
+
+D loss  s=1.00  Fetch at the change rate       x=   1.000  cost/opt =  1.037
+D loss  s=1.00  Single-client optimum          x=   2.236  cost/opt =  1.143
+D loss  s=1.00  Shared pool, no charge         x=   0.224  cost/opt =  1.061
+D loss  s=1.00  Equal per-client quotas        x=   0.224  cost/opt =  1.061
+D loss  s=1.00  Charge of the price theorem    x=   0.707  cost/opt =  1.023
+
+D queue s=0.00  Fetch at the change rate       x=   1.000  cost/opt =  1.071
+D queue s=0.00  Single-client optimum          x=   2.236  cost/opt =  1.109
+D queue s=0.00  Shared pool, no charge         x=  45.111  cost/opt =  1.720
+D queue s=0.00  Equal per-client quotas        x=   2.236  cost/opt =  1.109
+D queue s=0.00  Charge of the price theorem    x=   2.236  cost/opt =  1.109
+
+D queue s=0.33  Fetch at the change rate       x=   1.000  cost/opt =  1.331
+D queue s=0.33  Single-client optimum          x=   2.236  cost/opt =  1.389
+D queue s=0.33  Shared pool, no charge         x=   2.066  cost/opt =  1.386
+D queue s=0.33  Equal per-client quotas        x=   0.563  cost/opt =  1.302
+D queue s=0.33  Charge of the price theorem    x=   1.122  cost/opt =  1.337
+
+D queue s=1.00  Fetch at the change rate       x=   1.000  cost/opt =  1.801
+D queue s=1.00  Single-client optimum          x=   2.236  cost/opt =  1.890
+D queue s=1.00  Shared pool, no charge         x=   0.224  cost/opt =  1.560
+D queue s=1.00  Equal per-client quotas        x=   0.224  cost/opt =  1.560
+D queue s=1.00  Charge of the price theorem    x=   0.707  cost/opt =  1.763
+

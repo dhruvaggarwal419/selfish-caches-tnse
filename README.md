@@ -61,6 +61,7 @@ python3 ns3_driver.py A     # the acceptance and age check
 python3 ns3_driver.py B     # equilibrium and optimum under three limiters
 python3 ns3_fixopt.py       # the optimum sweep on the wider rate grid
 python3 ns3_driver.py C     # the cost of the sharing link
+python3 ns3_rules.py        # five server rules at packet level
 ```
 
 The driver caches each ns-3 run under `results/ns3_cache/`, keyed by its

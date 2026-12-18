@@ -22,6 +22,7 @@ prints the same numbers.
 | RQ8, packet-level acceptance and age | `ns3_driver.py A` | `ns3_A.json` |
 | RQ8, equilibrium and optimum under three limiters | `ns3_driver.py B` then `ns3_fixopt.py` | `ns3_B.json` |
 | RQ8, the cost of the sharing link | `ns3_driver.py C` | `ns3_C.json` |
+| RQ8, five server rules at packet level | `ns3_rules.py` | `ns3_D.json` |
 | Fig. 3, the measured threshold against theory | `learn2.py`, `plots_tnse.py` | `figs/fig_learn.pdf` |
 
 ## Seeds
